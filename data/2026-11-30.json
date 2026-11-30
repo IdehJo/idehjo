@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "scrapedAt": "2026-11-30T02:07:58.122Z",
+  "scrapedAt": "2026-11-30T03:39:01.397Z",
   "periods": {
     "today": [
       {
@@ -28,12 +28,20 @@
         "maker": "long chen",
         "makerTitle": "Building voicecursor.ai",
         "featuredAt": "2026-11-29T08:01:00Z",
-        "votes": 273,
+        "votes": 279,
         "websiteUrl": "https://www.producthunt.com/r/LSZGQIHIANAIL3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey Product Hunt! We’re the team behind Voice Cursor. We started building it because it’s often easier to talk through an idea than to type it out. We wanted that to feel like a natural way to work with your computer.Talk through a quick message or a longer draft, and Voice Cursor turns it into clean, formatted text. If a sentence doesn’t sound right, select it and say what you’d change. Voice Cursor can fill in details you’ve saved, and when you correct a name, it learns the spelling for next time.With Action Mode, you can hand off a task the same way. Say what you want done, and Voice Cursor will work out the steps, carry them out across your connected apps, and show you what happened.What’s one thing you’d rather do by voice? We’d love to hear what you try first."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Can I say “open quote” while dictating？"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "What's the reason？"
           },
           {
             "user": "[REDACTED]",
@@ -54,14 +62,6 @@
           {
             "user": "[REDACTED]",
             "text": "It’s a nice tool, but it feels like it could very easily be swallowed up by the giants. In other words, how will it protect itself against the likes of Claude or Gemini?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Congrats on the launch! Action Mode is the part I'd try first. Since everything runs in the cloud for now, do you plan an EU processing option? For a lot of European teams, voice data leaving the EU is the blocker before they even test. We see it constantly at Eden AI (edenai.co), where customers ask for EU-only routing on speech-to-text before anything else."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Does this tool work if I'm offline, or do I need internet all the time?"
           }
         ]
       },
@@ -87,7 +87,7 @@
         "maker": "Evgeniy",
         "makerTitle": "Senior Test Automation Engineer",
         "featuredAt": "2026-11-29T08:00:00Z",
-        "votes": 188,
+        "votes": 191,
         "websiteUrl": "https://www.producthunt.com/r/CBEULBA4DV2IDS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -147,7 +147,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-11-29T08:01:00Z",
-        "votes": 184,
+        "votes": 187,
         "websiteUrl": "https://www.producthunt.com/r/K6KZOHVVON64PV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -210,7 +210,7 @@
         "maker": "Henning Sobota",
         "makerTitle": "Building brands, testing tech",
         "featuredAt": "2026-11-29T08:01:00Z",
-        "votes": 144,
+        "votes": 147,
         "websiteUrl": "https://www.producthunt.com/r/V77CK26T7IW4PW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -256,7 +256,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-11-29T08:01:00Z",
-        "votes": 121,
+        "votes": 123,
         "websiteUrl": "https://www.producthunt.com/r/VWWY64HTLHZSP7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -404,7 +404,7 @@
         "maker": "Yaşar Samed Erol",
         "makerTitle": "Full Stack Developer",
         "featuredAt": "2026-11-29T08:01:00Z",
-        "votes": 97,
+        "votes": 98,
         "websiteUrl": "https://www.producthunt.com/r/S5UM4B3N5OEH2K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -460,7 +460,7 @@
         "maker": "Alexey  Eryshev",
         "makerTitle": "Software engineer, founder @ munito.ai.",
         "featuredAt": "2026-11-29T08:00:00Z",
-        "votes": 95,
+        "votes": 97,
         "websiteUrl": "https://www.producthunt.com/r/4A5556UPWPRIDZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -497,44 +497,41 @@
         "id": "ph-today-10",
         "date": "2026-11-29",
         "rank": 10,
-        "name": "ContentIn for Agents",
-        "slug": "contentin-for-agents",
-        "tagline": "Schedule LinkedIn posts from Claude or ChatGPT, free",
-        "description": "Connect Claude or ChatGPT to your LinkedIn. Free: your AI reads a summary of how you write and schedules or publishes posts, with your own images, through LinkedIn's official API, up to 2 a day, only after you confirm the exact text. Paid plans give your AI your data: how each post did, your full post history, the stories and numbers you saved, and lead scoring of the people who engaged, so you know who to reach out to.",
-        "category": "Artificial Intelligence • LinkedIn",
-        "categoryFa": "هوش مصنوعی • LinkedIn",
-        "url": "https://www.producthunt.com/products/contentin?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/1d40c49a-ec5c-4e8b-93e4-dfb33cff9c01/2582175a7b6ad40d9fd3e43dea44ab37655d1690358408f8ba0e761ac83067e0.png?auto=format",
+        "name": "Scholar Search by Context.dev",
+        "slug": "scholar-search-by-context-dev",
+        "tagline": "Find research papers from what you half remember",
+        "description": "Give your AI agents search across tens of millions of research papers. Find a paper by its title, a detail from the full text, or a half-remembered description. Get relevant passages or full-text Markdown in the same API call. Build literature review assistants, research-backed answers, and paper discovery into your product. Start with 1,000 free credits each month.",
+        "category": "Developer Tools • Artificial Intelligence • Search",
+        "categoryFa": "ابزار توسعه‌دهندگان • هوش مصنوعی • Search",
+        "url": "https://www.producthunt.com/products/context-dev?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/75c77146-082a-42fb-9ac1-b7e7fc114a7c/99c8c88beb478c2a1733e6f6ab27bbb3ca2ee52cd22709f422805304ed215643.png?auto=format",
         "screenshots": [
-          "https://ph-files.imgix.net/launch-image-uploads/39961a2a-f896-41c4-8151-c4a4296f5b1a/0f1663823b888bf38d9e231478106ceb8f98f82806e30c07dfe3ab5075734332.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/2f0a43fb-310c-4040-9bf8-24647b2c330a/9633a00491c76c1abe6a7cd0792206790ce6ff90eb2de2da2afd348f4c90d12c.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/1159e745-9b3d-43a4-bd66-fdeb156c4332/7c9ab57bbce3cb6a32bb25d98d227c4f15c2d8bb6b041871f5c4c9a009507e5a.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/03a510ee-02d2-40be-803b-ae153f4c857e/586b4f30197aeb57344ea1440ab346b9b654be913b7a367f511a27f157573a84.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/899f5553-15d8-4a84-99b2-60dfa342477b/eff7fa6ed266be97c646e43a018c3fb26fc2c74bceffd53c0a054ce0c6abd1b7.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/0144f578-0582-4fc3-9075-4922be955981/a877f0a988b95f0d2c7448a4f6fbbd15cefee60768fcb510c81ff26bfb05e70d.png?auto=format",
-          "https://ph-files.imgix.net/5494f1e5-f7c9-4dd0-8044-e323d7d3b537.jpeg?auto=format"
+          "https://ph-files.imgix.net/launch-image-uploads/7baa0720-3269-424e-a25e-36ce5f96a867/3ce949b7871b3dc84a6f7a45918876aeadf3d99ed0f616e9b404c2960026dc28.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/7ae5c6fe-e6b7-4b58-8627-924735e7b024/8beb1f74f1b7a015e57ff420bdec2cf86fc8aa706371d4ab9612691878ce27ae.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/59e1fe42-dc8a-4045-9608-bdc626612e22/2feab7fa25e74519d4cb129f3f42dc8d328be4871efc3fc0c1f1f3d9a06f7b84.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/83390f56-09d5-4a6c-ac40-d4bccbcef33f/1a626697c7fdacb4d39dad3be689eb02ee4ba9ba4248123c41ffcec893e6915f.png?auto=format"
         ],
-        "maker": "Sebastian Kinz|inger",
-        "makerTitle": "Building stuff | Superpowered by AI",
-        "featuredAt": "2026-11-29T08:01:00Z",
-        "votes": 90,
-        "websiteUrl": "https://www.producthunt.com/r/7SLFNIVUFD2BUR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "maker": "[REDACTED]",
+        "makerTitle": "",
+        "featuredAt": "2026-11-29T08:00:00Z",
+        "votes": 92,
+        "websiteUrl": "https://www.producthunt.com/r/H7IPHGZKYANT2Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
-            "text": "Hi Product Hunt, I'm Sebastian, solo founder of ContentIn.ContentIn for Agents lets Claude or ChatGPT schedule and publish your LinkedIn posts. Free, no card, 2 posts a day.In ChatGPT you add ContentIn from the app directory. In Claude (or Claude Code, n8n) you paste one URL. Then you sign in and connect LinkedIn, and you say \"schedule this for Tuesday at 9\". It shows you the exact text, you confirm, and it goes out through LinkedIn's official API, with your own images attached. The video shows the whole thing.Why I built it: for a year the sentence I read most in cancellation reasons was \"I can do this with ChatGPT.\" So I tried to make our own writing better. Wrong fight. When I counted what AI assistants actually ask ContentIn for, almost all of it was reading: past posts, what performed, who engaged. The AI is happy to write. What it doesn't have is anything about you, and a safe way to post.So the paid plans ($29 a month per LinkedIn profile, 7-day trial) give your AI your data: your full voice profile, your past posts with analytics, and on Agent Pro ($49) lead scoring of everyone who engaged with your posts, so you know who to reach out to.Until Monday 30 November, 23:59 CET: code BFCM26 takes 50% off the first 3 months, and BFCM26YEAR takes 30% off a yearly plan.If you know ContentIn from 2023: this is a different product.A note on timing: this launch was planned for Thursday. Product Hunt moved it to today and gave it a featured spot. Thank you for that. The product has been open since Thursday, so it has had three days of real use before today.If you already use Claude or ChatGPT for LinkedIn, I'd like to hear what it gets wrong about you. I'm here all day and I'll answer every comment."
+            "text": "Hey Product Hunt 👋 We built Scholar Search at Context.dev to help AI agents find the research they need. Describe a paper by its title, a detail from the full text, or what you half remember. Search across tens of millions of papers and get links to the original arXiv, PubMed, or publisher page. You can also get the passages relevant to your task with Context Highlights, or request full-text Markdown in the same call. It works through our existing Search API and MCP server. Use it to add paper search to your chatbot, build a literature review assistant, or bring research-backed answers into your product. There are 1,000 free credits every month, with no credit card required. What would you build with it?"
           },
           {
             "user": "[REDACTED]",
-            "text": "congrats on the launch sebastian. what ai usually gets wrong about me is the opening, every draft starts with some strong one liner hook and i never write like that. would be nice to give it 10 of my old posts that did well and let it copy how i start, not only the words )"
+            "text": "The half-remembered description angle is the part that stands out to me — most paper search still assumes you already know the title or the authors, and that is rarely how I actually remember a paper. Returning the relevant passages plus full-text Markdown in the same call is a smart pairing too, since it saves a second fetch when an agent needs to ground an answer. Curious how it handles papers that exist on arXiv and a publisher page with different versions — does the passage come from the latest one?"
           },
           {
             "user": "[REDACTED]",
-            "text": "most of the people who like our posts are other agencies lol, so scoring the people who engage sounds useful. what does the score look at besides job title"
+            "text": "Excited to see where Scholar Search by Context.dev goes from here. The scope feels tight and intentional, which is rare at launch. What has been the most surprising feedback so far?"
           },
           {
             "user": "[REDACTED]",
-            "text": "\"I can do this with ChatGPT\" showing up in the cancel reasons and then building for the AI instead of against it is a smart turnwhen i change a few words on the confirm step, does the voice profile learn from that edit??? or only from posts that alredy went out???"
+            "text": "Big launch day for Scholar Search by Context.dev, well done to the team. The details look thought through rather than rushed for launch day. What was the hardest part to get right?"
           }
         ]
       }
@@ -563,7 +560,7 @@
         "maker": "Ajay Negi",
         "makerTitle": "Data Analyst",
         "featuredAt": "2026-11-28T08:01:00Z",
-        "votes": 325,
+        "votes": 328,
         "websiteUrl": "https://www.producthunt.com/r/RYHZG45LWOJYSW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -684,7 +681,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-11-28T08:01:00Z",
-        "votes": 207,
+        "votes": 208,
         "websiteUrl": "https://www.producthunt.com/r/BS7X47QRXB3HLY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -783,66 +780,8 @@
       },
       {
         "id": "ph-yesterday-5",
-        "date": "2026-11-28",
-        "rank": 5,
-        "name": "Dex Telemetry",
-        "slug": "dex-telemetry",
-        "tagline": "Open-source Datadog for analytics",
-        "description": "You set up analytics to monitor your business. But who's monitoring your analytics? Dex Telemetry gives you observability for your pipelines, with rules and context built for your agents.",
-        "category": "Developer Tools • Artificial Intelligence • GitHub • Data & Analytics",
-        "categoryFa": "ابزار توسعه‌دهندگان • هوش مصنوعی • گیت‌هاب • Data & Analytics",
-        "url": "https://www.producthunt.com/products/dex-by-exmergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/266a161c-05c2-4a59-b21c-4f44a8a024b1.png?auto=format",
-        "screenshots": [
-          "https://ph-files.imgix.net/4f89d3a2-fa89-4fe7-97a1-48c428ccd4d2.png?auto=format",
-          "https://ph-files.imgix.net/81d1cba9-32d8-4e18-9a19-a13a83163c9c.png?auto=format",
-          "https://ph-files.imgix.net/b346fb3f-123f-45f8-9eb2-91152e8b827c.png?auto=format",
-          "https://ph-files.imgix.net/6471b4de-32be-4534-ac12-ecc3a59bf86c.png?auto=format",
-          "https://ph-files.imgix.net/cc2941a2-0f0c-4e88-bd09-7ecb35c9e320.png?auto=format",
-          "https://ph-files.imgix.net/d2d9cf43-6a1c-4a0f-be0c-ee2fb6b63820.png?auto=format",
-          "https://ph-files.imgix.net/3e6d7555-566d-47bc-a911-50f1f8fce57a.png?auto=format",
-          "https://ph-files.imgix.net/98bea1ab-c6e1-447d-9619-de8945837d8f.jpeg?auto=format"
-        ],
-        "maker": "[REDACTED]",
-        "makerTitle": "",
-        "featuredAt": "2026-11-28T08:01:00Z",
-        "votes": 188,
-        "websiteUrl": "https://www.producthunt.com/r/FPBVRLJH6IWLIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "comments": [
-          {
-            "user": "[REDACTED]",
-            "text": "agents maintaining the metrics so they dont drift is the real win here 👌 does it play nice with dbt?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Congrats on launch number three, Marco. Making telemetry part of every project from dex init, rather than a paid add-on, is a smart call. Opening an incident on a failure and closing it only after two passes is a nice touch too, since flapping tests are so noisy. Good luck for the rest of the week."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Well done on launch number three."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "That opening line landed for me — I set up analytics to watch my apps, then never watch the analytics themselves until something's quietly been broken for weeks. I like that telemetry is built in by default here instead of a paid add-on, and that the run history is exposed as code so an agent can actually see it. When it spots a pipeline breaking or going stale, does it just surface that for me to fix, or can the agent go ahead and fix the model itself?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Big congrats🙌on launch #3 bringing open-source telemetry..qq what extra signals does it add on top of elementary and dbt tests?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Love the open source concept. Is using Dex better than building separate agents for this task?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "gotta test this"
-          }
-        ]
-      },
-      {
-        "id": "ph-yesterday-6",
         "date": "2026-11-29",
-        "rank": 6,
+        "rank": 5,
         "name": "Skillland",
         "slug": "skillland",
         "tagline": "Agent skills, scored before you install them",
@@ -861,7 +800,7 @@
         "maker": "Evgeniy",
         "makerTitle": "Senior Test Automation Engineer",
         "featuredAt": "2026-11-29T08:00:00Z",
-        "votes": 188,
+        "votes": 191,
         "websiteUrl": "https://www.producthunt.com/r/CBEULBA4DV2IDS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -895,6 +834,64 @@
           {
             "user": "[REDACTED]",
             "text": "@elv1s42 Grading skills across structure, security, and docs upfront along with a free validator and open-source CLI is super clean."
+          }
+        ]
+      },
+      {
+        "id": "ph-yesterday-6",
+        "date": "2026-11-28",
+        "rank": 6,
+        "name": "Dex Telemetry",
+        "slug": "dex-telemetry",
+        "tagline": "Open-source Datadog for analytics",
+        "description": "You set up analytics to monitor your business. But who's monitoring your analytics? Dex Telemetry gives you observability for your pipelines, with rules and context built for your agents.",
+        "category": "Developer Tools • Artificial Intelligence • GitHub • Data & Analytics",
+        "categoryFa": "ابزار توسعه‌دهندگان • هوش مصنوعی • گیت‌هاب • Data & Analytics",
+        "url": "https://www.producthunt.com/products/dex-by-exmergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/266a161c-05c2-4a59-b21c-4f44a8a024b1.png?auto=format",
+        "screenshots": [
+          "https://ph-files.imgix.net/4f89d3a2-fa89-4fe7-97a1-48c428ccd4d2.png?auto=format",
+          "https://ph-files.imgix.net/81d1cba9-32d8-4e18-9a19-a13a83163c9c.png?auto=format",
+          "https://ph-files.imgix.net/b346fb3f-123f-45f8-9eb2-91152e8b827c.png?auto=format",
+          "https://ph-files.imgix.net/6471b4de-32be-4534-ac12-ecc3a59bf86c.png?auto=format",
+          "https://ph-files.imgix.net/cc2941a2-0f0c-4e88-bd09-7ecb35c9e320.png?auto=format",
+          "https://ph-files.imgix.net/d2d9cf43-6a1c-4a0f-be0c-ee2fb6b63820.png?auto=format",
+          "https://ph-files.imgix.net/3e6d7555-566d-47bc-a911-50f1f8fce57a.png?auto=format",
+          "https://ph-files.imgix.net/98bea1ab-c6e1-447d-9619-de8945837d8f.jpeg?auto=format"
+        ],
+        "maker": "[REDACTED]",
+        "makerTitle": "",
+        "featuredAt": "2026-11-28T08:01:00Z",
+        "votes": 189,
+        "websiteUrl": "https://www.producthunt.com/r/FPBVRLJH6IWLIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "agents maintaining the metrics so they dont drift is the real win here 👌 does it play nice with dbt?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on launch number three, Marco. Making telemetry part of every project from dex init, rather than a paid add-on, is a smart call. Opening an incident on a failure and closing it only after two passes is a nice touch too, since flapping tests are so noisy. Good luck for the rest of the week."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Well done on launch number three."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "That opening line landed for me — I set up analytics to watch my apps, then never watch the analytics themselves until something's quietly been broken for weeks. I like that telemetry is built in by default here instead of a paid add-on, and that the run history is exposed as code so an agent can actually see it. When it spots a pipeline breaking or going stale, does it just surface that for me to fix, or can the agent go ahead and fix the model itself?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Big congrats🙌on launch #3 bringing open-source telemetry..qq what extra signals does it add on top of elementary and dbt tests?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Love the open source concept. Is using Dex better than building separate agents for this task?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "gotta test this"
           }
         ]
       },
@@ -1352,7 +1349,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-11-28T08:01:00Z",
-        "votes": 325,
+        "votes": 328,
         "websiteUrl": "https://www.producthunt.com/r/RYHZG45LWOJYSW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1659,7 +1656,7 @@
         "maker": "starry li",
         "makerTitle": "Cog‑Intell Grad | Marketing @ Wizstar.\n",
         "featuredAt": "2026-11-27T08:01:00Z",
-        "votes": 296,
+        "votes": 297,
         "websiteUrl": "https://www.producthunt.com/r/MFADSN4RJLJCWY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
