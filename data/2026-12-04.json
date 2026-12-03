@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "scrapedAt": "2026-12-03T20:40:58.906Z",
+  "scrapedAt": "2026-12-03T21:42:38.216Z",
   "periods": {
     "today": [
       {
@@ -27,7 +27,7 @@
         "maker": "BEICHUAN YU",
         "makerTitle": "hiCreator Founder & CEO",
         "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 389,
+        "votes": 397,
         "websiteUrl": "https://www.producthunt.com/r/FHFSWDXZV7XNBF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -88,12 +88,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 327,
+        "votes": 330,
         "websiteUrl": "https://www.producthunt.com/r/XVJLYEV7VRNYC7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hi, I’m Jay Singh, Co-Founder of TestMu AI, and today we’re opening Agent Assurance to everyone.🙌Agents can now edit code, update CRM records and push changes into live systems, yet we still check their work by reading what they report back. That falls apart the moment an agent says it qualified a lead and assigned it to sales but only changed the status, because the agent wrote the log you’re reading.So we built Agent Assurance to check what actually changed. Point it at your agent and it reads the code or spec, writes the test cases, runs the real agent and verifies the files, records and tools it touched.What you get:➡️Tests written for you from your code or spec, edge cases included➡️Attacks on every run, including prompt injection, jailbreaks and data leaks, mapped to OWASP and MITRE ATLAS➡️Honest results: anything it can’t confirm is marked Unable to Verify and kept out of the pass rate➡️Fits your workflow: run it from the terminal, review evidence in the browser, and gate releases in CIIt’s built for anyone shipping agents that take real actions, and for the QA and platform teams who sign off before launch. To try it, run:npm install -g @testmuai/rook@latest (or brew install lambdatest/rook/rook), then start the 7-day free trial in the Rook web app for 10,000 credits. If you work in Claude Code, Codex CLI or Gemini CLI ,npx @testmuai/rook-skill lets you run it from there.We’d love to hear how it does on your own agents, including which tests missed, which verdicts you’d argue with and what it couldn’t verify.More at➡️ https://www.testmuai.com/agent-assurance/"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Trust is the biggest hurdle and also the actual differentiation to real AI adoption right now, and this makes deploying agents into production way less stressful. Here’s to shipping agents with more assurance and evidence using Rook!"
           },
           {
             "user": "[REDACTED]",
@@ -118,10 +122,6 @@
           {
             "user": "[REDACTED]",
             "text": "How does Rook reproduce flaky tool calls across runs when an agent hits external APIs?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "if our spec is a bit stale, will it test against the old behavior?"
           }
         ]
       },
@@ -147,7 +147,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 238,
+        "votes": 243,
         "websiteUrl": "https://www.producthunt.com/r/ZJZP5ZD6IC6XPE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -216,12 +216,20 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 177,
+        "votes": 183,
         "websiteUrl": "https://www.producthunt.com/r/TU6LQOPQPKV526?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hi everyone, I'm Emin, founder of Wiro AI.Wiro is one API for generative AI: more than 1,000 image, video, voice, music, 3D and language models behind the same request format, and teams use it to put AI into their apps. But a lot of what people make with those models is the same work every week: ad creatives, review replies, product listings, short videos. Someone still has to sit there and run it.So we built Wiro Agents. The idea we kept coming back to: an agent needs its own computer. When a company deploys an agent, it runs in a private pod in our cloud that belongs to that company. The agent installs real software, uses a browser, logs into the tools you connect and keeps working on a schedule, with your laptop closed. One of our agents makes a 10-minute YouTube video on its own, from the script to the final edit, and publishes it.What you can do todayStart from a ready-made agent (ad campaigns, Google and app review replies, e-commerce listings, newsletters, videos, customer win-back) or build your own from skillsConnect Gmail, Google Ads, App Store Connect and other accounts as ConnectorsGive it Scheduled Tasks and let it run 24/7Let agents work as a team: one writes and publishes a blog post, another turns it into a YouTube videoOpen the agent's screen from the chat, watch what it is doing and take control when you want to step inUse the same 1,000+ models and workflows from your own code through one API, SDKs and an MCP server for Claude, ChatGPT and CursorWho it's for: small teams and agencies with more digital work than people, and developers who want models, workflows and agents behind one API.What I'd love to hear: which job would you hand to an agent first? And if you try one, tell me where it got stuck.For the Product Hunt community, the code PRODUCTHUNT25 adds $25 in credit when you top up $25 or more. Agents start at $5 a month.I'm here all day to answer questions."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "as someone who uses wiro, i was glad to see it on product hunt."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "You can create some amazing things with Wiro. The MCP support is especially awesome!"
           },
           {
             "user": "[REDACTED]",
@@ -238,14 +246,6 @@
           {
             "user": "[REDACTED]",
             "text": "Is it for marketing teams?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "We've been using Wiro AI for more than 15 months now and they always push it forward. They have a great taste in product, and in technology. Congrats folks! Keep up the great work!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Looks good! Congrats"
           }
         ]
       },
@@ -270,7 +270,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-03T08:00:00Z",
-        "votes": 176,
+        "votes": 178,
         "websiteUrl": "https://www.producthunt.com/r/W6L6QI3RHQRGJT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -310,7 +310,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 158,
+        "votes": 160,
         "websiteUrl": "https://www.producthunt.com/r/3YPGNVODGM34L7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -369,7 +369,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-03T08:00:00Z",
-        "votes": 138,
+        "votes": 140,
         "websiteUrl": "https://www.producthunt.com/r/MFM2HKU2KYY4TB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -434,12 +434,16 @@
         "maker": "Neeraj Nathany",
         "makerTitle": "Developer, Product Manager, Founder",
         "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 98,
+        "votes": 99,
         "websiteUrl": "https://www.producthunt.com/r/THMAG3MO7XYIQS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hi Product Hunt 👋I'm Neeraj, the founder of Faraday. We rebuilt the email client from first principles — not another AI button bolted onto Gmail, but an inbox that is already organized before you open it.Email has been the same flat chronological list for decades. Newsletters, invoices, 2FA codes, and the one message from a client all arrive looking identical. Then the AI era arrived and mostly added a prompt box: type a request, wait, get a summary. That isn't intelligence. It's a search engine with better manners.Faraday needs no prompt. Every email is classified, extracted and re-presented:(Here's the specific demo video for the iPhone app! https://youtu.be/b4FZg8YjKNA)Features:Six sections, not one long list — Humans, Updates, Bills & Txns, Bookings, Newsletters, Notifications. Nothing labeled by hand. Nothing filed twice.The useful part is already on top — the code, the amount, the due date, the ask. Copy a 2FA code with one tap.Replies in your voice — the tone changes with the recipient. A client doesn't get the note you'd send a vendor.Threads, perfectly rebuilt — quoted replies get neatly split back into individual messages, in order, each appearing once. No more repetitive, poorly indented email chains. Super-easy to follow!Quick Glance — what's new, waiting, due or expiring today, before your first meeting.Gmail, Google Workspace, Outlook and Microsoft 365. Personal or work both.Today's news: Faraday is native on iPhone. We built it for a phone, not a shrunken web page — and Apple approved it in a single day. No TestFlight, no beta. If you're on an iPhone, it's the best way to use Faraday. Android is next.(Also, happy to share that our MCP server too went live today! The intelligence of Faraday now accessible everywhere. Just connect your AI tool of choice — ChatGPT, Claude, Cursor, etc. — to our server via the MCP link and authenticate to get going! More on this in the coming days)We're a very small team. Two patents filed on the privacy pipeline and the architecture. AES-256, CASA and ESOF certified, no AI trained on your email, no human reading it. Users reported getting even more than 8 hours back each week!Free for 7 days, no card. Then $12/month billed yearly ($14 monthly). There's also Lifetime access if you'd rather never see a subscription again.One ask: try it on your messiest account and tell me the one thing that you liked and one that still felt inadequate. I'm here all day, replying to every comment:)Get Faraday for iPhone → · Web and Mac →"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The six-view split is the part that would actually change my mornings — my inbox is mostly newsletters and App Store receipts drowning the two client emails I need to answer, so Bills & Txns and Humans as separate views is exactly the cut I'd make. I'm curious how the enrichment decides what counts as a Human versus an Update when a client replies from a newsletter domain, and whether the triage happens on-device or on your servers. Also, is iCloud Mail on the roadmap, or is Gmail/Outlook the whole story for now?"
           },
           {
             "user": "[REDACTED]",
@@ -464,10 +468,6 @@
           {
             "user": "[REDACTED]",
             "text": "The AI categorisation is surprisingly good. What happens if it puts something in the wrong category? Can we correct it?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Woahhh! what a kickass app. I can't believe someone finally fixed these \"permanent\" issues in email. Email chains being so neat and separated is unbelievable. Easily the 1st time I have seen this happen. And I have tried superhuman, spark and shortwave. I am curious, how are you unspooling those nasty, russian-doll email threads??"
           }
         ]
       },
@@ -475,6 +475,67 @@
         "id": "ph-today-9",
         "date": "2026-12-03",
         "rank": 9,
+        "name": "Dark Studio",
+        "slug": "dark-studio",
+        "tagline": "Turns AI agents into skilled video editors",
+        "description": "Turns your raw footage into polished videos, without opening a timeline. Your AI agent cuts a draft, and you ask for changes with simple notes right on the video player. Dark Studio selects the best takes, cuts silences, adds proof-read captions, and makes variants for YouTube, Instagram, TikTok and X. It's just like working with a professional video editor.",
+        "category": "Mac • Artificial Intelligence • Video",
+        "categoryFa": "مک • هوش مصنوعی • ویدیو",
+        "url": "https://www.producthunt.com/products/dark-studio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/32900eeb-f82c-446d-a815-b9a48ebec897.png?auto=format",
+        "screenshots": [
+          "https://ph-files.imgix.net/ee180713-350f-4968-95c3-a9ad096eaace.jpeg?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/a135b6a4-9ed8-482b-ac64-3db18a778c33/1bd06a5403e10fac2db2dd4a296331592ef0067ff878debd60ba842ffe74dc33.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/f132e6fe-689d-4b0e-9298-df00144d6c24/64a7c92fab35cba32b8420768f47a910020fa3312b1cbbab102032a759c47260.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/3163f31f-2876-486f-8579-268083632278/8bc276d59a15dab5428ab483943221165e8287a01e10a280ae37eabf267c4447.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/9fe90954-3841-4304-ad19-d9b86f0b6c4c/5c42391bdb937a5523f319dae1558215456edde74c951e405ae7b926e0355fe1.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/f6aa6c7e-f22a-409f-a6e3-affad563cda7/3246e32cc44d613a1e61aa6dfa30002e51d7238a2b9e591b6d252e5bd8d44e9a.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/0b02a76c-6ca0-4e8f-986c-8c5f41935065/84d2b608d9e4def076ce766242094e4a37e66fd5e32600fe02b9efef41973528.png?auto=format"
+        ],
+        "maker": "John Judeh",
+        "makerTitle": "Full-time builder on journey to £10k MRR",
+        "featuredAt": "2026-12-03T08:01:00Z",
+        "votes": 97,
+        "websiteUrl": "https://www.producthunt.com/r/HMFGWYBENYNLMQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "Hey Product Hunters 👋I left my job as a product manager 2 months ago to focus on building my own products. And honestly, the marketing has been pretty hard…A lot of marketing comes down to making good content to promote your work, but making high-quality videos is really tedious with the existing video editors. I can use Claude Code to build software at speed while maintaining high quality, so why can’t I do the same for videos?I had an “aha” moment when I asked Claude to edit a launch video for me. It took some time to build out the tools to see the video and stitch cuts together, and there was a lot of back and forth, but the end result was pretty good!So I’ve been working like crazy over the last few weeks on Dark Studio to make a product that’s useful for more people than just me. It works like this:Drop in your filmed contentThe app transcribes the videosConnect your own agent (Claude, Codex, etc) and ask for a draftYour agent finds the best takes, cuts silences, adds captions and overlaysLeave notes right on the video player to make changesIt's live for Mac users (on Apple silicon) with a free trial and launch pricing, so try it out and let me know what you think!John"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The director framing is the honest one — I don't want an agent that renders a finished video I can't touch, I want one that assembles a timeline I can still open and fix. The bit I'm most curious about is the handoff: when the agent's edit is done, is the timeline a normal project I can keep cutting by hand, or does it stay locked inside Dark Studio? And with the MCP server, can Claude Code open the project directly and make the same edits, or is the agent layer separate from the app?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Just wanted to say a quick thank you to everyone on here for all the upvotes, comments and to those of you already working on your first video projects in the app! I've already got some super valuable feedback on which features to focus on next (audio cleanup, adding music and cutting to the beat). I'd love to hear what kind of videos you'll all be making if you're willing to share!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Hi John! Congratulation on the launch, I am curious if I want to use a music on socials if the cuts are ready on music beat. Thank!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "I am pretty curious how it works so wanna try it – currently downloading it! :)"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "This is a really interesting direction for video editing. Congratulations! Can it also handle things like transitions, visual effects, blurring parts of the footage and cleaning up background noise, or is the focus currently more on assembling and polishing footage?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "does it work for screen recordings too or mostly talking head stuff? most of my launch vids are like 70% screen capture w me talking over it and cutting those is the part i hate"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Video editing is the part everyone wants to give away. Does it also add music and subtitles, or only cuts the video?"
+          }
+        ]
+      },
+      {
+        "id": "ph-today-10",
+        "date": "2026-12-03",
+        "rank": 10,
         "name": "Shimejiko",
         "slug": "shimejiko",
         "tagline": "Tiny desktop pets that nap, climb and play on your screen",
@@ -522,67 +583,6 @@
           {
             "user": "[REDACTED]",
             "text": "Hey PH 👋🏻Noyan here, co-founder at Resonance Studio.Most of what we build is about helping people focus: Orbit to stop doomscrolling, Cleared to quit nicotine. Shimejiko is our little exception. It’s not trying to make you more productive, just a bit less alone at your desk on a long day. 🍄What surprised me most while testing: I stopped minimizing it. The pets napping on my Dock became part of the setup, and knocking on the MacBook to wake them up never gets old.Would love to hear which character you’d adopt first, and what you’d want them to do next!"
-          }
-        ]
-      },
-      {
-        "id": "ph-today-10",
-        "date": "2026-12-03",
-        "rank": 10,
-        "name": "Dark Studio",
-        "slug": "dark-studio",
-        "tagline": "Turns AI agents into skilled video editors",
-        "description": "Turns your raw footage into polished videos, without opening a timeline. Your AI agent cuts a draft, and you ask for changes with simple notes right on the video player. Dark Studio selects the best takes, cuts silences, adds proof-read captions, and makes variants for YouTube, Instagram, TikTok and X. It's just like working with a professional video editor.",
-        "category": "Mac • Artificial Intelligence • Video",
-        "categoryFa": "مک • هوش مصنوعی • ویدیو",
-        "url": "https://www.producthunt.com/products/dark-studio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/32900eeb-f82c-446d-a815-b9a48ebec897.png?auto=format",
-        "screenshots": [
-          "https://ph-files.imgix.net/ee180713-350f-4968-95c3-a9ad096eaace.jpeg?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/a135b6a4-9ed8-482b-ac64-3db18a778c33/1bd06a5403e10fac2db2dd4a296331592ef0067ff878debd60ba842ffe74dc33.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/f132e6fe-689d-4b0e-9298-df00144d6c24/64a7c92fab35cba32b8420768f47a910020fa3312b1cbbab102032a759c47260.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/3163f31f-2876-486f-8579-268083632278/8bc276d59a15dab5428ab483943221165e8287a01e10a280ae37eabf267c4447.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/9fe90954-3841-4304-ad19-d9b86f0b6c4c/5c42391bdb937a5523f319dae1558215456edde74c951e405ae7b926e0355fe1.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/f6aa6c7e-f22a-409f-a6e3-affad563cda7/3246e32cc44d613a1e61aa6dfa30002e51d7238a2b9e591b6d252e5bd8d44e9a.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/0b02a76c-6ca0-4e8f-986c-8c5f41935065/84d2b608d9e4def076ce766242094e4a37e66fd5e32600fe02b9efef41973528.png?auto=format"
-        ],
-        "maker": "John Judeh",
-        "makerTitle": "Full-time builder on journey to £10k MRR",
-        "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 96,
-        "websiteUrl": "https://www.producthunt.com/r/HMFGWYBENYNLMQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "comments": [
-          {
-            "user": "[REDACTED]",
-            "text": "Hey Product Hunters 👋I left my job as a product manager 2 months ago to focus on building my own products. And honestly, the marketing has been pretty hard…A lot of marketing comes down to making good content to promote your work, but making high-quality videos is really tedious with the existing video editors. I can use Claude Code to build software at speed while maintaining high quality, so why can’t I do the same for videos?I had an “aha” moment when I asked Claude to edit a launch video for me. It took some time to build out the tools to see the video and stitch cuts together, and there was a lot of back and forth, but the end result was pretty good!So I’ve been working like crazy over the last few weeks on Dark Studio to make a product that’s useful for more people than just me. It works like this:Drop in your filmed contentThe app transcribes the videosConnect your own agent (Claude, Codex, etc) and ask for a draftYour agent finds the best takes, cuts silences, adds captions and overlaysLeave notes right on the video player to make changesIt's live for Mac users (on Apple silicon) with a free trial and launch pricing, so try it out and let me know what you think!John"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Just wanted to say a quick thank you to everyone on here for all the upvotes, comments and to those of you already working on your first video projects in the app! I've already got some super valuable feedback on which features to focus on next (audio cleanup, adding music and cutting to the beat). I'd love to hear what kind of videos you'll all be making if you're willing to share!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Hi John! Congratulation on the launch, I am curious if I want to use a music on socials if the cuts are ready on music beat. Thank!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "I am pretty curious how it works so wanna try it – currently downloading it! :)"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "This is a really interesting direction for video editing. Congratulations! Can it also handle things like transitions, visual effects, blurring parts of the footage and cleaning up background noise, or is the focus currently more on assembling and polishing footage?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "does it work for screen recordings too or mostly talking head stuff? most of my launch vids are like 70% screen capture w me talking over it and cutting those is the part i hate"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Video editing is the part everyone wants to give away. Does it also add music and subtitles, or only cuts the video?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Leaving a note on the player feels like the right place to correct a first cut. You can point at the exact beat that feels off without having to describe it from memory."
           }
         ]
       }
@@ -860,7 +860,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-03T08:00:00Z",
-        "votes": 176,
+        "votes": 178,
         "websiteUrl": "https://www.producthunt.com/r/W6L6QI3RHQRGJT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -943,7 +943,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-03T08:00:00Z",
-        "votes": 138,
+        "votes": 140,
         "websiteUrl": "https://www.producthunt.com/r/MFM2HKU2KYY4TB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1179,7 +1179,7 @@
         "maker": "BEICHUAN YU",
         "makerTitle": "hiCreator Founder & CEO",
         "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 389,
+        "votes": 397,
         "websiteUrl": "https://www.producthunt.com/r/FHFSWDXZV7XNBF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1306,7 +1306,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-01T08:01:00Z",
-        "votes": 361,
+        "votes": 362,
         "websiteUrl": "https://www.producthunt.com/r/LUDF45ZWJFLHX6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1430,7 +1430,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-11-30T08:00:00Z",
-        "votes": 355,
+        "votes": 356,
         "websiteUrl": "https://www.producthunt.com/r/ZRUDWYTDD7V4GK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1551,7 +1551,7 @@
         "maker": "Chintamani Modak",
         "makerTitle": "Founder @ RetainIQ",
         "featuredAt": "2026-11-28T08:01:00Z",
-        "votes": 336,
+        "votes": 337,
         "websiteUrl": "https://www.producthunt.com/r/4EFEO3FCBSLOOW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1612,12 +1612,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 327,
+        "votes": 330,
         "websiteUrl": "https://www.producthunt.com/r/XVJLYEV7VRNYC7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hi, I’m Jay Singh, Co-Founder of TestMu AI, and today we’re opening Agent Assurance to everyone.🙌Agents can now edit code, update CRM records and push changes into live systems, yet we still check their work by reading what they report back. That falls apart the moment an agent says it qualified a lead and assigned it to sales but only changed the status, because the agent wrote the log you’re reading.So we built Agent Assurance to check what actually changed. Point it at your agent and it reads the code or spec, writes the test cases, runs the real agent and verifies the files, records and tools it touched.What you get:➡️Tests written for you from your code or spec, edge cases included➡️Attacks on every run, including prompt injection, jailbreaks and data leaks, mapped to OWASP and MITRE ATLAS➡️Honest results: anything it can’t confirm is marked Unable to Verify and kept out of the pass rate➡️Fits your workflow: run it from the terminal, review evidence in the browser, and gate releases in CIIt’s built for anyone shipping agents that take real actions, and for the QA and platform teams who sign off before launch. To try it, run:npm install -g @testmuai/rook@latest (or brew install lambdatest/rook/rook), then start the 7-day free trial in the Rook web app for 10,000 credits. If you work in Claude Code, Codex CLI or Gemini CLI ,npx @testmuai/rook-skill lets you run it from there.We’d love to hear how it does on your own agents, including which tests missed, which verdicts you’d argue with and what it couldn’t verify.More at➡️ https://www.testmuai.com/agent-assurance/"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Trust is the biggest hurdle and also the actual differentiation to real AI adoption right now, and this makes deploying agents into production way less stressful. Here’s to shipping agents with more assurance and evidence using Rook!"
           },
           {
             "user": "[REDACTED]",
@@ -1642,10 +1646,6 @@
           {
             "user": "[REDACTED]",
             "text": "How does Rook reproduce flaky tool calls across runs when an agent hits external APIs?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "if our spec is a bit stale, will it test against the old behavior?"
           }
         ]
       },
@@ -1921,7 +1921,7 @@
         "maker": "Mike Ciesielka",
         "makerTitle": "friend @ Product Hunt",
         "featuredAt": "2026-11-09T08:00:00Z",
-        "votes": 480,
+        "votes": 481,
         "websiteUrl": "https://www.producthunt.com/r/ERQDTXX2HLG67G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -2100,7 +2100,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-11-26T08:01:00Z",
-        "votes": 442,
+        "votes": 443,
         "websiteUrl": "https://www.producthunt.com/r/SKCIVKZDKR5QGT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
