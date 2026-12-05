@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "scrapedAt": "2026-12-05T02:36:27.206Z",
+  "scrapedAt": "2026-12-05T03:45:06.914Z",
   "periods": {
     "today": [
       {
@@ -26,7 +26,7 @@
         "maker": "Oleksandr Maliutin",
         "makerTitle": "Head of Product. Financial nerd",
         "featuredAt": "2026-12-04T08:01:00Z",
-        "votes": 305,
+        "votes": 314,
         "websiteUrl": "https://www.producthunt.com/r/DMAT7WFZN3SVSM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -84,9 +84,17 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-04T08:01:00Z",
-        "votes": 281,
+        "votes": 302,
         "websiteUrl": "https://www.producthunt.com/r/ZY3GAZ4OGNA62R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "Finally an AI tool that actually cares about accountability 😍"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the launch team! 🎉 This looks super promising !I love the idea of human checkpoints - most AI tools just spit out output and leave you to clean up the mess 😅"
+          },
           {
             "user": "[REDACTED]",
             "text": "Who signs off on the work when the person who requested it is out?"
@@ -110,14 +118,6 @@
           {
             "user": "[REDACTED]",
             "text": "The bit about browser logins staying on the original machine is worth calling out before someone hands off a task."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Having the risk list next to the review decision helps explain why it was sent back, if that's what happened."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "@willjin i like the idea of treating AI like a teammate rather than just another tool. Human approval makes it even better."
           }
         ]
       },
@@ -144,7 +144,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-04T08:01:00Z",
-        "votes": 237,
+        "votes": 244,
         "websiteUrl": "https://www.producthunt.com/r/SLPSJ2ER5R52BR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -206,7 +206,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-04T08:01:00Z",
-        "votes": 188,
+        "votes": 207,
         "websiteUrl": "https://www.producthunt.com/r/C7UP7HI3LS5JWP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -263,7 +263,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-04T08:01:00Z",
-        "votes": 153,
+        "votes": 158,
         "websiteUrl": "https://www.producthunt.com/r/KTSDAGATLETPBT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -323,7 +323,7 @@
         "maker": "Peter Oram",
         "makerTitle": "Founder of Deeta · Be in the Know",
         "featuredAt": "2026-12-04T08:01:00Z",
-        "votes": 135,
+        "votes": 149,
         "websiteUrl": "https://www.producthunt.com/r/NKZE2VV2LGN2PR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -356,6 +356,42 @@
         "id": "ph-today-7",
         "date": "2026-12-04",
         "rank": 7,
+        "name": "MAI Transcribe 2.5",
+        "slug": "mai-transcribe-2-5",
+        "tagline": "Speech-to-text for 65 languages at $0.10 per audio hour",
+        "description": "MAI Transcribe 2.5 is Microsoft AI's speech recognition model for 65 languages with automatic language detection. Per Microsoft, it transcribes an hour of audio in under 6 seconds, cuts word error rate 23% versus MAI Transcribe 2 on 60 shared languages, supports up to 10,000 biasing keywords and improves speaker diarization. It costs $0.10 per audio hour. Available on Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel AI Gateway.",
+        "category": "Artificial Intelligence • Audio",
+        "categoryFa": "هوش مصنوعی • صدا",
+        "url": "https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/bd74e00b-22eb-47d1-8640-479be9f09bdd.png?auto=format",
+        "screenshots": [
+          "https://ph-files.imgix.net/c309ad3b-0e49-431b-a2bd-a718e9e8d813.jpeg?auto=format",
+          "https://ph-files.imgix.net/fdd1d53e-e816-4302-9233-57a9c4164d3f.png?auto=format",
+          "https://ph-files.imgix.net/1100b158-d581-4481-aa47-ac40862577ed.png?auto=format",
+          "https://ph-files.imgix.net/3d4c5025-93c2-497f-8a43-9f1b7e2d3d7f.png?auto=format",
+          "https://ph-files.imgix.net/04cc70f7-cf56-4250-a025-94ac8d5e350f.png?auto=format",
+          "https://ph-files.imgix.net/26987f6b-2a08-4434-a733-7664e92ad936.png?auto=format"
+        ],
+        "maker": "",
+        "makerTitle": "",
+        "featuredAt": "2026-12-04T08:01:00Z",
+        "votes": 120,
+        "websiteUrl": "https://www.producthunt.com/r/YULYOBB3MLHQVL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "Microsoft AI just released MAI Transcribe 2.5, its newest speech recognition model. Microsoft says it outperforms MAI Transcribe 2 across every dimension.What's new compared with MAI Transcribe 2:Speed: it transcribes an hour of audio in under 6 secondsLanguages: 65, with automatic language detectionAccuracy: a 23% relative reduction in word error rate on the 60 previously supported languagesKeywords: up to 10,000 biasing keywords, which Microsoft says is ten times more than most competing models, for things like product catalogs, drug formularies, CRM contacts and legal glossariesSpeaker labels: Word Diarization Error Rate down 66% in complex meetings versus the previous generation, plus more accurate word-level timestampsOn benchmarks, Microsoft reports a 4.5% average WER on FLEURS, first among the models compared, with Serbian excluded because models output different scripts. It's number 1 on David AI's independent leaderboard (21 languages, unscripted conversations between native speakers) and has the lowest error rate of the models tested on WildASR, which covers noise, accents and linguistic diversity. Microsoft says it's 7.5x faster than Scribe v3, 8.7x faster than GPT-Transcribe and 3.7x faster than Gemini 3.5 Transcribe. Those speed multiples mix Artificial Analysis factors with internal measurements. On speaker labels it's one of the leaders but not the top on every measure, so test it on your own audio.Pricing is $0.10 per hour of audio. It's available now on Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel AI Gateway.Good fit if you transcribe meetings, calls, consultations, podcasts or video captions at volume, especially with lots of domain terms or several languages.Learn more: Microsoft AI announcementP.S. I hunt the latest and greatest launches in tech, SaaS and AI, follow to be notified → @rohanrecommends"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "how does it handle someone switching languages halfway through a sentence"
+          }
+        ]
+      },
+      {
+        "id": "ph-today-8",
+        "date": "2026-12-04",
+        "rank": 8,
         "name": "Rho SAFEs",
         "slug": "rho-safes",
         "tagline": "Send a SAFE as fast as your investor said yes",
@@ -400,42 +436,6 @@
         ]
       },
       {
-        "id": "ph-today-8",
-        "date": "2026-12-04",
-        "rank": 8,
-        "name": "MAI Transcribe 2.5",
-        "slug": "mai-transcribe-2-5",
-        "tagline": "Speech-to-text for 65 languages at $0.10 per audio hour",
-        "description": "MAI Transcribe 2.5 is Microsoft AI's speech recognition model for 65 languages with automatic language detection. Per Microsoft, it transcribes an hour of audio in under 6 seconds, cuts word error rate 23% versus MAI Transcribe 2 on 60 shared languages, supports up to 10,000 biasing keywords and improves speaker diarization. It costs $0.10 per audio hour. Available on Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel AI Gateway.",
-        "category": "Artificial Intelligence • Audio",
-        "categoryFa": "هوش مصنوعی • صدا",
-        "url": "https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/bd74e00b-22eb-47d1-8640-479be9f09bdd.png?auto=format",
-        "screenshots": [
-          "https://ph-files.imgix.net/c309ad3b-0e49-431b-a2bd-a718e9e8d813.jpeg?auto=format",
-          "https://ph-files.imgix.net/fdd1d53e-e816-4302-9233-57a9c4164d3f.png?auto=format",
-          "https://ph-files.imgix.net/1100b158-d581-4481-aa47-ac40862577ed.png?auto=format",
-          "https://ph-files.imgix.net/3d4c5025-93c2-497f-8a43-9f1b7e2d3d7f.png?auto=format",
-          "https://ph-files.imgix.net/04cc70f7-cf56-4250-a025-94ac8d5e350f.png?auto=format",
-          "https://ph-files.imgix.net/26987f6b-2a08-4434-a733-7664e92ad936.png?auto=format"
-        ],
-        "maker": "",
-        "makerTitle": "",
-        "featuredAt": "2026-12-04T08:01:00Z",
-        "votes": 115,
-        "websiteUrl": "https://www.producthunt.com/r/YULYOBB3MLHQVL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "comments": [
-          {
-            "user": "[REDACTED]",
-            "text": "Microsoft AI just released MAI Transcribe 2.5, its newest speech recognition model. Microsoft says it outperforms MAI Transcribe 2 across every dimension.What's new compared with MAI Transcribe 2:Speed: it transcribes an hour of audio in under 6 secondsLanguages: 65, with automatic language detectionAccuracy: a 23% relative reduction in word error rate on the 60 previously supported languagesKeywords: up to 10,000 biasing keywords, which Microsoft says is ten times more than most competing models, for things like product catalogs, drug formularies, CRM contacts and legal glossariesSpeaker labels: Word Diarization Error Rate down 66% in complex meetings versus the previous generation, plus more accurate word-level timestampsOn benchmarks, Microsoft reports a 4.5% average WER on FLEURS, first among the models compared, with Serbian excluded because models output different scripts. It's number 1 on David AI's independent leaderboard (21 languages, unscripted conversations between native speakers) and has the lowest error rate of the models tested on WildASR, which covers noise, accents and linguistic diversity. Microsoft says it's 7.5x faster than Scribe v3, 8.7x faster than GPT-Transcribe and 3.7x faster than Gemini 3.5 Transcribe. Those speed multiples mix Artificial Analysis factors with internal measurements. On speaker labels it's one of the leaders but not the top on every measure, so test it on your own audio.Pricing is $0.10 per hour of audio. It's available now on Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel AI Gateway.Good fit if you transcribe meetings, calls, consultations, podcasts or video captions at volume, especially with lots of domain terms or several languages.Learn more: Microsoft AI announcementP.S. I hunt the latest and greatest launches in tech, SaaS and AI, follow to be notified → @rohanrecommends"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "how does it handle someone switching languages halfway through a sentence"
-          }
-        ]
-      },
-      {
         "id": "ph-today-9",
         "date": "2026-12-04",
         "rank": 9,
@@ -457,7 +457,7 @@
         "maker": "Ankur R",
         "makerTitle": "builder | Ex YC founder, Meta, Roblox",
         "featuredAt": "2026-12-04T08:00:00Z",
-        "votes": 105,
+        "votes": 109,
         "websiteUrl": "https://www.producthunt.com/r/ATJZYJDB7RKBK6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1020,8 +1020,67 @@
       },
       {
         "id": "ph-yesterday-9",
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "rank": 9,
+        "name": "Propello",
+        "slug": "propello-2",
+        "tagline": "Turn Claude / Codex sub into an app builder like lovable ",
+        "description": "Connect Propello once to Claude, Codex, Gemini, or Cursor to build websites and full-stack apps using the AI subscription you already pay for. Propello gives your AI a cloud workspace with sign-in, database, file storage, live previews, and automated design, SEO, speed, and security checks before publishing to your domain. Free to build. Flat $8/mo per live app (40 build hours, 500K monthly visits). Export your code anytime, or use our open-source templates.",
+        "category": "Developer Tools • Artificial Intelligence • GitHub • No-Code",
+        "categoryFa": "ابزار توسعه‌دهندگان • هوش مصنوعی • گیت‌هاب • No-Code",
+        "url": "https://www.producthunt.com/products/propello-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/07e3f748-95a0-446d-bd6f-4d3d54e4daa5/6e3eff1fb779696b868252b22d6f4f605727cc6c2acaf1e6add81de5a70e6cfd.png?auto=format",
+        "screenshots": [
+          "https://ph-files.imgix.net/launch-image-uploads/3af9d27d-88e8-404c-a798-58ee77fd9038/d1316f4761eb8787ed7d8e6e88dbf5bdcc242f5fc7b5a18abce8f2193451e345.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/520140e8-e4a7-44d1-b9d5-904e02379941/a6a0ec69994cfff529398dd8c33dfc64d271988cec66366ac121f71946ef906b.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/fe4c45ce-3b91-4d30-9825-9bffafcaa4e0/f841b22ae306643090af67c1a190449e308e2279720e1e786402d59dd5a95cd4.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/2a6a5ebf-800d-49b3-916e-22d8e7533fd9/a70b844198db08c1e90d0d3739510e412b87163bbc9b904670b45b6ab8ede11f.png?auto=format",
+          "https://ph-files.imgix.net/mcp-draft-media/98be4ce3-7e82-4bc1-8f72-d18dcff4f734.jpeg?auto=format"
+        ],
+        "maker": "Ankur R",
+        "makerTitle": "builder | Ex YC founder, Meta, Roblox",
+        "featuredAt": "2026-12-04T08:00:00Z",
+        "votes": 109,
+        "websiteUrl": "https://www.producthunt.com/r/ATJZYJDB7RKBK6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "Hey Product Hunt,I'm Ankur. I built Propello because people were paying $100 to $200/month on AI app builders while already paying $20/month for Claude, ChatGPT/Codex, or Gemini.What Lovable and Emergent do, and why they cost ~10x moreTools like Lovable and Emergent wrap AI coding and app hosting into a single browser interface. That makes it easy to go from an idea to a live site without setting up servers, databases, or domains.The reason they get expensive is how they meter usage. They buy API tokens and resell them as credits, and hosting or backend usage often draws from that same pool:Every bug fix, layout change, or retry consumes more credits.Active apps regularly reach $100 to $200/month in plan upgrades and top-ups, and live apps can pause if credits run out.By comparison, a $20/month Claude, Codex, or Gemini subscription directly from the AI labs gives you roughly 10x more building capacity, direct access to frontier models, and no extra charge when you iterate or fix bugs.How Propello gives you bothIf you want to use your $20 AI plan directly, the only hurdle is wiring up hosting, sign-in, databases, preview links, security checks, and custom domains yourself.Propello handles that layer for you. It connects to Claude, Codex, Gemini, Cursor, or Antigravity via MCP (https://app.propello.app/mcp):Connect once. Sign in from Claude, ChatGPT/Codex, Gemini, or Cursor. No terminal is required with Claude or ChatGPT.Build and iterate in your AI chat. Propello provisions a cloud workspace with sign-in, a database, file uploads, and shareable preview links. Every edit and bug fix runs on the AI plan you already pay for.Launch to your domain. Before traffic switches over, Propello runs automated checks for mobile layout, SEO, speed, accessibility, and security, tests a private staging build, keeps your live API and Stripe keys out of chat, and rolls back automatically if a health check fails.Simple, flat pricingFree: Build and preview up to 3 projects (2 build hours/month, no card needed).$8/month flat per live app (Launch): 40 build hours/month, 500,000 monthly visits, custom domain, sign-in, 2 GB database storage, and 10 GB file storage. If build hours run out, building pauses until the next month while your live app stays online.Total cost: Propello ($8) + your $20 Claude, Codex, or Gemini subscription = $28/month, which covers more building and traffic than $200/month on credit-based builders. Once an app is live, you can also maintain it using a free Claude or Codex account.Open-source templates if you prefer to host it yourselfIf you are comfortable deploying on Cloudflare, Vercel, or Supabase yourself, we open-sourced our starter templates and AI plugins:TanStack App (web app starter with sign-in and database): https://github.com/propelloapp/tanstack-appAstro Site (website starter): https://github.com/propelloapp/astro-siteAI Plugins (design, SEO, speed, accessibility, and security skills for Claude and Codex): https://github.com/propelloapp/pluginsPair them with your $20 AI subscription and deploy on Cloudflare (our templates are configured for Cloudflare out of the box, with free tiers for hosting, database, and file storage) or Vercel, Supabase, and Resend, which all offer free plans for early apps. On Propello, you can also download a ZIP or clone your repo with Git anytime.Happy to answer any questions about how the MCP workflow, sandboxes, or release checks work."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Looks promising! Lovable's pricing has been steep.I know what I'm doing this weekend! :D"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congratulations on the launch, @ankur_rustagi1 ! How are you managing the conversations? Do they separately from Codex/Claude Code/Gemini, or they can share the conversation so the context is preserved cross the coding agents?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "I live in Claude Code all day building iOS apps, so the \"don't leave Claude Code, just add the MCP once\" model is exactly how I'd want this to work — the last thing I need is another browser IDE. The part that would actually save me is the pre-launch checks: mobile layout, speed, accessibility, plus the auto-rollback if a health check fails. That's the stuff I rush before shipping. Do those checks run on every deploy, or only when traffic switches to a new version?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Cool offering! How much traffic is supported in Launch and Launch Pro? What happens when the app reaches traffic limits?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the launch @ankur_rustagi1Looks like a great fit for PMs and developers! With the current moat to bring your own AI model, Are you primarily targeting technical users, or do you plan to expand to non-technical founders and small businesses?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "I gave it a try and was able to spin up an app very quickly."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "My biggest concern is lock-in. How easy is it to move the core of an app to self hosting in the future? What if propello shuts down etc?"
+          }
+        ]
+      },
+      {
+        "id": "ph-yesterday-10",
+        "date": "2026-12-03",
+        "rank": 10,
         "name": "Faraday for iPhone",
         "slug": "faraday-for-iphone",
         "tagline": "The quickest, most organised inbox for you. Web, Mac, iOS",
@@ -1671,7 +1730,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-04T08:01:00Z",
-        "votes": 305,
+        "votes": 314,
         "websiteUrl": "https://www.producthunt.com/r/DMAT7WFZN3SVSM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -2152,7 +2211,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-11-17T08:01:00Z",
-        "votes": 439,
+        "votes": 442,
         "websiteUrl": "https://www.producthunt.com/r/NWW6YNL6LTJ6TX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -2278,7 +2337,7 @@
           "https://ph-files.imgix.net/launch-image-uploads/e8e94c67-121f-4f3c-ad6c-2e2016b630a5/3d9aa897723adf8b23750155b39be50ba627c570a49b5e31e77568fa35b00bbb.png?auto=format"
         ],
         "maker": "[REDACTED]",
-        "makerTitle": "",
+        "makerTitle": "Founder of the Letter Company",
         "featuredAt": "2026-11-23T08:01:00Z",
         "votes": 431,
         "websiteUrl": "https://www.producthunt.com/r/D6BRBNLRH7WD47?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
@@ -2315,7 +2374,66 @@
             "user": "[REDACTED]",
             "text": "It is very interisting for B2B company. My question is how company suppose to use AI agent? For AIO/LLMO purposes?"
           }
-        ]
+        ],
+        "faDescription": "ابزار Letter Visitors به شما این امکان را می‌دهد که دقیقا متوجه شوید چه کسانی در حال بازدید از وب‌سایت شما هستند. این ابزار به طور هوشمند افراد، شرکت‌های متبوع آن‌ها و حتی ایجنت‌های هوش مصنوعی که صفحات شما را می‌خوانند، شناسایی می‌کند. شما می‌توانید تمامی بازدیدکنندگان را مستقیماً روی خودِ وب‌سایت مشاهده کرده و جلسات رفتاری آن‌ها را بازپخش (Session Replay) کنید. این ویژگی به تیم‌های فروش و پشتیبانی B۲B کمک می‌کند تا تعاملات سریع‌تر و موثرتری با لیدهای داغ برقرار نمایند.",
+        "faComments": [
+          {
+            "user": "کاربر ProductHunt 1",
+            "text": "این ابزار به کسب‌وکارهای زیادی کمک می‌کند تا پیگیری مناسبی روی لیدهای داغ داشته باشند. من به عنوان مدیر موفقیت مشتری (CSM) متوجه شده‌ام که ریزش‌های زیادی در طول فرایند آنبوردینگ رخ می‌دهد. اگر مشتریان در آنبوردینگ گیر کنند، محصول را نخواهند پذیرفت و حتی ارزش آن را تجربه نمی‌کنند، در نتیجه قبل از تبدیل شدن به مشتری واقعی ریزش می‌کنند. اما این نرم‌افزار قطعا تفاوت ایجاد می‌کند و مانند چشمی برای شناسایی محل گیر کردن کاربران عمل می‌کند. فقط یک سوال، آیا این کار شبیه جاسوسی از بازدیدکنندگان نیست؟"
+          },
+          {
+            "user": "کاربر ProductHunt 2",
+            "text": "آیا بازپخش جلسات (Session Replay) با همان قطعه‌کد (Snippet) مربوط به شناسایی بازدیدکننده اجرا می‌شود یا نیاز به نصب جداگانه دارد؟"
+          },
+          {
+            "user": "کاربر ProductHunt 3",
+            "text": "بخش ایجنت‌های هوش مصنوعی توجه من را جلب کرد؛ نمیدانستم می‌شود دید کدام ربات‌ها صفحات را می‌خوانند. وقتی فردی را شناسایی می‌کنید، آیا لید به لینکدین او هم متصل می‌شود؟ برای کسب‌وکارهای B۲B این معمولاً اولین چیزی است که قبل از ارتباط گرفتن بررسی می‌کنم."
+          },
+          {
+            "user": "کاربر ProductHunt 4",
+            "text": "مشاهده بازدیدکنندگان و بازپخش جلسات مستقیماً روی خودِ سایت و بدون نیاز به باز کردن تب جدید، بسیار تمیز و جذاب است."
+          },
+          {
+            "user": "کاربر ProductHunt 5",
+            "text": "انتشار محصولتان را تبریک می‌گویم، ویژگی بسیار ارزشمندی برای استارت‌آپ‌هاست. چه دسته از کاربرانی را «نمی‌توانید» هویت‌سنجی (غیرناشناس) کنید؟"
+          },
+          {
+            "user": "کاربر ProductHunt 6",
+            "text": "آیا علاوه بر این ابزار نیاز به نصب پیکسل ردیاب دیگری دارم یا همین کافی است؟"
+          },
+          {
+            "user": "کاربر ProductHunt 7",
+            "text": "من عاشق این ایده هستم. مشاهده کسانی که واقعاً در سایت هستند بسیار مفید است و پاسخ دادن مستقیم در همان‌جا روش بسیار طبیعی‌تری برای شروع گفتگو به نظر می‌رسد. از اینکه ایجنت‌های هوش مصنوعی را هم شامل کرده‌اید بسیار خرسندم. تبریک می‌گویم و منتظر دیدن روند پیشرفت آن هستم!"
+          },
+          {
+            "user": "کاربر ProductHunt 8",
+            "text": "این ابزار برای شرکت‌های B۲B بسیار جذاب است. سوال من این است که شرکت‌ها چگونه قرار است از ایجنت هوش مصنوعی استفاده کنند؟ آیا برای اهداف بهینه‌سازی موتور هوش مصنوعی (AIO/LLMO) است؟"
+          }
+        ],
+        "aiReview": "مسئله و راه‌حل: اکثر پلتفرم‌های تحلیلی مانند گوگل آنالیتیکس داده‌ها را به صورت ناشناس و در داشبوردی مجزا ارائه می‌دهند که باعث کاهش سرعت عمل تیم‌های فروش B۲B می‌شود. Letter Visitors با ارائه تحلیل‌های آنی، ناشناسی‌زدایی از کاربران و شرکت‌ها، ردیابی ایجنت‌های هوش مصنوعی و بازپخش ویدئویی رفتارهای کاربر مستقیماً روی خودِ وب‌سایت، فرایند تبدیل لید را تسریع می‌کند.\n\nمعماری و تکنولوژی: این ابزار بر پایه یک اسنیپت سبک جاوااسکریپت، ارتباطات Real-time (مانند WebSockets)، پایگاه داده تحلیلی پرسرعت (نظیر ClickHouse برای Session Replay) و الگوریتم‌های Reverse IP Lookup و AI Bot Detection طراحی شده است.\n\nمدل درآمدی: مدل SaaS مبتنی بر اشتراک حجمی (تعداد بازدید ماهانه و تعداد اعضای تیم) همراه با قابلیت‌های پیشرفته مانند غنی‌سازی داده‌ها و اتصال به CRM.\n\nنقاط قوت:\n۱. تجربه کاربری فوق‌العاده با نمایش داده‌ها مستقیماً روی وب‌سایت (In-situ UX).\n۲. شناسایی هوشمند ایجنت‌های هوش مصنوعی و ربات‌های چت GPT.\n۳. ترکیب هویت‌سنجی B۲B با Session Replay در یک جا.\n\nنقاط ضعف:\n۱. دغدغه‌های حریم خصوصی (Privacy Concerns) و حس جاسوسی برای برخی کاربران.\n۲. وابستگی به دقت پایگاه‌های داده IP برای شناسایی شرکت‌ها.\n\nنکته طلایی برای ایران: در ایران به دلیل استفاده زیاد از VPN، الگوریتم‌های شناسایی IP شرکت‌ها چالش‌برانگیز است؛ بنابراین بومی‌سازی این ابزار با تمرکز بر ردیابی رفتار آنبوردینگ (Onboarding Session Replay) و اتصال مستقیم به CRMهای ایرانی یا پیام‌رسان‌های سازمانی می‌تواند ارزش افزوده عظیمی خلق کند.",
+        "iranEquivalent": {
+          "productName": "بینش‌نما B۲B",
+          "description": "پلتفرم بومی تحلیل هوشمند و ناشناسی‌زدایی از بازدیدکنندگان وب‌سایت‌های B۲B در ایران. این ابزار به شرکت‌ها اجازه می‌دهد هویت شرکت‌ها و کاربران بازدیدکننده را روی خودِ وب‌سایت به همراه ضبط جلسه مشاهده کنند. هدف آن افزایش نرخ تبدیل لیدهای داغ و کاهش ریزش مشتریان در مرحله آنبوردینگ است.",
+          "marketOpportunity": "اکثر کسب‌وکارهای B۲B در ایران از عدم دسترسی به داده‌های دقیق رفتار لیدها در وب‌سایت رنج می‌برند. ارائه ابزاری بومی بدون نیاز به ابزارهای تحریم‌شده خارجی، فرصت بزرگی برای جذب شرکت‌های نرم‌افزاری و آژانس‌های دیجیتال مارکتینگ ایجاد می‌کند.",
+          "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+          "targetAudience": "شرکت‌های B۲B، استارت‌آپ‌های SaaS، تیم‌های فروش و مارکتینگ، مدیران موفقیت مشتری (CSM)",
+          "challenges": [
+            "محدودیت‌های شناسایی IP به دلیل استفاده گسترده کاربران ایرانی از VPN",
+            "چالش‌های مربوط به قوانین حریم خصوصی و اعتماد کاربران"
+          ],
+          "monetization": [
+            "اشتراک ماهانه و سالانه بر اساس تعداد بازدیدکننده یکتا",
+            "پلن‌های سازمانی همراه با قابلیت اتصال به CRMهای داخلی"
+          ],
+          "techStack": [
+            "Next.js",
+            "PostgreSQL",
+            "Redis",
+            "ClickHouse",
+            "WebSockets"
+          ],
+          "confidence": 78
+        }
       },
       {
         "id": "ph-month-10",

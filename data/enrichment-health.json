@@ -1,21 +1,16 @@
 {
-  "checkedAt": "2026-12-04T11:19:58.258Z",
-  "latestDataset": "2026-12-04.json",
+  "checkedAt": "2026-12-05T03:50:16.142Z",
+  "latestDataset": "2026-12-05.json",
   "batchLimit": 10,
   "attempted": 10,
-  "succeeded": 9,
-  "failed": 1,
-  "backlogBefore": 192,
-  "backlogAfter": 184,
-  "completedProducts": 986,
-  "missingFaDescription": 107,
-  "missingFaComments": 141,
-  "missingAiReview": 155,
-  "missingIranEquivalent": 110,
-  "failures": [
-    {
-      "slug": "resurf-3",
-      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your pro"
-    }
-  ]
+  "succeeded": 10,
+  "failed": 0,
+  "backlogBefore": 195,
+  "backlogAfter": 185,
+  "completedProducts": 996,
+  "missingFaDescription": 108,
+  "missingFaComments": 142,
+  "missingAiReview": 156,
+  "missingIranEquivalent": 111,
+  "failures": []
 }
