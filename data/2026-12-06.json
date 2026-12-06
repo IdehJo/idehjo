@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "scrapedAt": "2026-12-06T01:51:47.149Z",
+  "scrapedAt": "2026-12-06T03:24:19.664Z",
   "periods": {
     "today": [
       {
@@ -30,7 +30,7 @@
         "maker": "ISLAM HACHIMI",
         "makerTitle": "founder @clipjack.gg & @mycelhq.com",
         "featuredAt": "2026-12-05T08:01:00Z",
-        "votes": 219,
+        "votes": 223,
         "websiteUrl": "https://www.producthunt.com/r/APFP4SG4XNV434?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -94,7 +94,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-05T08:01:00Z",
-        "votes": 197,
+        "votes": 198,
         "websiteUrl": "https://www.producthunt.com/r/3NRFN3CCQGF2YJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -141,12 +141,16 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-05T08:01:00Z",
-        "votes": 180,
+        "votes": 183,
         "websiteUrl": "https://www.producthunt.com/r/UHQX5UYYTPB4RD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Notion Notetaker captures the ideas, decisions and next steps from your team's meetings and builds a long-term memory for you, your team and your agents. It's built into Notion, and Notion says it gets more useful the more you use it.ProblemMeetings are where decisions get made, but the notes often end up in a separate tool, a forgotten doc or nobody's head. When someone, or an AI agent, needs the context later, it's hard to find.SolutionNotetaker records and transcribes your meetings, then gives you a summary with action items and files it in your Notion workspace alongside your tasks, projects and docs. Teammates and AI agents can find it from there.What makes it differentIt lives in the same workspace as your docs and tasks, so there's no extra seat or new tool, per Notion.Meetings become shared docs, such as plans, PRDs or strategy docs, straight from the transcript.It's meant to work with your agents. Notion's page lists Claude, ChatGPT, Grok Bot, Dots and Muse.Key featuresTranscripts with summaries and action itemsTurning transcripts into shared docs and plansNotes filed by your calendar and preferences, with bulk import from other notetakersWorks with Zoom, Google Meet, Microsoft Teams and Slack, and syncs with your calendarMobile capture for in-person and informal conversations, like coffee chatsAdmin controls: a workspace-wide consent notice, custom transcript retention and SSOOn privacy, Notion says meetings are never used to train AI models. It lists SOC 2 (Type 2), GDPR and HIPAA compliance, and TLS encryption.Who it's forTeams that already work in Notion and want meeting notes, tasks and docs in one place, especially teams that use AI agents and want them to have meeting context.Try itStart from the Notion Notetaker page, where you can try it or request a demo.P.S. I hunt the latest and greatest launches in tech, SaaS and AI, follow to be notified → @rohanrecommends"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The mobile capture for in-person chats is the part that caught my eye too — most notetakers only work when there's a calendar invite. Curious how the long-term memory handles it when a decision gets revisited: if we change direction in a later meeting, does an agent asking about it get the latest call or the original transcript? That stale-decision problem is what usually breaks meeting memory for me."
           },
           {
             "user": "[REDACTED]",
@@ -182,7 +186,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-05T08:01:00Z",
-        "votes": 166,
+        "votes": 169,
         "websiteUrl": "https://www.producthunt.com/r/JIGCKAOJH3ND3H?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -240,7 +244,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-05T08:01:00Z",
-        "votes": 123,
+        "votes": 125,
         "websiteUrl": "https://www.producthunt.com/r/U3YGJSTBRX64WO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -407,7 +411,7 @@
         "maker": "Ilya Arbabi",
         "makerTitle": "Building Marsell, an AI marketing team",
         "featuredAt": "2026-12-05T08:01:00Z",
-        "votes": 92,
+        "votes": 93,
         "websiteUrl": "https://www.producthunt.com/r/NK5V63BI3ZJF6F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -464,12 +468,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-05T08:00:00Z",
-        "votes": 88,
+        "votes": 89,
         "websiteUrl": "https://www.producthunt.com/r/3YU7G3DUTT5FVB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey Product Hunt 👋We were checking Polylane’s own stack for older cryptography and wanted a quick way to answer one question. Does the HTTPS connection to our site actually use a post-quantum key exchange?We built arewepostquantum.com so you can check a domain you run. Enter it to see which key exchange a browser-like client gets, which post-quantum groups your server supports when we can test them directly, and what your vendors and related hosts use. The homepage also rechecks well-known sites daily.The MCP server is free and needs no login or API key. Add it to Claude Code, Codex, Cursor, OpenCode or Copilot and ask your agent which of the domains your project uses negotiate post-quantum TLS.Try it at arewepostquantum.com or connect your coding agent. What did you expect to see, and did the result match?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "A lot of the websites we build run on Framer or Webflow, so we can't change the TLS settings ourselves. Does the result explain what the host can change?"
           },
           {
             "user": "[REDACTED]",
@@ -737,7 +745,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-04T08:01:00Z",
-        "votes": 290,
+        "votes": 291,
         "websiteUrl": "https://www.producthunt.com/r/C7UP7HI3LS5JWP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -969,7 +977,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-04T08:01:00Z",
-        "votes": 126,
+        "votes": 128,
         "websiteUrl": "https://www.producthunt.com/r/X55AGRKYQIUCKT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1115,7 +1123,7 @@
         "maker": "BEICHUAN YU",
         "makerTitle": "hiCreator Founder & CEO",
         "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 519,
+        "votes": 520,
         "websiteUrl": "https://www.producthunt.com/r/FHFSWDXZV7XNBF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1790,7 +1798,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-03T08:01:00Z",
-        "votes": 519,
+        "votes": 520,
         "websiteUrl": "https://www.producthunt.com/r/FHFSWDXZV7XNBF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {

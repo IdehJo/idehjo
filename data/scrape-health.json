@@ -1,11 +1,17 @@
 {
   "status": "success",
-  "lastAttemptAt": "2026-12-06T01:51:22.569Z",
-  "lastSuccessAt": "2026-12-06T01:51:47.150Z",
+  "lastAttemptAt": "2026-12-06T03:23:52.554Z",
+  "lastSuccessAt": "2026-12-06T03:24:19.666Z",
   "lastFailureAt": "2026-12-04T11:11:44.619Z",
   "lastFailureReason": null,
   "consecutiveFailures": 0,
   "recentRuns": [
+    {
+      "status": "success",
+      "startedAt": "2026-12-06T03:23:52.554Z",
+      "finishedAt": "2026-12-06T03:24:19.666Z",
+      "error": null
+    },
     {
       "status": "success",
       "startedAt": "2026-12-06T01:51:22.569Z",
@@ -118,12 +124,6 @@
       "status": "success",
       "startedAt": "2026-11-27T04:25:57.400Z",
       "finishedAt": "2026-11-27T04:26:23.240Z",
-      "error": null
-    },
-    {
-      "status": "success",
-      "startedAt": "2026-11-27T03:07:41.009Z",
-      "finishedAt": "2026-11-27T03:08:02.607Z",
       "error": null
     }
   ]
