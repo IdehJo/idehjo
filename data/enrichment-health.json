@@ -1,16 +1,21 @@
 {
-  "checkedAt": "2026-12-06T03:29:50.385Z",
-  "latestDataset": "2026-12-06.json",
+  "checkedAt": "2026-12-07T03:49:43.738Z",
+  "latestDataset": "2026-12-07.json",
   "batchLimit": 10,
   "attempted": 10,
-  "succeeded": 10,
-  "failed": 0,
-  "backlogBefore": 195,
-  "backlogAfter": 185,
-  "completedProducts": 1006,
-  "missingFaDescription": 108,
-  "missingFaComments": 142,
-  "missingAiReview": 156,
-  "missingIranEquivalent": 111,
-  "failures": []
+  "succeeded": 9,
+  "failed": 1,
+  "backlogBefore": 196,
+  "backlogAfter": 187,
+  "completedProducts": 1015,
+  "missingFaDescription": 110,
+  "missingFaComments": 144,
+  "missingAiReview": 158,
+  "missingIranEquivalent": 113,
+  "failures": [
+    {
+      "slug": "myclaw-3-0",
+      "reason": "JSON parse failed: {\n  \"faDescription\": \"پلتفرم MyClaw 3.0 به شما امکان می‌دهد تیم هوش مصنوعی اختصاصی خود را با استفاده از ابزارهایی مانند OpenClaw، Claude Code، Codex، Hermes Agent، Pi و موارد دیگر "
+    }
+  ]
 }
