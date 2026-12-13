@@ -1,16 +1,29 @@
 {
-  "checkedAt": "2026-12-12T12:03:02.470Z",
+  "checkedAt": "2026-12-13T09:54:38.378Z",
   "latestDataset": "2026-12-07.json",
   "batchLimit": 10,
   "attempted": 10,
-  "succeeded": 10,
-  "failed": 0,
-  "backlogBefore": 167,
-  "backlogAfter": 157,
-  "completedProducts": 1045,
-  "missingFaDescription": 80,
-  "missingFaComments": 114,
-  "missingAiReview": 128,
-  "missingIranEquivalent": 83,
-  "failures": []
+  "succeeded": 7,
+  "failed": 3,
+  "backlogBefore": 157,
+  "backlogAfter": 151,
+  "completedProducts": 1051,
+  "missingFaDescription": 73,
+  "missingFaComments": 107,
+  "missingAiReview": 122,
+  "missingIranEquivalent": 76,
+  "failures": [
+    {
+      "slug": "skillland",
+      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your pro"
+    },
+    {
+      "slug": "nashra-3",
+      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your pro"
+    },
+    {
+      "slug": "earth-now",
+      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your pro"
+    }
+  ]
 }
