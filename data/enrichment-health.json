@@ -1,29 +1,29 @@
 {
-  "checkedAt": "2026-12-14T10:12:16.473Z",
-  "latestDataset": "2026-12-07.json",
+  "checkedAt": "2026-12-15T16:19:48.362Z",
+  "latestDataset": "2026-12-15.json",
   "batchLimit": 10,
   "attempted": 10,
   "succeeded": 7,
   "failed": 3,
-  "backlogBefore": 151,
-  "backlogAfter": 146,
-  "completedProducts": 1056,
-  "missingFaDescription": 66,
-  "missingFaComments": 100,
-  "missingAiReview": 117,
-  "missingIranEquivalent": 69,
+  "backlogBefore": 166,
+  "backlogAfter": 162,
+  "completedProducts": 1060,
+  "missingFaDescription": 79,
+  "missingFaComments": 114,
+  "missingAiReview": 132,
+  "missingIranEquivalent": 83,
   "failures": [
     {
-      "slug": "yalqen-browser",
-      "reason": "AI failed: gemini: Gemini gemini-3.6-flash: HTTP 503 | {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAI"
-    },
-    {
       "slug": "contentin-for-agents",
-      "reason": "AI failed: gemini: Gemini gemini-3.6-flash: HTTP 503 | {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAI"
+      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your pro"
     },
     {
       "slug": "episode-2",
-      "reason": "AI failed: gemini: Gemini gemini-3.6-flash: HTTP 503 | {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAI"
+      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your pro"
+    },
+    {
+      "slug": "mistral-clipstral",
+      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your pro"
     }
   ]
 }
