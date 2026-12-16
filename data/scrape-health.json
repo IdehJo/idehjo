@@ -1,11 +1,17 @@
 {
   "status": "failed",
-  "lastAttemptAt": "2026-12-16T09:38:26.401Z",
+  "lastAttemptAt": "2026-12-16T09:55:55.472Z",
   "lastSuccessAt": "2026-12-15T16:09:52.860Z",
-  "lastFailureAt": "2026-12-16T09:38:49.981Z",
-  "lastFailureReason": "Refusing to publish incomplete scrape: - today: expected exactly 10 products, got 3",
-  "consecutiveFailures": 3,
+  "lastFailureAt": "2026-12-16T09:56:16.346Z",
+  "lastFailureReason": "Refusing to publish incomplete scrape: - today: expected exactly 10 products, got 2",
+  "consecutiveFailures": 4,
   "recentRuns": [
+    {
+      "status": "failed",
+      "startedAt": "2026-12-16T09:55:55.472Z",
+      "finishedAt": "2026-12-16T09:56:16.346Z",
+      "error": "Refusing to publish incomplete scrape: - today: expected exactly 10 products, got 2"
+    },
     {
       "status": "failed",
       "startedAt": "2026-12-16T09:38:26.401Z",
@@ -118,12 +124,6 @@
       "status": "success",
       "startedAt": "2026-12-07T02:00:10.568Z",
       "finishedAt": "2026-12-07T02:00:35.706Z",
-      "error": null
-    },
-    {
-      "status": "success",
-      "startedAt": "2026-12-06T03:23:52.554Z",
-      "finishedAt": "2026-12-06T03:24:19.666Z",
       "error": null
     }
   ]
