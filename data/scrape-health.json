@@ -1,11 +1,29 @@
 {
-  "status": "success",
-  "lastAttemptAt": "2026-12-15T16:09:24.738Z",
+  "status": "failed",
+  "lastAttemptAt": "2026-12-16T09:38:26.401Z",
   "lastSuccessAt": "2026-12-15T16:09:52.860Z",
-  "lastFailureAt": "2026-12-14T10:07:59.363Z",
-  "lastFailureReason": null,
-  "consecutiveFailures": 0,
+  "lastFailureAt": "2026-12-16T09:38:49.981Z",
+  "lastFailureReason": "Refusing to publish incomplete scrape: - today: expected exactly 10 products, got 3",
+  "consecutiveFailures": 3,
   "recentRuns": [
+    {
+      "status": "failed",
+      "startedAt": "2026-12-16T09:38:26.401Z",
+      "finishedAt": "2026-12-16T09:38:49.981Z",
+      "error": "Refusing to publish incomplete scrape: - today: expected exactly 10 products, got 3"
+    },
+    {
+      "status": "failed",
+      "startedAt": "2026-12-16T09:23:22.423Z",
+      "finishedAt": "2026-12-16T09:23:26.322Z",
+      "error": "Refusing to publish incomplete scrape: - today: expected exactly 10 products, got 1 - yesterday: expected at least 3 products, got 0 - week: expected at least 5 products, got 0 - month: expected at least 5 products, got 0 - year: expected at least 5 products, got 0"
+    },
+    {
+      "status": "failed",
+      "startedAt": "2026-12-16T09:17:57.438Z",
+      "finishedAt": "2026-12-16T09:18:22.361Z",
+      "error": "Refusing to publish incomplete scrape: - today: expected exactly 10 products, got 1"
+    },
     {
       "status": "success",
       "startedAt": "2026-12-15T16:09:24.738Z",
@@ -106,24 +124,6 @@
       "status": "success",
       "startedAt": "2026-12-06T03:23:52.554Z",
       "finishedAt": "2026-12-06T03:24:19.666Z",
-      "error": null
-    },
-    {
-      "status": "success",
-      "startedAt": "2026-12-06T01:51:22.569Z",
-      "finishedAt": "2026-12-06T01:51:47.150Z",
-      "error": null
-    },
-    {
-      "status": "success",
-      "startedAt": "2026-12-05T03:44:38.419Z",
-      "finishedAt": "2026-12-05T03:45:06.916Z",
-      "error": null
-    },
-    {
-      "status": "success",
-      "startedAt": "2026-12-05T02:35:58.760Z",
-      "finishedAt": "2026-12-05T02:36:27.208Z",
       "error": null
     }
   ]
