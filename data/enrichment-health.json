@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-16T10:05:27.155Z",
-  "latestDataset": "2026-12-15.json",
+  "checkedAt": "2026-12-17T02:49:28.398Z",
+  "latestDataset": "2026-12-17.json",
   "batchLimit": 10,
   "attempted": 10,
   "succeeded": 8,
   "failed": 2,
-  "backlogBefore": 172,
-  "backlogAfter": 165,
-  "completedProducts": 1067,
-  "missingFaDescription": 81,
-  "missingFaComments": 116,
-  "missingAiReview": 135,
-  "missingIranEquivalent": 85,
+  "backlogBefore": 177,
+  "backlogAfter": 171,
+  "completedProducts": 1073,
+  "missingFaDescription": 85,
+  "missingFaComments": 120,
+  "missingAiReview": 141,
+  "missingIranEquivalent": 89,
   "failures": [
     {
-      "slug": "corner-cool",
-      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your pro"
+      "slug": "readywhen-5",
+      "reason": "AI failed: gemini: Gemini gemini-3.6-flash: HTTP 503 | {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAI"
     },
     {
-      "slug": "readywhen-5",
+      "slug": "rook-for-agent-assurance",
       "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your pro"
     }
   ]
