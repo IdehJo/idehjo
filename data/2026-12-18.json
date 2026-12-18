@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "scrapedAt": "2026-12-17T23:47:13.675Z",
+  "scrapedAt": "2026-12-18T01:39:11.189Z",
   "periods": {
     "today": [
       {
@@ -27,7 +27,7 @@
         "maker": "Daria Dashko",
         "makerTitle": "sales manager",
         "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 478,
+        "votes": 484,
         "websiteUrl": "https://www.producthunt.com/r/ZFMCYY5JED54E4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -87,12 +87,20 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 352,
+        "votes": 364,
         "websiteUrl": "https://www.producthunt.com/r/FB3QWCCWGF7LAO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey Product Hunt 👋I’m Eileen, Founder & CEO of Ateve. Before starting Ateve, I spent years working on the core infrastructure and algorithms behind a search engine for AI. And it now serves 40,000+ enterprises and 1 Million+ developers. (Grateful to have been named to both Forbes 30 Under 30 and Hurun Under25s in 2025 along the way.)Building search infra at that scale taught me one simple thing: the smarter AI gets, the more it needs to search.But human search engines weren't built for agents.When you plug traditional search into an agent, it dumps entire web pages and noisy HTML into the context window. Tokens burn fast, latency spikes, and critical details (like a table’s units or footnotes) get lost in summarization.That’s WHY we built Ateve specifically as a search engine for AI agents. Instead of handing your agent a pile of links and bloated pages, we focus on three things that actually matter in production:Token-efficient Highlights: Pull only the exact, high-signal snippets an agent needs (e.g., one row from a pricing table plus its footnote)—not a 15k-token markdown dump.Better Retrieval & Freshness: Built for live, fast-changing web data—from fresh SDK docs to breaking market filings—with clean source provenance attached to every claim.Agent-Native Ranking & MCP: Surfaced and structured so agents can plug it straight into their reasoning loops (including MCP support) without choking on boilerplate noise.We’re excited to bring Ateve to Product Hunt and build it alongside the community. If you’re shipping AI agents, give it a spin and tell us:Was the information relevant and fresh enough for your task?How much context/token overhead did you save compared to your current setup?What search capabilities would make your agent even more reliable?Your feedback directly shapes what we ship next.🎁 Product Hunt Launch Offer: Get 2,000 free requests to try Ateve during our launch!👉 Try Ateve: https://ateve.ai/Huge thanks to our hunter Chris Messina for hunting us, and thank you all for checking us out! We’ll be here all day answering questions. 🙌"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The pricing-table example is the part that sold me — a row without its unit or footnote is worse than no result, because the agent will answer confidently from it. How do you decide snippet boundaries when the qualifier that changes the meaning lives in a separate caption or footnote rather than next to the value itself?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the launch! Is it possible to return the full HTML of the page? This can be valueable for a number of usecases, say, what kind of ads a page is running and whatnot"
           },
           {
             "user": "[REDACTED]",
@@ -113,14 +121,6 @@
           {
             "user": "[REDACTED]",
             "text": "Nice to see an alternative to Exa. You could list your API as an Actor on Apify; this skill will do most of the work: https://github.com/zenisjan/agent-skills/blob/add-apify-api-to-server-actor/skills/apify-api-to-server-actor/SKILL.md"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Interesting approach. Search built specifically for AI agents makes a lot of sense especially when it comes to reducing token usage and improving accuracy. Great work, Eileen and Team. Wishing you a successful launch 💯"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "how does this handle parallel requests? we have multiple agents doing research at the same time and rate limits have been a bit of a headache with our current provider. @suta_w congrats btw"
           }
         ]
       },
@@ -147,7 +147,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 279,
+        "votes": 287,
         "websiteUrl": "https://www.producthunt.com/r/RQE36G2E46GO6Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -210,7 +210,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 245,
+        "votes": 246,
         "websiteUrl": "https://www.producthunt.com/r/UVXJM4EJRDLTRY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -272,7 +272,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 243,
+        "votes": 244,
         "websiteUrl": "https://www.producthunt.com/r/7A6NUATTUSDD2K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -333,7 +333,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 136,
+        "votes": 138,
         "websiteUrl": "https://www.producthunt.com/r/HYPUG4GYSTRO7U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -380,12 +380,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 135,
+        "votes": 137,
         "websiteUrl": "https://www.producthunt.com/r/VZFDHZMVPSCQTZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hi Product Hunt 👋 We're the Infino team. Some of us helped build AWS OpenSearch, and in November we launched Infino here: an open-source retrieval engine that keeps data as Parquet on object storage, with search indexes inside the files.The question we kept getting from OpenSearch teams was: can we have that without rewriting our stack? Clusters get expensive because Lucene keeps every index on node disks, replicas copy the data again, and scaling means moving shards around.So we built a plugin, not a fork. Infino for OpenSearch installs into a released OpenSearch and swaps the storage underneath. Your indices become Infino tables on S3, GCS, local disk or an Infino Cloud account. Your queries, Dashboards, security plugin and clients don't change. Nodes become stateless: start an empty node and it brings every index back from storage.The numbers:Cost: full-text search at 1 PB comes to about $398K a month on Infino vs $3.83M on Amazon OpenSearch Service, at list prices (calculator)Speed: median latency on 10M docs, one OpenSearch 3.9 node, Lucene vs Infino. A sum + avg aggregation goes from 89 ms to 1.6 ms, a range query with a total from 32 ms to 2.8 ms, and a match with a scoped sum from 35 ms to 11.8 ms. Lucene still wins on a match with an exact total count.Try it:Docker: docker compose up from the repo, with nothing else to install (quick start)Walkthrough: load 100,000 sample log events and run full-text, aggregations, vector, hybrid and SQL (getting started)Hosted storage: point the plugin at Infino Cloud, free to startHonest status: a query the plugin doesn't serve yet is refused with an error that names it, and we publish the OpenSearch tests it doesn't pass yet, each with its reason.Apache-2.0 on GitHub. Tell us about your OpenSearch cluster and what it costs you to run. We're here all day to answer.Links:Infino: github.com/infino-ai/infinoInfino for OpenSearch: github.com/infino-ai/opensearch-infino"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The plugin-not-a-fork angle is the part that would actually get this tried — keeping clients, Dashboards, mappings and aliases unchanged removes most of the migration fear. I also appreciate the honest note that unsupported queries are refused with a named error rather than silently approximated. How fresh is newly indexed data for search and aggregations once it is landing on object storage — near-real-time like OpenSearch users expect, or is there a commit/flush window to plan around?"
           },
           {
             "user": "[REDACTED]",
@@ -434,7 +438,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 128,
+        "votes": 130,
         "websiteUrl": "https://www.producthunt.com/r/5YJODH3SWE723P?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -583,7 +587,7 @@
         "maker": "Iya Khorova",
         "makerTitle": "Product Manager at G-MOS",
         "featuredAt": "2026-12-16T08:01:00Z",
-        "votes": 373,
+        "votes": 374,
         "websiteUrl": "https://www.producthunt.com/r/MXFWOO4UVRHBAY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -895,7 +899,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-16T08:01:00Z",
-        "votes": 184,
+        "votes": 185,
         "websiteUrl": "https://www.producthunt.com/r/K2DHW5OAQKPS5G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1174,7 +1178,7 @@
         "maker": "Daria Dashko",
         "makerTitle": "sales manager",
         "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 478,
+        "votes": 484,
         "websiteUrl": "https://www.producthunt.com/r/ZFMCYY5JED54E4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1417,7 +1421,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-16T08:01:00Z",
-        "votes": 373,
+        "votes": 374,
         "websiteUrl": "https://www.producthunt.com/r/MXFWOO4UVRHBAY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1481,7 +1485,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-15T08:01:00Z",
-        "votes": 373,
+        "votes": 374,
         "websiteUrl": "https://www.producthunt.com/r/JH42WLFMOAX7LK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1520,8 +1524,68 @@
       },
       {
         "id": "ph-week-7",
-        "date": "2026-12-11",
+        "date": "2026-12-17",
         "rank": 7,
+        "name": "Ateve",
+        "slug": "ateve",
+        "tagline": "Search built for AI Agents for a fraction of the cost of Exa",
+        "description": "Ateve is building agent-native search that's more accurate, up-to-date, and reliable than anything designed for humans. And we offer it at a fraction of the cost. Ateve provides search APIs for AI agents and LLMs. Developers can use Web Search to find recent information, retrieve original sources, and ground their agents' responses in web content.",
+        "category": "API • Artificial Intelligence • Search",
+        "categoryFa": "API • هوش مصنوعی • Search",
+        "url": "https://www.producthunt.com/products/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format",
+        "screenshots": [
+          "https://ph-files.imgix.net/launch-image-uploads/123800ee-b4a5-453c-9bd6-27e66106235a/b9446619cd90047f5f21a6bbd944becd2bbf24f17abb7392df43d369494f1b9e.jpeg?auto=format",
+          "https://ph-files.imgix.net/090e0f53-337d-45ac-8955-5cae5d6b3f46.png?auto=format",
+          "https://ph-files.imgix.net/ad9ea763-f064-4a5d-9987-266ea47b3c2e.png?auto=format",
+          "https://ph-files.imgix.net/0f154f6b-7351-43d8-a5da-33bdf91dfd4c.png?auto=format",
+          "https://ph-files.imgix.net/60fc77d5-011e-438f-9048-f2b1c1cbdd1a.png?auto=format",
+          "https://ph-files.imgix.net/d67c220e-83d9-4d41-a9f4-d7f1eab08cef.png?auto=format"
+        ],
+        "maker": "[REDACTED]",
+        "makerTitle": "",
+        "featuredAt": "2026-12-17T08:01:00Z",
+        "votes": 364,
+        "websiteUrl": "https://www.producthunt.com/r/FB3QWCCWGF7LAO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "Hey Product Hunt 👋I’m Eileen, Founder & CEO of Ateve. Before starting Ateve, I spent years working on the core infrastructure and algorithms behind a search engine for AI. And it now serves 40,000+ enterprises and 1 Million+ developers. (Grateful to have been named to both Forbes 30 Under 30 and Hurun Under25s in 2025 along the way.)Building search infra at that scale taught me one simple thing: the smarter AI gets, the more it needs to search.But human search engines weren't built for agents.When you plug traditional search into an agent, it dumps entire web pages and noisy HTML into the context window. Tokens burn fast, latency spikes, and critical details (like a table’s units or footnotes) get lost in summarization.That’s WHY we built Ateve specifically as a search engine for AI agents. Instead of handing your agent a pile of links and bloated pages, we focus on three things that actually matter in production:Token-efficient Highlights: Pull only the exact, high-signal snippets an agent needs (e.g., one row from a pricing table plus its footnote)—not a 15k-token markdown dump.Better Retrieval & Freshness: Built for live, fast-changing web data—from fresh SDK docs to breaking market filings—with clean source provenance attached to every claim.Agent-Native Ranking & MCP: Surfaced and structured so agents can plug it straight into their reasoning loops (including MCP support) without choking on boilerplate noise.We’re excited to bring Ateve to Product Hunt and build it alongside the community. If you’re shipping AI agents, give it a spin and tell us:Was the information relevant and fresh enough for your task?How much context/token overhead did you save compared to your current setup?What search capabilities would make your agent even more reliable?Your feedback directly shapes what we ship next.🎁 Product Hunt Launch Offer: Get 2,000 free requests to try Ateve during our launch!👉 Try Ateve: https://ateve.ai/Huge thanks to our hunter Chris Messina for hunting us, and thank you all for checking us out! We’ll be here all day answering questions. 🙌"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The pricing-table example is the part that sold me — a row without its unit or footnote is worse than no result, because the agent will answer confidently from it. How do you decide snippet boundaries when the qualifier that changes the meaning lives in a separate caption or footnote rather than next to the value itself?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the launch! Is it possible to return the full HTML of the page? This can be valueable for a number of usecases, say, what kind of ads a page is running and whatnot"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "congrats! can it handle things like youtube video fetch?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Can it find information that usual search engines miss? amazing launch"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Good luck 🍀"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Great work on this and congrats on the launch! 🎉Loving the easy setup, intuitive interface, and fast performance! 👍💯"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Nice to see an alternative to Exa. You could list your API as an Actor on Apify; this skill will do most of the work: https://github.com/zenisjan/agent-skills/blob/add-apify-api-to-server-actor/skills/apify-api-to-server-actor/SKILL.md"
+          }
+        ]
+      },
+      {
+        "id": "ph-week-8",
+        "date": "2026-12-11",
+        "rank": 8,
         "name": "Altertable",
         "slug": "altertable",
         "tagline": "The agentic platform that puts your company data to work",
@@ -1578,66 +1642,6 @@
           {
             "user": "[REDACTED]",
             "text": "DuckDB underneath is a good sign. federating across S3 and existing warehouses without copying everything first is what usually kills these projects in practice. how does the semantic layer stay in sync when someone renames a column upstream?"
-          }
-        ]
-      },
-      {
-        "id": "ph-week-8",
-        "date": "2026-12-17",
-        "rank": 8,
-        "name": "Ateve",
-        "slug": "ateve",
-        "tagline": "Search built for AI Agents for a fraction of the cost of Exa",
-        "description": "Ateve is building agent-native search that's more accurate, up-to-date, and reliable than anything designed for humans. And we offer it at a fraction of the cost. Ateve provides search APIs for AI agents and LLMs. Developers can use Web Search to find recent information, retrieve original sources, and ground their agents' responses in web content.",
-        "category": "API • Artificial Intelligence • Search",
-        "categoryFa": "API • هوش مصنوعی • Search",
-        "url": "https://www.producthunt.com/products/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format",
-        "screenshots": [
-          "https://ph-files.imgix.net/launch-image-uploads/123800ee-b4a5-453c-9bd6-27e66106235a/b9446619cd90047f5f21a6bbd944becd2bbf24f17abb7392df43d369494f1b9e.jpeg?auto=format",
-          "https://ph-files.imgix.net/090e0f53-337d-45ac-8955-5cae5d6b3f46.png?auto=format",
-          "https://ph-files.imgix.net/ad9ea763-f064-4a5d-9987-266ea47b3c2e.png?auto=format",
-          "https://ph-files.imgix.net/0f154f6b-7351-43d8-a5da-33bdf91dfd4c.png?auto=format",
-          "https://ph-files.imgix.net/60fc77d5-011e-438f-9048-f2b1c1cbdd1a.png?auto=format",
-          "https://ph-files.imgix.net/d67c220e-83d9-4d41-a9f4-d7f1eab08cef.png?auto=format"
-        ],
-        "maker": "[REDACTED]",
-        "makerTitle": "",
-        "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 352,
-        "websiteUrl": "https://www.producthunt.com/r/FB3QWCCWGF7LAO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "comments": [
-          {
-            "user": "[REDACTED]",
-            "text": "Hey Product Hunt 👋I’m Eileen, Founder & CEO of Ateve. Before starting Ateve, I spent years working on the core infrastructure and algorithms behind a search engine for AI. And it now serves 40,000+ enterprises and 1 Million+ developers. (Grateful to have been named to both Forbes 30 Under 30 and Hurun Under25s in 2025 along the way.)Building search infra at that scale taught me one simple thing: the smarter AI gets, the more it needs to search.But human search engines weren't built for agents.When you plug traditional search into an agent, it dumps entire web pages and noisy HTML into the context window. Tokens burn fast, latency spikes, and critical details (like a table’s units or footnotes) get lost in summarization.That’s WHY we built Ateve specifically as a search engine for AI agents. Instead of handing your agent a pile of links and bloated pages, we focus on three things that actually matter in production:Token-efficient Highlights: Pull only the exact, high-signal snippets an agent needs (e.g., one row from a pricing table plus its footnote)—not a 15k-token markdown dump.Better Retrieval & Freshness: Built for live, fast-changing web data—from fresh SDK docs to breaking market filings—with clean source provenance attached to every claim.Agent-Native Ranking & MCP: Surfaced and structured so agents can plug it straight into their reasoning loops (including MCP support) without choking on boilerplate noise.We’re excited to bring Ateve to Product Hunt and build it alongside the community. If you’re shipping AI agents, give it a spin and tell us:Was the information relevant and fresh enough for your task?How much context/token overhead did you save compared to your current setup?What search capabilities would make your agent even more reliable?Your feedback directly shapes what we ship next.🎁 Product Hunt Launch Offer: Get 2,000 free requests to try Ateve during our launch!👉 Try Ateve: https://ateve.ai/Huge thanks to our hunter Chris Messina for hunting us, and thank you all for checking us out! We’ll be here all day answering questions. 🙌"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "congrats! can it handle things like youtube video fetch?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Can it find information that usual search engines miss? amazing launch"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Good luck 🍀"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Great work on this and congrats on the launch! 🎉Loving the easy setup, intuitive interface, and fast performance! 👍💯"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Nice to see an alternative to Exa. You could list your API as an Actor on Apify; this skill will do most of the work: https://github.com/zenisjan/agent-skills/blob/add-apify-api-to-server-actor/skills/apify-api-to-server-actor/SKILL.md"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Interesting approach. Search built specifically for AI agents makes a lot of sense especially when it comes to reducing token usage and improving accuracy. Great work, Eileen and Team. Wishing you a successful launch 💯"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "how does this handle parallel requests? we have multiple agents doing research at the same time and rate limits have been a bit of a headache with our current provider. @suta_w congrats btw"
           }
         ]
       },
@@ -1788,7 +1792,7 @@
         "maker": "Sam Park",
         "makerTitle": "Co-founder, Freebuff",
         "featuredAt": "2026-12-08T08:01:00Z",
-        "votes": 666,
+        "votes": 667,
         "websiteUrl": "https://www.producthunt.com/r/RD6EF55BQSF572?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1974,7 +1978,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-17T08:01:00Z",
-        "votes": 478,
+        "votes": 484,
         "websiteUrl": "https://www.producthunt.com/r/ZFMCYY5JED54E4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -2317,7 +2321,65 @@
             "user": "[REDACTED]",
             "text": "I tried it out. I like how autonomous it is, I didn't have to do too much to get it going."
           }
-        ]
+        ],
+        "faDescription": "Agent Assurance برای تیم‌هایی طراحی شده که هوش مصنوعی‌های آن‌ها اقدامات واقعی مانند ایجاد تیکت یا به‌روزرسانی رکوردها را انجام می‌دهند. این ابزار کد یا مشخصات ایجنت شما را می‌خواند، سناریوهای تست شامل حملات امنیتی مبتنی بر OWASP و MITRE ATLAS را می‌نویسد و ایجنت واقعی شما را در برابر آن‌ها اجرا می‌کند. هر نتیجه با فایل‌ها و رکوردهایی که ایجنت دستکاری کرده است، تطبیق داده می‌شود و مواردی که قابل تأیید نیستند از نرخ موفقیت حذف می‌شوند. راه‌اندازی تنها با یک دستور npm انجام می‌شود و ۷ روز رایگان با ۱۰,۰۰۰ اعتبار در اختیار شما قرار می‌گیرد.",
+        "faComments": [
+          {
+            "user": "کاربر ProductHunt 1",
+            "text": "سلام، من جی سینگ، هم‌بنیان‌گذار TestMu AI هستم و امروز Agent Assurance را برای همه باز می‌کنیم. 🙌 ایجنت‌ها اکنون می‌توانند کد ویرایش کنند، رکوردهای CRM را به‌روزرسانی کنند و تغییرات را به سیستم‌های زنده اعمال کنند، اما ما هنوز کار آن‌ها را با خواندن گزارش‌هایی که خودشان ارائه می‌دهند بررسی می‌کنیم. این روش در لحظه‌ای که ایجنت ادعا می‌کند یک لید را واجد شرایط کرده و به فروش واگذار کرده، اما فقط وضعیت را تغییر داده، فرو می‌ریزد، زیرا ایجنت همان لاگی را که شما می‌خوانید نوشته است. بنابراین ما Agent Assurance را ساختیم تا بررسی کند چه چیزی واقعاً تغییر کرده است. آن را به ایجنت خود نشان دهید تا کد یا مشخصات را بخواند، موارد تست را بنویسد، ایجنت واقعی را اجرا کند و فایل‌ها، رکوردها و ابزارهایی که دستکاری کرده را تأیید کند. آنچه دریافت می‌کنید: ➡️ تست‌هایی که از کد یا مشخصات شما برای شما نوشته می‌شوند، شامل موارد حاشیه‌ای ➡️ حملات در هر اجرا، از جمله تزریق پرامپت، جیل‌بریک و نشت داده، که به OWASP و MITRE ATLAS نگاشت شده‌اند ➡️ نتایج صادقانه: هر چیزی که نمی‌تواند تأیید شود به عنوان «غیرقابل تأیید» علامت‌گذاری شده و از نرخ موفقیت خارج می‌شود ➡️ سازگار با جریان کاری شما: از ترمینال اجرا کنید، شواهد را در مرورگر بررسی کنید و انتشارات را در CI کنترل کنید. این برای هر کسی ساخته شده که ایجنت‌هایی با اقدامات واقعی منتشر می‌کند و برای تیم‌های تضمین کیفیت و پلتفرم که قبل از انتشار تأیید می‌کنند. برای امتحان، دستور npm install -g @testmuai/rook@latest (یا brew install lambdatest/rook/rook) را اجرا کنید، سپس آزمایش رایگان ۷ روزه را در وب‌اپ Rook با ۱۰,۰۰۰ اعتبار شروع کنید. اگر در Claude Code، Codex CLI یا Gemini CLI کار می‌کنید، npx @testmuai/rook-skill به شما اجازه می‌دهد از آنجا اجرا کنید. مشتاق شنیدن این هستیم که روی ایجنت‌های شما چگونه عمل می‌کند، از جمله کدام تست‌ها از قلم افتادند، با کدام احکام اختلاف نظر دارید و چه چیزی را نمی‌توانست تأیید کند. جزئیات بیشتر ➡️ https://www.testmuai.com/agent-assurance/"
+          },
+          {
+            "user": "کاربر ProductHunt 2",
+            "text": "تست کردن آنچه ایجنت‌ها واقعاً انجام می‌دهند و نه فقط آنچه می‌گویند، شکاف واقعی است 👏 تبریک می‌گویم"
+          },
+          {
+            "user": "کاربر ProductHunt 3",
+            "text": "هیجان‌زده‌ام که این راه‌اندازی را زنده می‌بینم! 🚀 کار سخت زیادی در ساختن این محصول صرف شده است. مشتاقم ببینم Rook چه تأثیری در فضای تضمین ایجنت‌ها (Agent Assurance) می‌گذارد. ❤️"
+          },
+          {
+            "user": "کاربر ProductHunt 4",
+            "text": "اعتماد بزرگ‌ترین مانع و همچنین تمایز واقعی برای پذیرش واقعی هوش مصنوعی در حال حاضر است، و این محصول استقرار ایجنت‌ها در محیط تولید را بسیار استرس‌کم‌تر می‌کند. به انتشار ایجنت‌ها با اطمینان و شواهد بیشتر با استفاده از Rook!"
+          },
+          {
+            "user": "کاربر ProductHunt 5",
+            "text": "آنچه بیش از همه درباره Rook دوست دارم، مسئله‌ای است که سعی در حل آن داریم. هوش مصنوعی می‌تواند سناریوهای تست تولید کند، اما تولید سناریو بخش سخت کار نیست. تولید سناریوهایی که واقعاً معنادار باشند، موارد صحیح را پوشش دهند و قابل اعتماد باشند، چیزی است که واقعاً اهمیت دارد. اینجاست که می‌بینم Rook تفاوت ایجاد می‌کند. پتانسیل تغییر نحوه رویکرد تیم‌ها به تست‌گذاری بسیار بزرگ است. تلاش دستی کمتر، پوشش بهتر و تمرکز بیشتر بر اعتبارسنجی آنچه واقعاً اهمیت دارد. هنوز کار زیادی برای ساختن و بهبود باقی مانده است، اما واقعاً هیجان‌زده‌ام درباره آنچه در حال ایجاد آن هستیم. باور دارم Rook می‌تواند چیزی واقعاً ارزشمند برای جامعه تضمین کیفیت و مهندسی شود."
+          },
+          {
+            "user": "کاربر ProductHunt 6",
+            "text": "این بخشی از ساختن با ایجنت‌هاست که من مدام به‌صورت دستی چک می‌کنم — آیا ایجنت واقعاً کار را انجام داده است، نه فقط اینکه ادعا کرده انجام داده است. بررسی اثرات جانبی واقعی به جای اعتماد به لاگ‌های خود ایجنت تصمیم درستی به نظر می‌رسد و علامت‌گذاری «غیرقابل تأیید» به جای گرد کردن به سبز، صادقانه و تازه است. کنجکاویم ببینم در اجراهای طولانی چندمرحله‌ای که خطا فقط نزدیک به انتها ظاهر می‌شود، چگونه عمل می‌کند."
+          },
+          {
+            "user": "کاربر ProductHunt 7",
+            "text": "این در عصر هوش مصنوعی بسیار مفید خواهد بود، زیرا تأیید آنچه ایجنت انجام داده است بسیار حیاتی‌تر از این است که بگوید آن کار را انجام داده است."
+          },
+          {
+            "user": "کاربر ProductHunt 8",
+            "text": "آن را امتحان کردم. دوست دارم چقدر خودکار است، مجبور نبودم کار زیادی برای راه‌اندازی آن انجام دهم."
+          }
+        ],
+        "aiReview": "مسئله اصلی این است که ایجنت‌های هوش مصنوعی اغلب ادعاهای نادرست درباره اقدامات انجام‌شده دارند و لاگ‌های خودشان قابل اعتماد نیستند؛ راه‌حل Rook با بررسی مستقیم اثرات جانبی (Side Effects) روی دیتابیس و فایل‌ها، شفافیت و اطمینان را ایجاد می‌کند. از نظر معماری، این محصول از یک لایه تحلیل کد برای تولید خودکار تست‌ها و یک لایه اجرای ایجنت واقعی برای شبیه‌سازی سناریوهای حمله (مانند تزریق پرامپت) استفاده می‌کند که با استانداردهای OWASP و MITRE ATLAS هم‌راستا است. مدل درآمدی بر اساس اعتبار مصرفی (Credit-based) و اشتراک سازمانی است که برای تیم‌های توسعه‌دهنده جذاب است. نقاط قوت شامل خودکارسازی کامل فرآیند تست، شفافیت در نتایج (تفکیک موارد قابل و غیرقابل تأیید) و یکپارچگی با CI/CD است. نقاط ضعف ممکن است شامل پیچیدگی تنظیمات اولیه برای ایجنت‌های پیچیده و هزینه بالای اعتبار در مقیاس بزرگ باشد. نکته طلایی برای ایران: تمرکز بر امنیت سایبری و عدم اعتماد به خروجی‌های خام هوش مصنوعی، می‌تواند این محصول را به یک ابزار حیاتی برای شرکت‌های فین‌تک و بانک‌های دیجیتال تبدیل کند که حساسیت بالایی به خطای سیستم‌های خودکار دارند.",
+        "iranEquivalent": {
+          "productName": "روک‌ایران (Rook Iran)",
+          "description": "روک‌ایران یک پلتفرم هوشمند برای تست و تضمین کیفیت ایجنت‌های هوش مصنوعی است که بر تأیید اقدامات واقعی آن‌ها تمرکز دارد. این سیستم با خواندن کد ایجنت، سناریوهای تست و حملات امنیتی خودکار تولید می‌کند و نتایج را با داده‌های واقعی مقایسه می‌نماید. هدف اصلی آن کاهش ریسک‌های امنیتی و افزایش اعتماد به سیستم‌های خودکار در سازمان‌هاست.",
+          "marketOpportunity": "با رشد سریع استفاده از ربات‌های هوشمند در شرکت‌های ایرانی، نیاز به ابزارهای تخصصی برای تست و امنیت این ایجنت‌ها بسیار بالاست. بازار فعلی فاقد ابزارهای بومی و قابل اعتمادی است که بتوانند ریسک‌های ناشی از خطای ایجنت‌ها را مدیریت کنند.",
+          "estimatedBudget": "۳ تا ۵ میلیارد تومان",
+          "targetAudience": "تیم‌های مهندسی نرم‌افزار، شرکت‌های فین‌تک، استارتاپ‌های هوش مصنوعی و سازمان‌هایی که از ربات‌های چت و اتوماسیون هوشمند استفاده می‌کنند.",
+          "challenges": [
+            "محدودیت‌های دسترسی به مدل‌های زبانی بزرگ خارجی و نیاز به استفاده از مدل‌های بومی یا محلی",
+            "مقاومت سازمان‌ها در پذیرش ابزارهای جدید تست و نیاز به آموزش فرهنگ تضمین کیفیت هوش مصنوعی"
+          ],
+          "monetization": [
+            "مدل اشتراک ماهانه بر اساس تعداد ایجنت‌های تست‌شده و حجم اعتبار مصرفی",
+            "فروش لایسنس سازمانی (On-premise) برای شرکت‌های بزرگ با نیازهای امنیتی بالا"
+          ],
+          "techStack": [
+            "Next.js",
+            "PostgreSQL",
+            "LangChain",
+            "Docker"
+          ],
+          "confidence": 80
+        }
       },
       {
         "id": "ph-month-10",
