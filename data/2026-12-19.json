@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "scrapedAt": "2026-12-18T23:50:26.799Z",
+  "scrapedAt": "2026-12-19T01:31:45.304Z",
   "periods": {
     "today": [
       {
@@ -27,9 +27,13 @@
         "maker": "Parthasarathi Raghavan",
         "makerTitle": "Co-founder & CTO at Revolte",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 328,
+        "votes": 329,
         "websiteUrl": "https://www.producthunt.com/r/JRWSE26L5I6KEJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "context studio holding past decisions is the part i'd poke at. when a decision changes mid-week, do runs already in progress pick up the new one or finish on the old one? stale decisions getting carried forward is what bit me most with agents"
+          },
           {
             "user": "[REDACTED]",
             "text": "per repo pricing feels rough for anyone who splits things into lots of small repos. 30 of them on starter is already 600 a month before a single PR"
@@ -57,10 +61,6 @@
           {
             "user": "[REDACTED]",
             "text": "Congrats @parthasarathi_raghavan & team! 🎉🎉I met Partha in Toronto a couple of months back and got to see Revolte in action firsthand across different parts of the SDLC, in some really messy environments.What I really liked was how they were going about building this. Working closely with financial services companies and their engineering partners, picking up very specific problems and building the platform bottom-up.And Partha, your comment about half the workflow nodes not needing an LLM is spot on. I've spent a fair bit of time taking LLM calls out of agent workflows myself. If a shell command does the job, keep it simple :)Big fan of the hands-on approach this team has taken, working with customers as design partners and staying involved right through implementation. Highly recommend checking them out!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "in plan first mode, can the agent still edit files outside the approved plan when a test fails?"
           }
         ]
       },
@@ -68,6 +68,68 @@
         "id": "ph-today-2",
         "date": "2026-12-18",
         "rank": 2,
+        "name": "Inflow AI",
+        "slug": "inflow-ai-4",
+        "tagline": "Bring AI to every text field for context aware output",
+        "description": "Inflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.",
+        "category": "Productivity • Artificial Intelligence • OpenAI Day",
+        "categoryFa": "بهره‌وری • هوش مصنوعی • OpenAI Day",
+        "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
+        "screenshots": [
+          "https://ph-files.imgix.net/4321d540-8f2a-476a-b458-2ca8fbf3cdd9.jpeg?auto=format",
+          "https://ph-files.imgix.net/e82f8b24-cfd1-441f-a018-53a3b6167083.png?auto=format",
+          "https://ph-files.imgix.net/9f937f81-a5ea-4def-a8c5-1b15a300a377.png?auto=format",
+          "https://ph-files.imgix.net/cfa27129-55ee-4243-a9df-2bfaa840cf37.png?auto=format",
+          "https://ph-files.imgix.net/3507acbe-bf80-48c1-9e79-68fb3bb13207.png?auto=format",
+          "https://ph-files.imgix.net/6376b48b-55bd-44f1-a8da-733231978902.png?auto=format",
+          "https://ph-files.imgix.net/c605b13f-e43b-4c42-a358-ad093cc902c2.png?auto=format",
+          "https://ph-files.imgix.net/2d1ff2a2-dd9e-495a-9b06-4adb8a5e7f5d.png?auto=format"
+        ],
+        "maker": "[REDACTED]",
+        "makerTitle": "",
+        "featuredAt": "2026-12-18T08:01:00Z",
+        "votes": 302,
+        "websiteUrl": "https://www.producthunt.com/r/VBQVGKCTMHSFBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "Hey Product Hunt! 👋, we are so excited to be back and launching today!Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI tools only know what you tell them, so you spend minutes rebuilding the context before you write a word.Wispr Flow showed how much faster speech-to-text can make writing. Inflow AI adds a layer on top: your work context. It builds an understanding of your work on your computer and brings it to your cursor, in any app. Press one key in a text field and the reply is there, with the right names, dates and details.And people love it. We've been in beta for 30 days, and in the last few days alone the writing key was pressed more than 20,000 times. We are really excited about that!What it does- Drafts the reply you would send, in any text field, with one key- Answers questions about your work from the chat in the notch- Gives Claude and ChatGPT your context through MCP, only when you allow it- Briefs you before meetings and, when you choose, takes the notesWhat we care about- Memory is built and kept on your computer. When Inflow AI writes, the request to the language model is what leaves.- Meetings are recorded only when you say so.- Quick, accurate, and out of your way.Try it today: download for Mac (Apple silicon) or Windows 11 at stayinflowai.com. Every plan starts with a 7-day free trial. Pick the message you've been putting off, press the key, and watch it appear.We'd love your take: which app should the writing key work best in, and what message do you keep rewriting from memory every day? We'll be here all day, replying to every comment. Thank you for building this with us!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "I wonder what this would look like at the team level."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "AI in every text field is the right surface, but the memory layer is where I'd get nervous. How do you keep passwords, private messages, and code-editor content out of local memory, and how does an MCP client know what it's actually allowed to read vs. what's excluded? Also curious how stale context gets invalidated when what I'm working on changes."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "It is good for me to work inside the appsI don't have to switch tools!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "WhatsApp Desktop, easily. Most of my B2B follow-ups happen there, not in email, and the one I keep rewriting is the \"following up after the demo\" message, where the context is split across a call, an email thread and our own CRM notes.WhatsApp on Windows is a WebView app now, so I'm curious whether the writing key behaves the same there as in a native text field."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The writing key is only as good as what it gets to see. Can I exclude specific apps from the memory, like a password manager or a client's banking portal? And when a draft gets a date wrong, can I correct that fact once so it sticks?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Looks pretty useful, but does it keep pre-warm context of conversation in channels, since you mentioned it does quickly and real time. How cold context of long threads is being processed so quick and realtime."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Keeping track of what you owe people and what you’re waiting on is genuinely useful. That’s the stuff I’m most forgetful at🤣"
+          }
+        ]
+      },
+      {
+        "id": "ph-today-3",
+        "date": "2026-12-18",
+        "rank": 3,
         "name": "Agentcall",
         "slug": "agentcall-7",
         "tagline": "Your AI agents join meetings and speak 90+ languages",
@@ -91,7 +153,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 294,
+        "votes": 295,
         "websiteUrl": "https://www.producthunt.com/r/W36JT3JUS2R5LE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -129,68 +191,6 @@
         ]
       },
       {
-        "id": "ph-today-3",
-        "date": "2026-12-18",
-        "rank": 3,
-        "name": "Inflow AI",
-        "slug": "inflow-ai-4",
-        "tagline": "Bring AI to every text field for context aware output",
-        "description": "Inflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.",
-        "category": "Productivity • Artificial Intelligence • OpenAI Day",
-        "categoryFa": "بهره‌وری • هوش مصنوعی • OpenAI Day",
-        "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
-        "screenshots": [
-          "https://ph-files.imgix.net/4321d540-8f2a-476a-b458-2ca8fbf3cdd9.jpeg?auto=format",
-          "https://ph-files.imgix.net/e82f8b24-cfd1-441f-a018-53a3b6167083.png?auto=format",
-          "https://ph-files.imgix.net/9f937f81-a5ea-4def-a8c5-1b15a300a377.png?auto=format",
-          "https://ph-files.imgix.net/cfa27129-55ee-4243-a9df-2bfaa840cf37.png?auto=format",
-          "https://ph-files.imgix.net/3507acbe-bf80-48c1-9e79-68fb3bb13207.png?auto=format",
-          "https://ph-files.imgix.net/6376b48b-55bd-44f1-a8da-733231978902.png?auto=format",
-          "https://ph-files.imgix.net/c605b13f-e43b-4c42-a358-ad093cc902c2.png?auto=format",
-          "https://ph-files.imgix.net/2d1ff2a2-dd9e-495a-9b06-4adb8a5e7f5d.png?auto=format"
-        ],
-        "maker": "[REDACTED]",
-        "makerTitle": "",
-        "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 294,
-        "websiteUrl": "https://www.producthunt.com/r/VBQVGKCTMHSFBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "comments": [
-          {
-            "user": "[REDACTED]",
-            "text": "Hey Product Hunt! 👋, we are so excited to be back and launching today!Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI tools only know what you tell them, so you spend minutes rebuilding the context before you write a word.Wispr Flow showed how much faster speech-to-text can make writing. Inflow AI adds a layer on top: your work context. It builds an understanding of your work on your computer and brings it to your cursor, in any app. Press one key in a text field and the reply is there, with the right names, dates and details.And people love it. We've been in beta for 30 days, and in the last few days alone the writing key was pressed more than 20,000 times. We are really excited about that!What it does- Drafts the reply you would send, in any text field, with one key- Answers questions about your work from the chat in the notch- Gives Claude and ChatGPT your context through MCP, only when you allow it- Briefs you before meetings and, when you choose, takes the notesWhat we care about- Memory is built and kept on your computer. When Inflow AI writes, the request to the language model is what leaves.- Meetings are recorded only when you say so.- Quick, accurate, and out of your way.Try it today: download for Mac (Apple silicon) or Windows 11 at stayinflowai.com. Every plan starts with a 7-day free trial. Pick the message you've been putting off, press the key, and watch it appear.We'd love your take: which app should the writing key work best in, and what message do you keep rewriting from memory every day? We'll be here all day, replying to every comment. Thank you for building this with us!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "WhatsApp Desktop, easily. Most of my B2B follow-ups happen there, not in email, and the one I keep rewriting is the \"following up after the demo\" message, where the context is split across a call, an email thread and our own CRM notes.WhatsApp on Windows is a WebView app now, so I'm curious whether the writing key behaves the same there as in a native text field."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "The writing key is only as good as what it gets to see. Can I exclude specific apps from the memory, like a password manager or a client's banking portal? And when a draft gets a date wrong, can I correct that fact once so it sticks?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Looks pretty useful, but does it keep pre-warm context of conversation in channels, since you mentioned it does quickly and real time. How cold context of long threads is being processed so quick and realtime."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Keeping track of what you owe people and what you’re waiting on is genuinely useful. That’s the stuff I’m most forgetful at🤣"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Congrats Akarsh. Saw Inflow on our call last week and the open loops part got me. It reminded you of stuff from a meeting with the full context, which my notes app never does lol. Does everything stay on the Mac?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "pretty cool."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "I was thinking of building something similar because I was constantly searching for information and project details in the documents on Google Drive, but then Google added Gemini to Drive and everything I needed access to was just a prompt away.What can Inflow do that would be a step up from that?"
-          }
-        ]
-      },
-      {
         "id": "ph-today-4",
         "date": "2026-12-18",
         "rank": 4,
@@ -214,7 +214,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 240,
+        "votes": 249,
         "websiteUrl": "https://www.producthunt.com/r/SYGNFWAGWY7OV5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -272,7 +272,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 235,
+        "votes": 237,
         "websiteUrl": "https://www.producthunt.com/r/Y745ODASLN2FEI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -331,7 +331,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 207,
+        "votes": 210,
         "websiteUrl": "https://www.producthunt.com/r/CKNAO6Q5M7GE26?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -393,7 +393,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 200,
+        "votes": 201,
         "websiteUrl": "https://www.producthunt.com/r/PALLKZRNTPJNV4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -450,12 +450,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 178,
+        "votes": 187,
         "websiteUrl": "https://www.producthunt.com/r/ETGILR22XWA5GE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Would you use the same AI model to write your code and review it?I’m Siddhant, one of the makers of OpenQodex. When people ask me how we compare with CodeRabbit or Greptile, I start with a different question. If a better model comes out tomorrow, how easy is it to try it on the change you’re working on today?In October, we were excited about Fable. In November, we were trying Neon. This month, you can plug GPT-6.3 Astra into OpenQodex through Codex and keep the same review workflow.We ran four models on the same 35 pull requests. Astra found 95 of 130 known issues, including 20 that Claude Opus 5.5 missed. Opus caught five that Astra missed. That’s why we let you run more than one reviewer on the same change.Watch the code review comparison or read the full results.Here’s how I’d try it. Write a change in Claude Code, then have Astra review it before you push. OpenQodex runs scanners and maps the code that depends on your changes. The reviewer gets that context without the chat that led to the original decision.Want to try it? Just paste this into Codex or Claude Code:Install OpenQodex from https://openqodex.com/for-agents and review my current changes. Use your existing subscription. No separate OpenQodex account or API key required.Prefer the terminal? Run npx openqodex init or follow the quickstart.Which model would you pick for a second opinion, and what has it caught that the first one missed?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the launch @siddhantmohan1 Does OpenQodex run locally, or does the code go through your servers before it reaches my AI provider?"
           },
           {
             "user": "[REDACTED]",
@@ -480,10 +484,6 @@
           {
             "user": "[REDACTED]",
             "text": "Writing code is not a pain any more. Reviewing the code is a real pain, especially those being written by AI. Is it a right change, a right refactoring, or any security issues? typically these questions are not answered properly before merging the PRs. Yes, Qodex is a right answer to these questions. This is super exciting!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "nice launch! I think the value is definitely in the harness here. Its something that has taken me a while to build up for my reviewer agents"
           }
         ]
       },
@@ -509,7 +509,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 165,
+        "votes": 168,
         "websiteUrl": "https://www.producthunt.com/r/LPDUAT3FI4CX47?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -550,40 +550,42 @@
         "id": "ph-today-10",
         "date": "2026-12-18",
         "rank": 10,
-        "name": "Habit Spatial",
-        "slug": "habit-spatial-2",
-        "tagline": "RL environments that train AI on 3D CAD and real physics",
-        "description": "Code has SWE-bench to train AI. 3D CAD doesn't. Point at a 3D car or part and talk through changes as GPT-6.3 Astra watches and listens, building RL environments that run real-physics tests to improve models (4.5% to 98%), plus Codex skills and STEP CAD.",
-        "category": "Developer Tools • Artificial Intelligence • 3D Modeling • OpenAI Day",
-        "categoryFa": "ابزار توسعه‌دهندگان • هوش مصنوعی • 3D Modeling • OpenAI Day",
-        "url": "https://www.producthunt.com/products/rtrvr-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/387d335c-6573-4d6e-911a-8cfe61bd0a14/439731f058aa3350e9c6041c1260ecf3c3fd3e5ba59c2e7c4c13073b59803f31.png?auto=format",
+        "name": "KADS",
+        "slug": "kads",
+        "tagline": "Turn your AI into a top 1% performance marketer",
+        "description": "Give Claude, ChatGPT, or any AI agent real control over every major ad platform. KADS breaks down creatives, hooks, ad intelligence, and market signals alongside live performance so your AI can audit, optimize, and launch campaigns to scale.",
+        "category": "Marketing • Advertising • Artificial Intelligence • OpenAI Day",
+        "categoryFa": "بازاریابی • Advertising • هوش مصنوعی • OpenAI Day",
+        "url": "https://www.producthunt.com/products/kads?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/c37c4b9e-1937-4734-8762-4412ebf62cdc.png?auto=format",
         "screenshots": [
-          "https://ph-files.imgix.net/launch-image-uploads/349f1cff-41cb-497a-b3ae-d565daee0949/ed6dcb5e884574625bc4759ce86b853f2489140f2341760335879ad5f4f91fbc.jpeg?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/f579fcd9-52f5-4672-acef-7abec7337b7c/783f4eef4e1747d0216f147c3af188eb0a762ffc3137e5ef01159485761b548d.jpeg?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/9b050de2-f206-441f-99d4-11a6f0fef138/b8f8a177d691d270dbba85243cf6d8a55d8da2f4c70a5c9c01809851d3c06ec6.jpeg?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/7f0a887f-b2ff-434a-898f-1eff0da5f3f8/85d09334ee0fe799fc7f6fd3e7fa534f96f281de599341ad00c5af441009e80c.jpeg?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/483eaf39-f652-4271-85cf-277270cedf4d/babbb9a32d6b582bee16337276ef03309b22c4f7caf0284ae59e93cdfe32e26e.jpeg?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/cce15718-f901-461a-9ee4-8d66823cb6f2/84ad111bf43e530b221f0eee6ce626c8a24e544c370d840dcfbbed557a1dc028.jpeg?auto=format",
-          "https://ph-files.imgix.net/mcp-draft-media/28f054bf-50a5-48bc-a656-01739fab3281.jpeg?auto=format"
+          "https://ph-files.imgix.net/launch-image-uploads/bd59a3b3-9b7c-43f2-8493-4302bdba4e82/f65fddcbe865a13466138f165eaf038dd44ad646595c0dd5e55ea6d726bf2d1b.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/7177f9a0-15ce-448d-a045-035f663e6419/913bf4785e5d96934b96e36d5913034dbc570ea7203a2ffbf4b4c27e896f53d0.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/1e4ac813-e995-4dbb-bf58-bd67d28ca96a/05c381dcf48e5fa62458635a25649c7685bccb89b41a36950035cb4c5ddb84bc.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/cb79d93d-1517-40e3-9ac7-39729fcaf08f/feb1839143fbda222a825a47b2ae0a06d9e0c44684f7c9ded67bfa15c22faee4.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/a2a28d3c-912a-4319-85ab-b591463a5cec/7183aca42fd9549715fc04d414e01a555fc737773593220383d2189cf4f8bacc.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/afb54389-45fc-410a-b3c5-5bfbb78362f2/37c963723804809313e416d8a6294d80974432bf87118c720fb17b352681f248.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/0ec6601c-20b0-4115-9b64-9da4be54aaeb/47f3bcee1803951031625e337ee4779f52af390707490c18a6b144592e296dbb.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/8dd3c18e-c55c-41be-8ef3-d42de14d4b44/6dd5234d8ffe3fef572d5dea5948f92861bf5ad872d97dd8b1058586047c6569.png?auto=format",
+          "https://ph-files.imgix.net/mcp-draft-media/6c01f9ba-2a12-4567-9d9e-41ab0c7f4177.jpeg?auto=format"
         ],
-        "maker": "[REDACTED]",
-        "makerTitle": "",
+        "maker": "Modi",
+        "makerTitle": "Founder @ KREV. ",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 160,
-        "websiteUrl": "https://www.producthunt.com/r/SESIOY7RPOW24J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "votes": 161,
+        "websiteUrl": "https://www.producthunt.com/r/AAZUP5FZ2TWDXO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
-            "text": "Hey Product Hunt! I’m Bhavani from Retriever AI (rtrvr.ai).AI labs have great RL environments like SWE-bench to train models on code, but almost none to train models on 3D CAD and physical engineering. Today, for the GPT-6.3 Astra Challenge, we’re launching Habit Spatial (rtrvr.ai/habit/spatial) to turn live 3D design reviews into real-physics RL environments that train and improve AI models, alongside Codex skills and production CAD parts.Why training AI on 3D hardware is hardFixing one area can break the whole product: In our whole-car aerodynamics benchmark (inspired by OpenAI × Mazda), an agent editing only the front nose cuts nose pressure loss by 24.4%, yet raises total car drag by +21.5% (Cd 0.3094 → 0.3759) because front-wheel airflow ruins the rear wake and starves the radiator (1.10 vs 1.48 kg/s needed).Models cheat unguarded physics predictors: Left unchecked, an RL policy finds a weird spoiler angle that scores high on a fast predictor while adding +138.4% real drag (Cd 0.7375).Engineers review 3D parts with eyes and voice, not reward scripts: They spin a 3D model, point at a surface or bolt flange, and talk through what needs to change and what must hold.How Habit Spatial builds RL environments and improves models (powered by GPT-6.3 Astra)Point and talk on 3D CAD: Orbit a 3D car, crash can, or bracket, drop surface pins, and talk through changes (or upload a CAD clip). GPT-6.3 Astra watches the 3D viewport (video_read + frames) and listens to your voice + live WebRTC barge-ins at the same time, turning \"drop this hood lip 11 mm, keep radiator airflow ≥ 1.48 kg/s, protect the M8 flange\" into 3D targets and executable physics tests.Fast, cheat-proof physics grading (~480 ms): Inside the verifier, 4 zone agents optimize together while a non-collapsing neural surrogate (SADL, arXiv:2611.21596, 0.02% → 90.0% encoder variance in 1 epoch) and adaptive conformal router run 92.6% of checks fast and route uncertain designs to the exact physics solver:Mazda CX-5 aero: 14.3% less drag (Cd 0.3094 → 0.2652), radiator airflow 1.51 kg/s (5/5 gates)Bumper crash can: +39.4% energy absorbed (4.29 → 5.97 kJ), peak force 69.1 kN ≤ 82 kN, M8 flange protectedActuator bracket: 15.0% lighter (129.2 → 109.8 g), safety factor 2.56 ≥ 2.4 under 1.16× load overloadTrain models & export CAD in one click:Harbor v1.4 RL environment (.zip) passing 6/6 anti-cheat probes + SHA-384 receipt: training an RL policy across 4 paired REINFORCE seeds inside the exported car environment lifts valid passing 3D designs from 4.5% (18/400) to 98% (392/400) with zero access to reference parametersReusable Codex SKILL.md for coding agentsWatertight ISO .STEP CAD, .GLB with CFD/FEA fields, .STL, and 4-view .SVG blueprintTry it in 15 secondsLive in browser (no login): https://rtrvr.ai/habit/spatialOpen-source local CLI: uvx rtrvr-habit spatialWould love your feedback, especially if you’re post-training models with RL environments, building with Codex or Astra, or working on CAD and physical AI!"
+            "text": "Hey Product Hunt 👋, I'm Modi, building KADS. KADS is an AI platform built to run paid ads across every major ad network.📌 The problemThis year I scaled two businesses to six figures in ARR, and 80% of our traffic came from paid ads. We were running around six ad accounts across six platforms, juggling access, trying not to make costly mistakes and realising way too late where budget was getting burned.In the first month we tried just talking to ChatGPT and Claude, and wasted a lot of money. They didn't understand the signals in our accounts, and worse, they just agreed with whatever I suggested. I couldn't get any of the models to push back or challenge my ad decisions. Running paid ads takes real judgment: ABO vs. CBO, how you structure different funnels, and knowing when to kill something. Wiring up a Meta MCP and launching campaigns misses all of that.So I built KADS to sit on top of your ads and give your AI the context to actually challenge you and work like a performance marketer.💡 What makes it differentKADS reads the signals inside your ad accounts that general AI models gloss over, and pairs them with market data across millions of shops, brands and ads. When you ask your AI what to do next, it has the real numbers from your account and the market to argue back when a move looks bad.⚡ Key featuresAccount intelligence - Sits on top of your ad accounts and surfaces the signals your AI normally misses, from ABO vs. CBO and funnel structure to creative fatigue, so it can give you real pushback and recommendations.Cross-platform analysis - One view across all your ad accounts and platforms, built to catch wasted spend early. We kept burning money on Reddit when moving that same budget to Meta would have gotten us 3x more conversions, and KADS is built to surface calls like that automatically.Competitor research - Search across millions of shops, brands and ads to see what competitors are running, how long those ads have been live, and whether that kind of placement and angle would actually make sense for your brand.Cross-platform creatives - Automatically adapts winning creatives, placements and captions for how each network works. What works on Meta rarely works the same way on LinkedIn, so you can take a winning Meta ad and convert it to fit LinkedIn.Account memory - Continuously learns from your account and updates your defaults over time. It turns off multi-advertiser ads and unwanted AI enhancements, remembers your preferred destination URLs and default UTMs, and tracks which buttons, creative styles, placements and age groups worked well so you can try them again.Ad intelligence - Breaks down every ad's hook, visual, brand and CTA against real metrics like thumb-stop rate, hold rate, CTR and ROAS.Guardrails and stop-loss - New campaigns launch paused, AI edits wait for your approval, and 24/7 stop-loss rules pause ads that stop converting.Your whole ad stack, connected - Meta, Google Ads, TikTok, LinkedIn, Reddit, Amazon Ads, Snapchat, Pinterest, X, ChatGPT Ads, Apple Ads and Outbrain.MCP & Plugins - Connect Claude, ChatGPT, Grok Bot, Cursor or any MCP client to your ad accounts, with KADS's intelligence and guardrails underneath.🎯 Who it's forFounders, performance marketers and small teams running paid ads across multiple platforms who want one workspace for their accounts and AI that pushes back with real data before touching their budget.🙏 We're still early and shipping every week. Have you tried running ads with ChatGPT or Claude yet, and where did it break down for you?"
           },
           {
             "user": "[REDACTED]",
-            "text": "Can you get the contact details of potential leads as soon as they're found?"
+            "text": "Congrats Modi — the 'challenge you' bit is so real, AI usually just nods along with whatever budget I suggest 😅 Does KADS catch it when thumb-stop looks fine but nobody's actually clicking through?"
           },
           {
             "user": "[REDACTED]",
-            "text": "Turning live 3D design reviews into physics graded environments, with a cheat proof check to catch policies that game the predictor, is the detail that makes this useful for training real agents. When I point at a part and say what should change, is the spoken note turned into a test I can edit, or is that handled entirely inside the environment for me?"
+            "text": "Congrats on the hunt @rohanrecommends ! Congrats on the launch @modii Do you have a section with different use cases/workflows someone can use KADS? Will make it easier and smoother."
           },
           {
             "user": "[REDACTED]",
@@ -1299,12 +1301,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-14T08:01:00Z",
-        "votes": 438,
+        "votes": 439,
         "websiteUrl": "https://www.producthunt.com/r/PIYGXUFUUS6X2U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hi Product Hunt! 👋We’re the PixVerse team. PixVerse V7 is a flagship AI video model for filmmakers, animators, marketers, and creative teams, built to offer more creative control while making video generation faster and more affordable.PixVerse V7 can generate up to 60 seconds of 2K video with native audio in a single pass. You can add timestamps to your prompt to guide dialogue, camera movement, cuts, and visual effects, with control over how a scene unfolds.You can also use storyboards, soundtracks, or existing footage as references. These can help you change a character, place a product in a new setting, or maintain a consistent visual style across shots as you explore different versions.If you try PixVerse V7, we’d appreciate feedback on what worked well, where the results fell short, and what would make it more useful in your workflow!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the V7 launch! Timestamp prompting for dialogue, camera moves and cuts in a single 60 second pass is a big step. Does the native audio stay in sync when you change the timing of a shot in the timeline?"
           },
           {
             "user": "[REDACTED]",
@@ -1329,10 +1335,6 @@
           {
             "user": "[REDACTED]",
             "text": "What is the improvement of the new version of v7 compared with the previous version?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Put three ads side by side and you should know they belong to the same campaign before the logo comes up."
           }
         ]
       },
@@ -1547,7 +1549,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-16T08:01:00Z",
-        "votes": 357,
+        "votes": 358,
         "websiteUrl": "https://www.producthunt.com/r/OKYT3OMD5JP5ZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1664,9 +1666,13 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 328,
+        "votes": 330,
         "websiteUrl": "https://www.producthunt.com/r/JRWSE26L5I6KEJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "context studio holding past decisions is the part i'd poke at. when a decision changes mid-week, do runs already in progress pick up the new one or finish on the old one? stale decisions getting carried forward is what bit me most with agents"
+          },
           {
             "user": "[REDACTED]",
             "text": "per repo pricing feels rough for anyone who splits things into lots of small repos. 30 of them on starter is already 600 a month before a single PR"
@@ -1694,10 +1700,6 @@
           {
             "user": "[REDACTED]",
             "text": "Congrats @parthasarathi_raghavan & team! 🎉🎉I met Partha in Toronto a couple of months back and got to see Revolte in action firsthand across different parts of the SDLC, in some really messy environments.What I really liked was how they were going about building this. Working closely with financial services companies and their engineering partners, picking up very specific problems and building the platform bottom-up.And Partha, your comment about half the workflow nodes not needing an LLM is spot on. I've spent a fair bit of time taking LLM calls out of agent workflows myself. If a shell command does the job, keep it simple :)Big fan of the hands-on approach this team has taken, working with customers as design partners and staying involved right through implementation. Highly recommend checking them out!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "in plan first mode, can the agent still edit files outside the approved plan when a test fails?"
           }
         ]
       },
@@ -1791,7 +1793,7 @@
         "maker": "Sam Park",
         "makerTitle": "Co-founder, Freebuff",
         "featuredAt": "2026-12-08T08:01:00Z",
-        "votes": 679,
+        "votes": 680,
         "websiteUrl": "https://www.producthunt.com/r/RD6EF55BQSF572?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -2222,12 +2224,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-14T08:01:00Z",
-        "votes": 438,
+        "votes": 439,
         "websiteUrl": "https://www.producthunt.com/r/PIYGXUFUUS6X2U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hi Product Hunt! 👋We’re the PixVerse team. PixVerse V7 is a flagship AI video model for filmmakers, animators, marketers, and creative teams, built to offer more creative control while making video generation faster and more affordable.PixVerse V7 can generate up to 60 seconds of 2K video with native audio in a single pass. You can add timestamps to your prompt to guide dialogue, camera movement, cuts, and visual effects, with control over how a scene unfolds.You can also use storyboards, soundtracks, or existing footage as references. These can help you change a character, place a product in a new setting, or maintain a consistent visual style across shots as you explore different versions.If you try PixVerse V7, we’d appreciate feedback on what worked well, where the results fell short, and what would make it more useful in your workflow!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the V7 launch! Timestamp prompting for dialogue, camera moves and cuts in a single 60 second pass is a big step. Does the native audio stay in sync when you change the timing of a shot in the timeline?"
           },
           {
             "user": "[REDACTED]",
@@ -2252,10 +2258,6 @@
           {
             "user": "[REDACTED]",
             "text": "What is the improvement of the new version of v7 compared with the previous version?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Put three ads side by side and you should know they belong to the same campaign before the logo comes up."
           }
         ]
       },
