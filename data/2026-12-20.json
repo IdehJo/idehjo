@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "scrapedAt": "2026-12-19T23:20:32.511Z",
+  "scrapedAt": "2026-12-20T01:18:51.058Z",
   "periods": {
     "today": [
       {
@@ -25,7 +25,7 @@
         "maker": "Matanya Loewenthal",
         "makerTitle": "Inventor",
         "featuredAt": "2026-12-19T08:01:00Z",
-        "votes": 185,
+        "votes": 186,
         "websiteUrl": "https://www.producthunt.com/r/VNQ5F6XRC6JZBW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -84,12 +84,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-19T08:01:00Z",
-        "votes": 151,
+        "votes": 152,
         "websiteUrl": "https://www.producthunt.com/r/TH3KFCDYRQ4Z57?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey PH 👋,Ilyasy here, building Botato with @farhn , @sanjay_shankarm , @rithesh and @tulasinath_reddy . Huge thanks to @zaczuo for hunting us!We run most of our work through AI agents. They know our inbox, our docs and our calendar. Then a meeting starts and they're stuck outside the door. After the call, we were pasting meeting notes back into the agent by hand.So we built Botato. The agent you already use joins your Google Meet or Teams call (Zoom coming soon), and now it does more than listen: Ask it out loud or type @ name in the chat. It answers in the chat, or out loud. Ask for a report and it shares its screen with charts, or a web page if you allow it. Speak any language. It transcribes live, translates as you talk and answers in English. Now and then it offers to help. Type \"yes\" and it gets on with it. Want it gone? Type @ name leave.After the call, your agent has the notes, decisions, action items and the full transcript, and can remind you what you promised.It's not another note taker. It's your own agent (Hermes, OpenClaw, Grok Bot, Instinct, Muse and more), now in the room. You choose what it's allowed to do, and it's always labeled as an AI.First 3 meetings are free, no card. PH community gets 50% off the first month with code ILOVEPH.Which agent would you bring into your calls?Here all day. Tell us where it breaks 🙏Ilyasy, Farhan, Sanjay, Rithesh and Tulasinath :)"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Speaking aloud being off by default, and it only answering the person who set it up, feels like exactly the right default for bringing an agent into Meet/Teams — otherwise every mention becomes a potential interruption. How does it handle it when someone else on the call asks it something directly mid-call: does it stay silent, answer in chat only, or queue it for the owner? And in the transcript afterward, are the agent's contributions attributed separately from the owner so it's clear who actually said what?"
           },
           {
             "user": "[REDACTED]",
@@ -102,10 +106,6 @@
           {
             "user": "[REDACTED]",
             "text": "At least the mascot deserves the #1 Product of the day!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "I love it. Thats very cool that it can interact in the meeting with screen share and chat. Its not just a listener. I assume that it will transfer that context directly? What are other peoples responses when the agent joins their meeting?"
           },
           {
             "user": "[REDACTED]",
@@ -266,7 +266,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-19T08:01:00Z",
-        "votes": 117,
+        "votes": 119,
         "websiteUrl": "https://www.producthunt.com/r/H2F5BFQBWOPGZ5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -967,10 +967,6 @@
           },
           {
             "user": "[REDACTED]",
-            "text": "Here’s my 8am nightmare. Orders arrive on time, refunds land at 8:15, and yesterday’s net revenue looks fantastic for 15 minutes. Every job ran on schedule. Can I tell Dex to publish gross revenue at 8 but hold net revenue until the refunds feed has caught up?"
-          },
-          {
-            "user": "[REDACTED]",
             "text": "Saying \"ready by 8am\" instead of writing a cron line is what I'd actually use. What happens when the upstream source itself lands late, like an ad network export that shows up at 7:50? Does Dex warn that the deadline will slip, or run on whatever partial data is there?"
           },
           {
@@ -980,6 +976,10 @@
           {
             "user": "[REDACTED]",
             "text": "when it maintains the models by fixing drift, does it change them on its own or show you the change first? drift fixes are the ones I'd want to approve."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the launch, Marco and team. The adversarial testing with Astra is a smart idea, and finding five missed scheduled runs before release is exactly the kind of silent failure that worries me with agents in production. When Dex proposes a drift fix, can I set it to require human approval before anything merges, or is that up to the agent's setup?"
           }
         ]
       },
@@ -1023,10 +1023,6 @@
           },
           {
             "user": "[REDACTED]",
-            "text": "The awkward case for me is an approved email that times out after the provider accepts it. The agent wants to retry, and the person in Slack has no idea the first copy went out. Does the second approval show the earlier attempt and its unknown outcome?"
-          },
-          {
-            "user": "[REDACTED]",
             "text": "Congrats on your launch!!!"
           },
           {
@@ -1040,6 +1036,10 @@
           {
             "user": "[REDACTED]",
             "text": "pretty cool."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the relaunch, team! Plain-English policies inside the skill file is a smart way to do it, and approvals that are valid only once for that exact call is the detail that stands out. Spending caps tracked server-side so agents can't reset them is a nice touch too. Best of luck today!"
           }
         ]
       },
@@ -1190,7 +1190,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-14T08:01:00Z",
-        "votes": 484,
+        "votes": 485,
         "websiteUrl": "https://www.producthunt.com/r/PIYGXUFUUS6X2U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1746,7 +1746,7 @@
         "maker": "Sam Park",
         "makerTitle": "Co-founder, Freebuff",
         "featuredAt": "2026-12-08T08:01:00Z",
-        "votes": 685,
+        "votes": 686,
         "websiteUrl": "https://www.producthunt.com/r/RD6EF55BQSF572?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1994,7 +1994,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-14T08:01:00Z",
-        "votes": 484,
+        "votes": 485,
         "websiteUrl": "https://www.producthunt.com/r/PIYGXUFUUS6X2U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
