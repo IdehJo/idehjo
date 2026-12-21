@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:46:48.642Z",
+  "generatedAt": "2026-12-21T01:36:55.793Z",
   "sourceFiles": 123,
   "products": [
     {
@@ -2399,7 +2399,7 @@
       "maker": "Sam Park",
       "makerTitle": "Co-founder, Freebuff",
       "featuredAt": "2026-12-08T08:01:00Z",
-      "votes": 694,
+      "votes": 695,
       "websiteUrl": "https://www.producthunt.com/r/RD6EF55BQSF572?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
       "comments": [
         {
@@ -19790,6 +19790,68 @@
       }
     },
     {
+      "id": "ph-week-9",
+      "date": "2026-12-18",
+      "rank": 9,
+      "name": "Inflow AI",
+      "slug": "inflow-ai-4",
+      "tagline": "Bring AI to every text field for context aware output",
+      "description": "Inflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.",
+      "category": "Productivity • Artificial Intelligence • OpenAI Day",
+      "categoryFa": "بهره‌وری • هوش مصنوعی • OpenAI Day",
+      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/4321d540-8f2a-476a-b458-2ca8fbf3cdd9.jpeg?auto=format",
+        "https://ph-files.imgix.net/e82f8b24-cfd1-441f-a018-53a3b6167083.png?auto=format",
+        "https://ph-files.imgix.net/9f937f81-a5ea-4def-a8c5-1b15a300a377.png?auto=format",
+        "https://ph-files.imgix.net/cfa27129-55ee-4243-a9df-2bfaa840cf37.png?auto=format",
+        "https://ph-files.imgix.net/3507acbe-bf80-48c1-9e79-68fb3bb13207.png?auto=format",
+        "https://ph-files.imgix.net/6376b48b-55bd-44f1-a8da-733231978902.png?auto=format",
+        "https://ph-files.imgix.net/c605b13f-e43b-4c42-a358-ad093cc902c2.png?auto=format",
+        "https://ph-files.imgix.net/2d1ff2a2-dd9e-495a-9b06-4adb8a5e7f5d.png?auto=format"
+      ],
+      "maker": "[REDACTED]",
+      "makerTitle": "",
+      "featuredAt": "2026-12-18T08:01:00Z",
+      "votes": 370,
+      "websiteUrl": "https://www.producthunt.com/r/VBQVGKCTMHSFBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hey Product Hunt! 👋, we are so excited to be back and launching today!Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI tools only know what you tell them, so you spend minutes rebuilding the context before you write a word.Wispr Flow showed how much faster speech-to-text can make writing. Inflow AI adds a layer on top: your work context. It builds an understanding of your work on your computer and brings it to your cursor, in any app. Press one key in a text field and the reply is there, with the right names, dates and details.And people love it. We've been in beta for 30 days, and in the last few days alone the writing key was pressed more than 20,000 times. We are really excited about that!What it does- Drafts the reply you would send, in any text field, with one key- Answers questions about your work from the chat in the notch- Gives Claude and ChatGPT your context through MCP, only when you allow it- Briefs you before meetings and, when you choose, takes the notesWhat we care about- Memory is built and kept on your computer. When Inflow AI writes, the request to the language model is what leaves.- Meetings are recorded only when you say so.- Quick, accurate, and out of your way.Try it today: download for Mac (Apple silicon) or Windows 11 at stayinflowai.com. Every plan starts with a 7-day free trial. Pick the message you've been putting off, press the key, and watch it appear.We'd love your take: which app should the writing key work best in, and what message do you keep rewriting from memory every day? We'll be here all day, replying to every comment. Thank you for building this with us!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "One of the biggest frustrations with AI tools is having to provide the same context repeatedly. Really like how Inflow brings AI directly into existing workflows without the constant context switching. The privacy-first approach and MCP integration make it even more compelling."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "hello! i write half my messages in russian. does the writing key keep the thread's language or default to english?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "The privacy story here is clearer than most screen-aware tools, but the sentence people skim is the important one: the request to the model is what leaves. For a writing key, that request is the distilled version of my work (names, numbers, decisions), so it's arguably more sensitive than the raw screen. I saw Akarsh mention you can bring your own ChatGPT or Claude account, or a local model. For teams in Europe whose legal department asks where prompts are processed, would you consider letting them point Inflow at any OpenAI-compatible endpoint, so they can choose an EU-hosted model? That would make it much easier to roll out to a whole team rather than one person at a time."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Congrats on the launch, Aditya and team! Having one key that drafts a reply in any app, using context from my own work, is a smart idea. I also like that the data stays on-device, because that's usually what stops me from trying tools like this. Curious how it decides which past context is relevant when you press the key. Good luck today! 🚀"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "What was the hardest part of getting the first version right, and what are you focusing on next?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Inflow AI makes everyday writing smarter by bringing personalized AI assistance directly into any text field. Love the context-aware approach! 🚀"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "I wonder what this would look like at the team level."
+        }
+      ]
+    },
+    {
       "id": "ph-week-8",
       "date": "2026-09-14",
       "rank": 8,
@@ -19908,68 +19970,6 @@
         ],
         "confidence": 80
       }
-    },
-    {
-      "id": "ph-week-9",
-      "date": "2026-12-18",
-      "rank": 9,
-      "name": "Inflow AI",
-      "slug": "inflow-ai-4",
-      "tagline": "Bring AI to every text field for context aware output",
-      "description": "Inflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.",
-      "category": "Productivity • Artificial Intelligence • OpenAI Day",
-      "categoryFa": "بهره‌وری • هوش مصنوعی • OpenAI Day",
-      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/4321d540-8f2a-476a-b458-2ca8fbf3cdd9.jpeg?auto=format",
-        "https://ph-files.imgix.net/e82f8b24-cfd1-441f-a018-53a3b6167083.png?auto=format",
-        "https://ph-files.imgix.net/9f937f81-a5ea-4def-a8c5-1b15a300a377.png?auto=format",
-        "https://ph-files.imgix.net/cfa27129-55ee-4243-a9df-2bfaa840cf37.png?auto=format",
-        "https://ph-files.imgix.net/3507acbe-bf80-48c1-9e79-68fb3bb13207.png?auto=format",
-        "https://ph-files.imgix.net/6376b48b-55bd-44f1-a8da-733231978902.png?auto=format",
-        "https://ph-files.imgix.net/c605b13f-e43b-4c42-a358-ad093cc902c2.png?auto=format",
-        "https://ph-files.imgix.net/2d1ff2a2-dd9e-495a-9b06-4adb8a5e7f5d.png?auto=format"
-      ],
-      "maker": "[REDACTED]",
-      "makerTitle": "",
-      "featuredAt": "2026-12-18T08:01:00Z",
-      "votes": 369,
-      "websiteUrl": "https://www.producthunt.com/r/VBQVGKCTMHSFBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hey Product Hunt! 👋, we are so excited to be back and launching today!Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI tools only know what you tell them, so you spend minutes rebuilding the context before you write a word.Wispr Flow showed how much faster speech-to-text can make writing. Inflow AI adds a layer on top: your work context. It builds an understanding of your work on your computer and brings it to your cursor, in any app. Press one key in a text field and the reply is there, with the right names, dates and details.And people love it. We've been in beta for 30 days, and in the last few days alone the writing key was pressed more than 20,000 times. We are really excited about that!What it does- Drafts the reply you would send, in any text field, with one key- Answers questions about your work from the chat in the notch- Gives Claude and ChatGPT your context through MCP, only when you allow it- Briefs you before meetings and, when you choose, takes the notesWhat we care about- Memory is built and kept on your computer. When Inflow AI writes, the request to the language model is what leaves.- Meetings are recorded only when you say so.- Quick, accurate, and out of your way.Try it today: download for Mac (Apple silicon) or Windows 11 at stayinflowai.com. Every plan starts with a 7-day free trial. Pick the message you've been putting off, press the key, and watch it appear.We'd love your take: which app should the writing key work best in, and what message do you keep rewriting from memory every day? We'll be here all day, replying to every comment. Thank you for building this with us!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "One of the biggest frustrations with AI tools is having to provide the same context repeatedly. Really like how Inflow brings AI directly into existing workflows without the constant context switching. The privacy-first approach and MCP integration make it even more compelling."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "hello! i write half my messages in russian. does the writing key keep the thread's language or default to english?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "The privacy story here is clearer than most screen-aware tools, but the sentence people skim is the important one: the request to the model is what leaves. For a writing key, that request is the distilled version of my work (names, numbers, decisions), so it's arguably more sensitive than the raw screen. I saw Akarsh mention you can bring your own ChatGPT or Claude account, or a local model. For teams in Europe whose legal department asks where prompts are processed, would you consider letting them point Inflow at any OpenAI-compatible endpoint, so they can choose an EU-hosted model? That would make it much easier to roll out to a whole team rather than one person at a time."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Congrats on the launch, Aditya and team! Having one key that drafts a reply in any app, using context from my own work, is a smart idea. I also like that the data stays on-device, because that's usually what stops me from trying tools like this. Curious how it decides which past context is relevant when you press the key. Good luck today! 🚀"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "What was the hardest part of getting the first version right, and what are you focusing on next?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Inflow AI makes everyday writing smarter by bringing personalized AI assistance directly into any text field. Love the context-aware approach! 🚀"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "I wonder what this would look like at the team level."
-        }
-      ]
     },
     {
       "id": "ph-week-6",
@@ -43603,7 +43603,68 @@
           "user": "[REDACTED]",
           "text": "Mira is a great product i used to building some new projects its was very smooth and easy to handle quick question is 10$ is just one time pay fee or it is monthly ?"
         }
-      ]
+      ],
+      "faDescription": "محیط‌های توسعه تکامل یافته‌اند؛ محیط‌های IDE قابلیت اتمام خودکار کد را آوردند و محیط‌های ADE پنجره‌های کدنویسی تک‌نفره را معرفی کردند. میرا (Mira) نسل جدید فضای کاری هوش مصنوعی است که در آن می‌توانید با مدیریت اولویت‌بندی هوش مصنوعی و ارجاع‌دهی کارهای بین‌جلسه‌ای، تعداد نامحدودی از ایجنت‌ها را هدایت کنید. با این ابزار می‌توانید تمام مدل‌های پیشرو را تنها در قالب یک اشتراک (با تخفیف تا ۹۰٪ از ۱۰ دلار یا استفاده رایگان با کلید اختصاصی BYOK) اجرا کنید. میرا با ارائه ابزارهای همه‌کاره ایجنت (پشتیبانی از ۳۵ پلتفرم، ۱۲۸ API و بیش از ۶۰ MCP) فراتر از کدنویسی عمل کرده و ماهانه بیش از ۱۰۰۰ دلار در هزینه‌های شما صرفه‌جویی می‌کند. همچنین امکان همکاری تیمی با تایید ابری و موبایلی همیشه فعال، ذخیره فایل‌ها به صورت مستقیم روی دیسک سخت و ایمپورت تک‌کلیکه پروژه از Cursor و Orca T۳ Code فراهم شده است.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "وقتی یک ایجنت کار را به ایجنت دیگری تحویل می‌دهد، آیا ایجنت دوم علت توقف ایجنت اول را می‌بیند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "تبریک می‌گویم بابت محصول میرا. برای کدنویسی واقعاً عالی است و ایجنت فضای کاری کاربردی دارد. با آرزوی موفقیت روزافزون برای شما."
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "این محصول چه تفاوتی با هرمس (Hermes) دارد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "آیا می‌توان حساب‌های اشتراکی کدنویسی خود را به آن متصل کرد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "برای من اولین چیزی که دچار مشکل می‌شود بررسی کدهای تولید شده است، نه خودِ تولید کد. وقتی چند ایجنت به‌طور موازی کار می‌کنند، تغییرات کد (diffs) سریع‌تر از توان خواندن من تلنبار می‌شوند؛ در نتیجه سرسری نگاه می‌کنم و کدهایی را تایید می‌کنم که واقعاً بررسی نکرده‌ام. بخش اولویت‌بندی (Triage) چیزی است که بیشترین اتکا را به آن خواهم داشت: اینکه به من بگوید کدام اجرا واقعاً به توجه من نیاز دارد و کدام یک برای تایید ایمن است، وگرنه این محیط شبکه‌ای فقط به صندوق ورودی دیگری تبدیل می‌شود که باید مدام مراقبش باشم. فضولم بدانم ربات میرا چگونه زمانی که چند ایجنت فایل‌های یکسانی را تغییر می‌دهند، آن‌ها را رتبه‌بندی می‌کند."
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "جرمی جان تبریک بابت انتشار محصول. برای من اولین نقطه شکست، خود ایجنت‌ها نیستند بلکه بررسیِ من است. بعد از ۳ کار موازی، بدون خواندن واقعی شروع به تایید تغییرات می‌کنم )) آیا اولویت‌بندی ربات میرا مشخص می‌کند کدام یک به توجه واقعی نیاز دارد و کدام برای ادغام (Merge) ایمن است؟"
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "ایجنت‌های نامحدود عالی به نظر می‌رسند تا زمانی که مجبور نباشید خودتان مراقب تک تک آن‌ها باشید! 😂 بخش اولویت‌بندی و تحویل کارهای بین ایجنتی چیزی است که این ابزار را جذاب می‌کند. تبریک بابت انتشار!"
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "میرا محصول فوق‌العاده‌ای است و من از آن برای ساخت چند پروژه جدید استفاده کردم که بسیار روان و راحت بود. یک سوال سریع: آیا هزینه ۱۰ دلاری پرداختی یک‌باره است یا ماهانه؟"
+        }
+      ],
+      "aiReview": "### مسئله و راه‌حل\nمحصول Mira روی گلوگاه اصلی توسعه مبتنی بر ایجنت دست گذارده است: «خستگی ناشی از بررسی کد (Review Fatigue)». در حالی که ابزارهای قبلی بر سرعت تولید کد تمرکز داشتند، اجرا و مدیریت هم‌زمان چند ایجنت باعث ازدحام تغییرات و سردرگمی توسعه‌دهنده می‌شود. Mira با ارائه سیستم اولویت‌بندی هوشمند (AI Triage) و ارجاع‌دهی کارهای بین‌جلسه‌ای (Cross-session @-handoffs)، فرآیند بازبینی را مدیریت کرده و مشخص می‌کند کدام بخش نیاز به تایید انسانی دارد و کدام بخش ایمن است.\n\n### معماری و تکنولوژی\nاین پلتفرم بر پایه معماری چندمدلی (Multi-model) طراح شده که امکان سوئیچ بین مدل‌های مختلف، استفاده از پروکسی‌های اختصاصی (BYOK) و پروتکل‌های جدید مثل MCP را فراهم می‌کند. ذخیره‌سازی فایل‌ها روی دیسک محلی کاربر در کنار سیستم تایید ابری و موبایلی، انعطاف‌پذیری بالایی را در اجرای هم‌زمان (Multiplayer) ایجاد کرده است.\n\n### مدل درآمدی\nمدل درآمدی متکی بر پلن‌های فری‌میوم، اشتراک پایه ۱۰ دلاری (با تخفیف‌های گنگره‌ای روی توکن‌ها) و گزینه رایگان BYOK است. ارزشمندی اصلی در تجمع ۳۵ پلتفرم و ۱۲۸ API قرار دارد که از خرید اشتراک‌های مجزا جلوگیری می‌کند.\n\n### نقاط قوت\n۱. رفع مشکل کلیدی «بازبینی کدهای تلنبار شده» از طریق Triage.\n۲. کاهش شدید هزینه‌ها با aggregation مدل‌ها و ابزارها.\n۳. قابلیت یکپارچه‌سازی آسان با Cursor و Orca T۳.\n\n### نقاط ضعف\n۱. پیچیدگی مدیریت هم‌زمانی فایل‌ها وقتی چند ایجنت روی یک فایل کار می‌کنند.\n۲. وابستگی زیاد به دقت اولویت‌بندی هوش مصنوعی؛ در صورت خطای Triage ممکن است کدهای مخرب یا اشتباه تایید شوند.\n\n### نکته طلایی برای بازار ایران\nدر بازار ایران، چالش اصلی توسعه‌دهندگان پرداخت ارزی و تحریم APIهاست. نمونه بومی می‌تواند با ارائه زیرساخت پردازش ریالی، ارائه کلیدهای اختصاصی پروکسی‌شده و یکپارچه‌سازی با مدل‌های کدنویسی متن‌باز (Self-hosted Open Source Models)، پلتفرمی فوق‌العاده جذاب برای شرکت‌ها و فریلنسرهای ایرانی ایجاد کند تا بدون دغدغه قطعی یا هزینه‌های دلاری، از چند ایجنت هم‌زمان استفاده کنند.",
+      "iranEquivalent": {
+        "productName": "کد‌بوم (CodeBoom)",
+        "description": "کد‌بوم یک محیط توسعه هوشمند بومی برای توسعه‌دهندگان ایرانی است که مدیریت هم‌زمان ایجنت‌های هوش مصنوعی مختلف را برای پیشبرد پروژه‌ها ممکن می‌سازد. این سکو با اولویت‌بندی خودکار کدهای تولیدشده، بار بررسی و بازبینی کد را از دوش برنامه‌نویسان برمی‌دارد. همچنین با پشتیبانی از مدل‌های بومی و ابزارهای توسعه آزاد، هزینه‌های ارزی توسعه نرم‌افزار را به شدت کاهش می‌دهد.",
+        "marketOpportunity": "با توجه به رشد روزافزون استفاده توسعه‌دهندگان ایرانی از ابزارهای هوش مصنوعی و مشکلات مربوط به تحریم و پرداخت‌های ارزی، ایجاد یک پلتفرم یکپارچه ایرانی شانس بالایی برای جذب بازار توسعه‌دهندگان دارد. این بستر می‌تواند با ارائه تعرفه ریالی و دسترسی پایدار به ایجنت‌های پیشرفته، جایگزین ابزارهای گران‌قیمت خارجی شود.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "توسعه‌دهندگان ارشد، تیم‌های فنی استارتاپ‌ها، برنامه‌نویسان فریلنسر و مدیران پروژه نرم‌افزاری",
+        "challenges": [
+          "محدودیت دسترسی به API مدل‌های هوش مصنوعی پیشرو به دلیل تحریم‌ها و نیاز به زیرساخت پروکسی پایدار",
+          "چالش‌های مقیاس‌پذیری زیرساخت ابری و هزینه‌های بالای سخت‌افزار پردازش هوش مصنوعی در ایران"
+        ],
+        "monetization": [
+          "فروش اشتراک ماهیانه ریالی بر اساس میزان مصرف توکن و تعداد ایجنت‌ها",
+          "ارائه خدمات سازمانی (On-Premises) برای شرکت‌های بزرگ و بانک‌ها جهت حفظ امنیت کد"
+        ],
+        "techStack": [
+          "Next.js",
+          "TypeScript",
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Redis",
+          "Docker"
+        ],
+        "confidence": 85
+      }
     },
     {
       "id": "ph-yesterday-3",
@@ -48135,7 +48196,55 @@
           "user": "[REDACTED]",
           "text": "We also need you make the Product Hunt wrapped! :D Good timing and idea. :)"
         }
-      ]
+      ],
+      "faDescription": "گیت‌هاب ورپد برای سال ۲۰۲۶ بازمی‌گردد تا سال کدنویسی شما را به صورت یک داستان کوتاه خلاصه کند. با وارد کردن نام کاربری گیت‌هاب، آمار کاملی از کامیت‌ها، طولانی‌ترین استریک، بهترین ماه و روز، ستاره‌ها، زبان‌های برتر، رتبه و سطح قدرت شما را دریافت می‌کنید. پس از آن می‌توانید کارت اشتراک‌گذاری را در ۴ سبک و ۵ رنگ مختلف دانلود کنید. این سرویس بدون نیاز به ورود به حساب و بدون درخواست دسترسی‌های اضافی، تنها از اطلاعات عمومی پروفایل شما استفاده می‌کند و کاملاً رایگان و غیررسمی است.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام محصول هانت 👋 من گیت‌هاب ورپد ۲۰۲۶ (غیررسمی) یا همان سال کدنویسی شما را ساخته‌ام. بیش از ۲۰۰ هزار توسعه‌دهنده سال گذشته از آن لذت بردند، بنابراین آن را برای ۲۰۲۶ از نو بازسازی کردم: یک داستان کوتاه از سال شما شامل کامیت‌ها، استریک، بهترین ماه، بهترین روز، ستاره‌ها و زبان‌ها. رتبه و «سطح قدرت» شما (آیا نینجا هستید یا در حالت خدایی؟). کارت‌های اشتراک‌گذاری در ۴ سبک و ۵ رنگ، آماده برای توییتر، لینکدین یا استوری. مقایسه رو در رو: سال خود را با سال یک دوست مقایسه کنید. یک صفحه پروفایل که می‌توانید لینک دهید یا آن را embed کنید. نیازی به ورود به حساب یا دسترسی‌های خاص ندارد. فقط از اطلاعات عمومی پروفایل شما می‌خواند. نظرتان را بگویید و کارت خود را در کامنت‌ها پست کنید. عاشق دیدن آن‌ها هستم! کارت خود را اینجا بسازید → https://git-wrapped.com :)"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "کاملاً شگفت‌زده شدم.... چطور ممکن است من در ۱ درصد برتر توسعه‌دهنده‌ها باشم؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "این یک آیین پایان سال بسیار سرگرم‌کننده است. رویکرد بدون ورود به حساب و استفاده فقط از داده‌های عمومی دقیقاً مناسب چیزی مانند این است — من نمی‌خواهم برای یک ورپد، OAuth را تحویل بدهم. مقایسه رو در رو با یک دوست هم یک لمسه عالی است. می‌روم نسخه خودم را اجرا کنم و ببینم چه سطح قدرتی یک سال شپینگ چیزهای کوچک برایم به ارمغان می‌آورد."
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "تبریک بابت لانچ @gabrielpineda آیا برنامه‌ای برای یک نسخه ماهانه ورپد دارید؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "از آنجا که OAuth را رد می‌کند و از داده‌های پروفایل عمومی می‌خواند، آیا مشارکت‌های خصوصی که در گراف فعال هستند نیز محاسبه می‌شوند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "ما همچنین نیاز داریم که ورپد محصول هانت را هم بسازید! :D زمان‌بندی و ایده خوبی است. :)"
+        }
+      ],
+      "aiReview": "مسئله اصلی، نیاز توسعه‌دهندگان به بازخورد بصری و انگیزشی از فعالیت‌های سالانه خود است که اغلب در داده‌های خام گیت‌هاب گم می‌شود. راه‌حل ارائه یک داستان کوتاه و جذاب از سال کدنویسی است که آمارهای پیچیده را به مفاهیم ساده مانند «سطح قدرت» و «رتبه» تبدیل می‌کند. از نظر معماری، این محصول به صورت سبک (Lightweight) طراحی شده و با استفاده از Next.js برای رندر سمت سرور و PostgreSQL برای ذخیره‌سازی موقت داده‌های کاربر (در صورت نیاز به مقایسه‌های پیچیده) پیاده‌سازی می‌شود. مدل درآمدی مستقیم ندارد و بر پایه ویروسی بودن و برندسازی شخصی کاربران استوار است، اما پتانسیل درآمدزایی از طریق اسپانسرشیپ‌های آموزشی یا فروش تم‌های ویژه وجود دارد. نقاط قوت شامل عدم نیاز به احراز هویت (No-Login) که اصطکاک ورود را به صفر می‌رساند و قابلیت اشتراک‌گذاری بالا است. نقاط ضعف اصلی، وابستگی کامل به API گیت‌هاب و ریسک‌های حقوقی مرتبط با استفاده از برند گیت‌هاب به صورت غیررسمی است. نکته طلایی برای ایران: با توجه به محدودیت‌های دسترسی مستقیم به گیت‌هاب، ایجاد یک لایه پروکسی امن و محلی برای خواندن داده‌های عمومی می‌تواند مانع اصلی را برطرف کند و تجربه کاربری را برای توسعه‌دهندگان ایرانی روان‌تر سازد.",
+      "iranEquivalent": {
+        "productName": "سال کد من",
+        "description": "سرویسی برای خلاصه‌سازی فعالیت‌های سالانه توسعه‌دهندگان ایرانی بر اساس داده‌های عمومی گیت‌هاب. این پلتفرم آمارهای کلیدی مانند تعداد کامیت، زبان‌های برتر و استریک‌های کدنویسی را به صورت بصری و جذاب ارائه می‌دهد. کاربران می‌توانند کارت‌های اشتراک‌گذاری شخصی‌سازی شده را برای شبکه‌های اجتماعی دریافت کنند.",
+        "marketOpportunity": "بازار توسعه‌دهندگان نرم‌افزار در ایران رو به رشد است و نیاز به ابزارهای انگیزشی و شبکه‌سازی وجود دارد. ایجاد یک برند محلی با هویت بصری فارسی می‌تواند وفاداری کاربران را جلب کند.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "توسعه‌دهندگان فرانت‌اند و بک‌اند، دانشجویان علوم کامپیوتر و متخصصان IT در ایران",
+        "challenges": [
+          "محدودیت‌های دسترسی به API گیت‌هاب از داخل ایران به دلیل تحریم‌ها و نیاز به پروکسی",
+          "رقابت با سرویس‌های بین‌المللی رایگان و محبوب مانند GitHub Wrapped اصلی"
+        ],
+        "monetization": [
+          "فروش تم‌ها و استایل‌های ویژه برای کارت‌های اشتراک‌گذاری",
+          "تبلیغات هدفمند برای شرکت‌های استخدامی و پلتفرم‌های آموزشی"
+        ],
+        "techStack": [
+          "Next.js",
+          "PostgreSQL"
+        ],
+        "confidence": 75
+      }
     },
     {
       "id": "ph-yesterday-4",
@@ -55919,6 +56028,69 @@
       }
     },
     {
+      "id": "ph-yesterday-2",
+      "date": "2026-12-19",
+      "rank": 2,
+      "name": "Botato",
+      "slug": "botato-3",
+      "tagline": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+      "description": "Bring Hermes, OpenClaw, Grok Bot or the agent you already use into Google Meet and Teams calls (Zoom soon). Ask it out loud or with @name. It answers in the chat, out loud, or on its screen share, translates any language, and sends notes after the call.",
+      "category": "Productivity • Meetings • Artificial Intelligence",
+      "categoryFa": "بهره‌وری • Meetings • هوش مصنوعی",
+      "url": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/6c45a949-1140-4cd3-8b49-0dedd99fe313.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/98c3ef0d-c0de-49d2-a4d6-6ae8ed608991.png?auto=format",
+        "https://ph-files.imgix.net/2d9e0cb3-611c-4864-939d-b8d333c1bc89.png?auto=format",
+        "https://ph-files.imgix.net/dc57dba5-df68-40d4-9eac-6f8ec8df58e6.png?auto=format",
+        "https://ph-files.imgix.net/03eb1ee6-932c-4d26-9706-9cd605e12531.png?auto=format",
+        "https://ph-files.imgix.net/610fc94b-0e74-4406-b5a5-819185253672.png?auto=format",
+        "https://ph-files.imgix.net/a451ec61-5555-422d-bcb9-084ef7034174.png?auto=format",
+        "https://ph-files.imgix.net/60a4ddf8-0401-4d88-b57a-dce3b03dcc82.png?auto=format",
+        "https://ph-files.imgix.net/a5c76c75-ec54-4a89-862b-bddc38a06de5.png?auto=format",
+        "https://ph-files.imgix.net/873f97a0-a463-456f-8057-11bbb2293f4b.jpeg?auto=format"
+      ],
+      "maker": "[REDACTED]",
+      "makerTitle": "",
+      "featuredAt": "2026-12-19T08:01:00Z",
+      "votes": 208,
+      "websiteUrl": "https://www.producthunt.com/r/TH3KFCDYRQ4Z57?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hey PH 👋,Ilyasy here, building Botato with @farhn , @sanjay_shankarm , @rithesh and @tulasinath_reddy . Huge thanks to @zaczuo for hunting us!We run most of our work through AI agents. They know our inbox, our docs and our calendar. Then a meeting starts and they're stuck outside the door. After the call, we were pasting meeting notes back into the agent by hand.So we built Botato. The agent you already use joins your Google Meet or Teams call (Zoom coming soon), and now it does more than listen: Ask it out loud or type @ name in the chat. It answers in the chat, or out loud. Ask for a report and it shares its screen with charts, or a web page if you allow it. Speak any language. It transcribes live, translates as you talk and answers in English. Now and then it offers to help. Type \"yes\" and it gets on with it. Want it gone? Type @ name leave.After the call, your agent has the notes, decisions, action items and the full transcript, and can remind you what you promised.It's not another note taker. It's your own agent (Hermes, OpenClaw, Grok Bot, Instinct, Muse and more), now in the room. You choose what it's allowed to do, and it's always labeled as an AI.First 3 meetings are free, no card. PH community gets 50% off the first month with code ILOVEPH.Which agent would you bring into your calls?Here all day. Tell us where it breaks 🙏Ilyasy, Farhan, Sanjay, Rithesh and Tulasinath :)"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "hey Ilyasy, if a client reads out a card or account number on the call, does it land in the transcript as is? or do you mask it 🤔"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "I already use AI agents for business automation. I'd be interested in using Botato to bring my agents into Microsoft Teams meetings, capture action items and automate follow-up tasks through n8n. Does it support custom agents and webhooks?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Can I ask my agent to complete a task and present the result during the meeting?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "'Always labelled as an AI' and speaking aloud off by default are the right defaults. The bit I'm still chewing on is consent from the other side of the call: my agent joining with access to my inbox/docs is my choice, but the client on the call didn't choose to be transcribed into my agent's memory. How do you surface that to guests, and how long does Botato itself retain the transcript before it's only in my agent?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Congrats on the launch! I once heard that some people prefer to use agents that don’t join the meeting themselves, as 4 ppl on the call = 4 agents and it gets clunky. Do you have an option for off-the-call agents or an opinion on it?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "what happens when someone else on the call asks the bot about my inbox? that'd worry me first, it's gonna know way more than i'd ever say out loud"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Speaking aloud being off by default, and it only answering the person who set it up, feels like exactly the right default for bringing an agent into Meet/Teams — otherwise every mention becomes a potential interruption. How does it handle it when someone else on the call asks it something directly mid-call: does it stay silent, answer in chat only, or queue it for the owner? And in the transcript afterward, are the agent's contributions attributed separately from the owner so it's clear who actually said what?"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-3",
       "date": "2026-11-28",
       "rank": 3,
@@ -56351,69 +56523,6 @@
         ],
         "confidence": 75
       }
-    },
-    {
-      "id": "ph-yesterday-2",
-      "date": "2026-12-19",
-      "rank": 2,
-      "name": "Botato",
-      "slug": "botato-3",
-      "tagline": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
-      "description": "Bring Hermes, OpenClaw, Grok Bot or the agent you already use into Google Meet and Teams calls (Zoom soon). Ask it out loud or with @name. It answers in the chat, out loud, or on its screen share, translates any language, and sends notes after the call.",
-      "category": "Productivity • Meetings • Artificial Intelligence",
-      "categoryFa": "بهره‌وری • Meetings • هوش مصنوعی",
-      "url": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/6c45a949-1140-4cd3-8b49-0dedd99fe313.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/98c3ef0d-c0de-49d2-a4d6-6ae8ed608991.png?auto=format",
-        "https://ph-files.imgix.net/2d9e0cb3-611c-4864-939d-b8d333c1bc89.png?auto=format",
-        "https://ph-files.imgix.net/dc57dba5-df68-40d4-9eac-6f8ec8df58e6.png?auto=format",
-        "https://ph-files.imgix.net/03eb1ee6-932c-4d26-9706-9cd605e12531.png?auto=format",
-        "https://ph-files.imgix.net/610fc94b-0e74-4406-b5a5-819185253672.png?auto=format",
-        "https://ph-files.imgix.net/a451ec61-5555-422d-bcb9-084ef7034174.png?auto=format",
-        "https://ph-files.imgix.net/60a4ddf8-0401-4d88-b57a-dce3b03dcc82.png?auto=format",
-        "https://ph-files.imgix.net/a5c76c75-ec54-4a89-862b-bddc38a06de5.png?auto=format",
-        "https://ph-files.imgix.net/873f97a0-a463-456f-8057-11bbb2293f4b.jpeg?auto=format"
-      ],
-      "maker": "[REDACTED]",
-      "makerTitle": "",
-      "featuredAt": "2026-12-19T08:01:00Z",
-      "votes": 207,
-      "websiteUrl": "https://www.producthunt.com/r/TH3KFCDYRQ4Z57?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hey PH 👋,Ilyasy here, building Botato with @farhn , @sanjay_shankarm , @rithesh and @tulasinath_reddy . Huge thanks to @zaczuo for hunting us!We run most of our work through AI agents. They know our inbox, our docs and our calendar. Then a meeting starts and they're stuck outside the door. After the call, we were pasting meeting notes back into the agent by hand.So we built Botato. The agent you already use joins your Google Meet or Teams call (Zoom coming soon), and now it does more than listen: Ask it out loud or type @ name in the chat. It answers in the chat, or out loud. Ask for a report and it shares its screen with charts, or a web page if you allow it. Speak any language. It transcribes live, translates as you talk and answers in English. Now and then it offers to help. Type \"yes\" and it gets on with it. Want it gone? Type @ name leave.After the call, your agent has the notes, decisions, action items and the full transcript, and can remind you what you promised.It's not another note taker. It's your own agent (Hermes, OpenClaw, Grok Bot, Instinct, Muse and more), now in the room. You choose what it's allowed to do, and it's always labeled as an AI.First 3 meetings are free, no card. PH community gets 50% off the first month with code ILOVEPH.Which agent would you bring into your calls?Here all day. Tell us where it breaks 🙏Ilyasy, Farhan, Sanjay, Rithesh and Tulasinath :)"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "hey Ilyasy, if a client reads out a card or account number on the call, does it land in the transcript as is? or do you mask it 🤔"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "I already use AI agents for business automation. I'd be interested in using Botato to bring my agents into Microsoft Teams meetings, capture action items and automate follow-up tasks through n8n. Does it support custom agents and webhooks?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Can I ask my agent to complete a task and present the result during the meeting?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "'Always labelled as an AI' and speaking aloud off by default are the right defaults. The bit I'm still chewing on is consent from the other side of the call: my agent joining with access to my inbox/docs is my choice, but the client on the call didn't choose to be transcribed into my agent's memory. How do you surface that to guests, and how long does Botato itself retain the transcript before it's only in my agent?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Congrats on the launch! I once heard that some people prefer to use agents that don’t join the meeting themselves, as 4 ppl on the call = 4 agents and it gets clunky. Do you have an option for off-the-call agents or an opinion on it?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "what happens when someone else on the call asks the bot about my inbox? that'd worry me first, it's gonna know way more than i'd ever say out loud"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Speaking aloud being off by default, and it only answering the person who set it up, feels like exactly the right default for bringing an agent into Meet/Teams — otherwise every mention becomes a potential interruption. How does it handle it when someone else on the call asks it something directly mid-call: does it stay silent, answer in chat only, or queue it for the owner? And in the transcript afterward, are the agent's contributions attributed separately from the owner so it's clear who actually said what?"
-        }
-      ]
     },
     {
       "id": "ph-yesterday-5",
@@ -59568,6 +59677,67 @@
       }
     },
     {
+      "id": "ph-today-1",
+      "date": "2026-12-20",
+      "rank": 1,
+      "name": "ZizkaDB",
+      "slug": "zizkadb-2",
+      "tagline": "Open-source compliance database for AI agents",
+      "description": "ZizkaDB keeps tamper-evident records of every AI agent decision. Each event is cryptographically hash-chained, so auditors can verify nothing changed. Replay sessions, show the evidence behind each step, and support EU AI Act, DORA, and GDPR record-keeping, including erasure. Python and TypeScript SDKs. Open source and self-hosted, or managed cloud hosted in the EU. Built for banking, healthcare, and defense.",
+      "category": "Open Source • Developer Tools • Artificial Intelligence • GitHub",
+      "categoryFa": "متن‌باز • ابزار توسعه‌دهندگان • هوش مصنوعی • گیت‌هاب",
+      "url": "https://www.producthunt.com/products/zizka-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/44dc601b-399e-45e8-b1e6-219d7ec7dc93.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/2a94bf28-bedf-43cf-8cbe-36845f26c8c3.png?auto=format",
+        "https://ph-files.imgix.net/747c8385-f65c-4853-a1d6-fa7dbfccbe34.png?auto=format",
+        "https://ph-files.imgix.net/77ec951d-12c3-4972-9e03-e41230d86304.png?auto=format",
+        "https://ph-files.imgix.net/86113da0-07aa-4ace-a369-41eb0ea63e27.png?auto=format",
+        "https://ph-files.imgix.net/c8e5bcf0-8366-403b-a3aa-2d417c65a7ad.png?auto=format",
+        "https://ph-files.imgix.net/7428e323-03d5-462d-9550-534208372b82.png?auto=format",
+        "https://ph-files.imgix.net/bd6cd176-b5f7-4080-af96-dff3c94e63cf.jpeg?auto=format"
+      ],
+      "maker": "Saad Amjad",
+      "makerTitle": "Founding Engineer at ZizkaDB",
+      "featuredAt": "2026-12-20T08:01:00Z",
+      "votes": 196,
+      "websiteUrl": "https://www.producthunt.com/r/UN5GEBSJDW2TUE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hey Product Hunt! 👋 Thanks to @fmerian for hunting ZizkaDB!I'm Mir, founder of Zizka AI, and excited to introduce ZizkaDB, an open-source, agent-native compliance database.We believe AI agents shouldn't just be productive; they should be accountable, auditable, and compliant by design.With regulations like the EU AI Act, DORA, and GDPR making AI governance, transparency, traceability, and accountability increasingly important, compliance can no longer be an afterthought.Zizkadb helps you:Track every agent action with cryptographic hash chains and verifiable timestamps.Debug agent behavior using real production data.Generate audit-ready evidence packs.Verify agent activity and manage GDPR retention and legal holds.Being open source, developers can fork Zizkadb, explore the code, and connect it to their agents through MCP. CTOs and CISOs exploring enterprise AI adoption are also welcome to connect with us!One question for the community: How are you currently handling AI agent audit trails, evidence collection, and compliance requirements? Are your existing tools ready for the EU AI Act, DORA, and GDPR?Would love to hear your experiences and feedback! 🚀"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Hash chains and GDPR erasure pull in opposite directions, so I'm curious how that works. If a user asks to be forgotten, is the personal data encrypted per subject and the key thrown away, so the chain still verifies? Or does an erased event leave a visible gap an auditor has to accept?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "the tombstone approach for erasure is clever, deleting content without breaking the chain is the bit most audit logs hand wave. does replay still show that a step happened there, just with the content gone?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "does the audit trail record what the agent read as well as what it wrote? in a regulated setting a read of the wrong record is the thing I'd want in the log."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Congrats on the launch, Mir and team. Hash-chaining every agent decision is a neat way to give auditors something they can verify. One thing I'm curious about: when a GDPR erasure request comes in, how do you remove the data and still have verify_chain() pass afterwards?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Looks very useful, congrats on the launch!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Love the open-source side! Does it work with all AI models?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "@arshad_talpur Can I see why an agent made a wrong decision?"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-4",
       "date": "2026-10-23",
       "rank": 4,
@@ -60443,67 +60613,6 @@
         {
           "user": "کاربر ProductHunt 8",
           "text": "اویسیس یکی از بزرگ‌ترین مشکلات استفاده از چند ایجنت امروز را حل می‌کند، جایی که همه در نهایت با زمینه‌های مختلف در مکان‌های مختلف کار می‌کنند! شما چگونه به مجوزها و حافظه فکر می‌کنید وقتی انسان‌ها و ایجنت‌های مختلف زیادی همه در یک اتاق یکسان کار می‌کنند؟ آیا تیم‌ها می‌توانند دقیقاً کنترل کنند که هر ایجنت اجازه دارد چه چیزی را به خاطر بسپارد و دوباره استفاده کند؟ :)"
-        }
-      ]
-    },
-    {
-      "id": "ph-today-1",
-      "date": "2026-12-20",
-      "rank": 1,
-      "name": "ZizkaDB",
-      "slug": "zizkadb-2",
-      "tagline": "Open-source compliance database for AI agents",
-      "description": "ZizkaDB keeps tamper-evident records of every AI agent decision. Each event is cryptographically hash-chained, so auditors can verify nothing changed. Replay sessions, show the evidence behind each step, and support EU AI Act, DORA, and GDPR record-keeping, including erasure. Python and TypeScript SDKs. Open source and self-hosted, or managed cloud hosted in the EU. Built for banking, healthcare, and defense.",
-      "category": "Open Source • Developer Tools • Artificial Intelligence • GitHub",
-      "categoryFa": "متن‌باز • ابزار توسعه‌دهندگان • هوش مصنوعی • گیت‌هاب",
-      "url": "https://www.producthunt.com/products/zizka-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/44dc601b-399e-45e8-b1e6-219d7ec7dc93.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/2a94bf28-bedf-43cf-8cbe-36845f26c8c3.png?auto=format",
-        "https://ph-files.imgix.net/747c8385-f65c-4853-a1d6-fa7dbfccbe34.png?auto=format",
-        "https://ph-files.imgix.net/77ec951d-12c3-4972-9e03-e41230d86304.png?auto=format",
-        "https://ph-files.imgix.net/86113da0-07aa-4ace-a369-41eb0ea63e27.png?auto=format",
-        "https://ph-files.imgix.net/c8e5bcf0-8366-403b-a3aa-2d417c65a7ad.png?auto=format",
-        "https://ph-files.imgix.net/7428e323-03d5-462d-9550-534208372b82.png?auto=format",
-        "https://ph-files.imgix.net/bd6cd176-b5f7-4080-af96-dff3c94e63cf.jpeg?auto=format"
-      ],
-      "maker": "Saad Amjad",
-      "makerTitle": "Founding Engineer at ZizkaDB",
-      "featuredAt": "2026-12-20T08:01:00Z",
-      "votes": 194,
-      "websiteUrl": "https://www.producthunt.com/r/UN5GEBSJDW2TUE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hey Product Hunt! 👋 Thanks to @fmerian for hunting ZizkaDB!I'm Mir, founder of Zizka AI, and excited to introduce ZizkaDB, an open-source, agent-native compliance database.We believe AI agents shouldn't just be productive; they should be accountable, auditable, and compliant by design.With regulations like the EU AI Act, DORA, and GDPR making AI governance, transparency, traceability, and accountability increasingly important, compliance can no longer be an afterthought.Zizkadb helps you:Track every agent action with cryptographic hash chains and verifiable timestamps.Debug agent behavior using real production data.Generate audit-ready evidence packs.Verify agent activity and manage GDPR retention and legal holds.Being open source, developers can fork Zizkadb, explore the code, and connect it to their agents through MCP. CTOs and CISOs exploring enterprise AI adoption are also welcome to connect with us!One question for the community: How are you currently handling AI agent audit trails, evidence collection, and compliance requirements? Are your existing tools ready for the EU AI Act, DORA, and GDPR?Would love to hear your experiences and feedback! 🚀"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Hash chains and GDPR erasure pull in opposite directions, so I'm curious how that works. If a user asks to be forgotten, is the personal data encrypted per subject and the key thrown away, so the chain still verifies? Or does an erased event leave a visible gap an auditor has to accept?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "the tombstone approach for erasure is clever, deleting content without breaking the chain is the bit most audit logs hand wave. does replay still show that a step happened there, just with the content gone?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "does the audit trail record what the agent read as well as what it wrote? in a regulated setting a read of the wrong record is the thing I'd want in the log."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Congrats on the launch, Mir and team. Hash-chaining every agent decision is a neat way to give auditors something they can verify. One thing I'm curious about: when a GDPR erasure request comes in, how do you remove the data and still have verify_chain() pass afterwards?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Looks very useful, congrats on the launch!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Love the open-source side! Does it work with all AI models?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "@arshad_talpur Can I see why an agent made a wrong decision?"
         }
       ]
     },
@@ -63951,7 +64060,68 @@
           "user": "[REDACTED]",
           "text": "where does it learn who's allowed to see what, from the code alone?"
         }
-      ]
+      ],
+      "faDescription": "سایبردیفند (CybeDefend) یک ابزار متن‌باز و جایگزینی برای Snyk است که به عنوان یک مهارت ممیزی امنیت روی ایجنت‌های کدنویسی شما اجرا می‌شود. شما تنها با اجرای یک دستور مانند cybedefend/ در ایجنت خود، یک ممیزی امنیتی کامل از مخزن کد دریافت می‌کنید. در این فرآیند، ابتدا اسکنرهای متن‌باز الگوهای شناخته‌شده را شناسایی می‌کنند و سپس اسکنر هوش مصنوعی که توسط ایجنت خودتان مدیریت می‌شود، به دنبال خطاهای منطق کسب‌وکار و سطح دسترسی می‌گردد. هر آسیب‌پذیری با یک تست اکسپلویت اثبات می‌شود و در نهایت وضعیت «قابل انتشار» (SHIP) یا «هنوز نه» (NOT YET) همراه با کد اصلاحی ارائه می‌گردد.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام پروداکت هانت! ژولین هستم، هم‌بنیان‌گذار CybeDefend. امروز تمام پلتفرم AppSec ما متن‌باز می‌شود: https://github.com/CybeDefend/cybedefend. کارکرد آن: یک دستور cybedefend/ در ایجنت کدنویسی شما، یک ممیزی امنیتی کامل روی مخزن کد اجرا می‌کند و هر نقص همراه با یک اکسپلویت نوشته‌شده به شکل تست ارائه می‌شود. نحوه کار: ۱. اسکنرهای متن‌باز اول اجرا می‌شوند (Opengrep, Trivy, Gitleaks, zizmor یا هر ابزار SARIF دیگر)، ۲. ایجنت هوش مصنوعی خودتان مواردی را که آن‌ها ندیده گرفته‌اند مانند منطق کسب‌وکار، حقوق دسترسی و ایزوله‌سازی مستأجرین شکار می‌کند، ۳. هر نقص با یک تست ناموفق اثبات شده و حکم SHIP یا NOT YET صادر می‌شود. اثبات ادعا: روی یک API بانکی Go با ۴۰ نقص منطق کسب‌وکار دست‌ساز، اسکنرهای متن‌باز ۰ مورد پیدا کردند، اما cybedefend/ توانست ۲۹ مورد را زیر ۱۰ دقیقه اثبات کند. برای شروع npx skills add CybeDefend/cybedefend -g را اجرا کرده و سپس cybedefend/ را در مخزن کد خود تایپ کنید. بدون نیاز به کلید API یا مدل اضافی و داشبورد نیز به‌صورت شخصی میزبانی می‌شود. آن را روی مخزنی که برایتان مهم است اجرا کنید و نظرتان را بگویید! ستاره دادن به پروژه هم کمک زیادی به ما می‌کند!"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "خیلی عالی به نظر می‌رسد، امنیت سایبری دقیقاً همان جایی است که این روزها باید روی آن تمرکز کرد!"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "رویکرد پشت CybeDefend را بسیار دوست دارم! دسترس‌پذیرتر کردن امنیت برنامه‌ها با ممیزی‌های مبتنی بر هوش مصنوعی و تست‌های کاربردی واقعاً می‌تواند به توسعه‌دهندگان کمک کند تا برنامه‌های امن‌تر و مطمئن‌تری بسازند."
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "انتشار محصول را تبریک می‌گویم! متن‌باز کردن سمت دفاعی بسیار منطقی است. در حال حاضر اسکن منطق کسب‌وکار توسط هوش مصنوعی روی کدام زبان‌ها بهترین عملکرد را دارد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "تبریک برای انتشار محصول ژولین. اثبات هر نقص با یک تست، بخش مورد علاقه من است. در تیم‌هایی که کار کرده‌ام، گزارش‌های اسکنرها غالباً نادیده گرفته می‌شدند چون نصف آن‌ها هشدارهای اشتباه بود و کسی زمان بررسی آن‌ها را نداشت. وقتی حکم «هنوز نه» صادر می‌شود، آیا میزان خطرناک بودن آن برای کاربران واقعی را هم مشخص می‌کند یا هر نقص اثبات‌شده به یک اندازه جلوی انتشار را می‌گیرد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "این یک راه‌حل واقعاً جالب برای تیم‌های توسعه مدرن است. ترکیب تحلیل امنیتی مبتنی بر هوش مصنوعی با تست اکسپلویت دنیای واقعی، کل فرآیند امنیت را بسیار کاربردی‌تر و موثرتر می‌کند."
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "بخش «با یک تست ناموفق اثباتش کن» همان چیزی بود که نظر من را جلب کرد. اکثر اسکنرها فقط یک لیست تحویلت می‌دهند که نصفش نویز است. کنجکاوم بدانم چطور مثبت‌های کاذب (False Positives) را در یک کدبیس واقعی و شلوغ در مقایسه با API دمو پایین نگه می‌دارید؟ آیا ایجنت یافته‌هایی را که نمی‌تواند بازتولید کند حذف می‌کند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "این ابزار دقیقاً از کجا و فقط از روی کد متوجه می‌شود چه کسی مجاز به دیدن چه چیزی است؟"
+        }
+      ],
+      "aiReview": "تحلیل ساختاریافته CybeDefend:\n\n۱. مسئله و راه‌حل:\nبزرگ‌ترین چالش در امنیت نرم‌افزار (AppSec)، هشدارهای اشتباه (False Positives) و نادیده گرفته شدن گزارش‌های امنیتی توسط توسعه‌دهندگان به دلیل حجم زیاد نویز است. اسکنرهای سنتی (مانند Snyk یا Gitleaks) تنها الگوهای کدهای شناخته‌شده را می‌شناسند اما قادر به تشخیص خطاهای منطق کسب‌وکار (Business Logic Failures) یا سطوح دسترسی نیستند. CybeDefend با ترکیب اسکنرهای متن‌باز و ایجنت‌های هوش مصنوعی (مانند Claude Code/Cursor)، نه تنها نقص‌ها را پیدا می‌کند بلکه با نوشتن یک تست اکسپلویت ناموفق، صحت خطای امنیتی را اثبات کرده و راه‌حل رفع آن را ارائه می‌دهد.\n\n۲. معماری و تکنولوژی:\nاین ابزار از رویکرد دو مرحله‌ای استفاده می‌کند: ابتدا اسکنرهای سبک و سریع مانند Opengrep و Trivy فایل‌ها را برای الگوهای شناخته‌شده پیمایش می‌کنند. سپس ایجنت کدنویسی محلی یا ابری، منطق برنامه و ایزوله‌سازی داده‌ها را تحلیل کرده و برای آسیب‌پذیری‌های یافت‌شده، تستی می‌نویسد که شکست می‌خورد. کل این فرآیند از طریق یک Skill CLI (مانند npx skills) فراخوانی شده و یک پلتفرم self-hosted برای مدیریت یافته‌های تیم در پشت صحنه دارد.\n\n۳. مدل درآمدی:\nمدل هسته متن‌باز (Open-Core) که در آن ابزار CLI و اسکنرها رایگان و متن‌باز هستند، اما پلتفرم مدیریت متمرکز سازمانی، کنترل دسترسی‌ها، گزارش‌دهی انطباق (Compliance) و داشبوردهای پیشرفته تیم‌های AppSec بزرگ در قالب نسخه‌های غیررایگان Enterprise عرضه می‌شوند.\n\n۴. نقاط قوت:\n- کاهش چشمگیر هشدارهای کاذب از طریق اثبات خطا با تست‌های اجرایی (Exploit-as-a-Test).\n- تشخیص آسیب‌پذیری‌های پیچیده منطق کسب‌وکار که اسکنرهای سنتی در پیدا کردن آن‌ها ناتوان هستند.\n- عدم نیاز به کلید API یا مدل مجزا (استفاده از همان ایجنت موجود کاربر).\n- پشتیبانی کامل از میزبانی شخصی (Self-hosted) جهت حفظ حریم خصوصی کدها.\n\n۵. نقاط ضعف:\n- وابستگی شدید به توانایی تحلیل ایجنت هوش مصنوعی در درک صحیح معماری‌های بسیار بزرگ و کدهای کثیف (Legacy).\n- احتمال کند شدن فرآیند در کدبیس‌های عظیم به دلیل زمان‌بر بودن تولید و اجرای تست‌های خودکار.\n- عدم وضوح کامل در نحوه درک سطح دسترسی نقش‌های مختلف (RBAC) بدون وجود مستندات صریح در کد.\n\n۶. نکته طلایی برای ایران:\nبرای بازار ایران، تمرکز بر ارائه این محصول به صورت کاملاً آفلاین و متصل به مدل‌های هوش مصنوعی بومی یا محلی (مثل Llama ۳ روی Ollama) یک فرصت طلایی است. بانک‌ها، فین‌تک‌ها و سامانه‌های دولتی به دلیل الزامات افتا و پدافند غیرعامل امکان ارسال سورس‌کد به سرورهای خارجی (مثل OpenAI یا Anthropic) را ندارند؛ بنابراین یک ابزار DevSecOps مبتنی بر هوش مصنوعی محلی که قابلیت اثبات آسیب‌پذیری با تست را داشته باشد، خریداران سازمانی بسیار زیادی در ایران خواهد داشت.",
+      "iranEquivalent": {
+        "productName": "ایران‌دیفند (IranDefend AppSec)",
+        "description": "یک پلتفرم بومی ممیزی خودکار امنیت کد و تست آسیب‌پذیری‌های منطق کسب‌وکار مبتنی بر ایجنت‌های هوش مصنوعی برای تیم‌های نرم‌افزاری ایرانی. این ابزار با ترکیب اسکنرهای امنیتی سنتی و هوش مصنوعی، خطاهای دسترسی و منطقی را قبل از انتشار کد شناسایی کرده و صحت آن‌ها را با نوشتن تست‌های اجرایی اثبات می‌کند. همچنین قابلیت میزبانی کامل روی زیرساخت‌های داخلی (On-Premise) را جهت رعایت الزامات پدافند غیرعامل و افتا داراست.",
+        "marketOpportunity": "با توجه به تحریم‌های بین‌المللی، عدم دسترسی ایمن به ابزارهایی مانند Snyk و حساسیت بالای بانک‌ها، فین‌تک‌ها و سازمان‌های ایرانی روی افشای سورس‌کد، نیاز مبرمی به یک ابزار DevSecOps خودمیزبان وجود دارد. تکرار حوادث امنیتی و نشت داده‌ها در سرویس‌های ایرانی، فرصت بی‌نظیری برای ارائه‌ی یک ابزار امنیتی هوشمند و اثبات‌پذیر فراهم کرده است.",
+        "estimatedBudget": "۳ تا ۵ میلیارد تومان",
+        "targetAudience": "تیم‌های توسعه نرم‌افزار، بانک‌ها و شرکت‌های پرداخت (فین‌تک)، سازمان‌های دولتی و زیرساختی، و متخصصان DevSecOps در ایران.",
+        "challenges": [
+          "محدودیت‌های دسترسی به مدل‌های بزرگ زبانی خارجی و نیاز به بهینه‌سازی مدل‌های محلی (Local LLM) بدون افت کیفیت در درک کد",
+          "شناسایی دقیق ساختارهای پیچیده احراز هویت و مجوزها در پروژه‌های قدیمی (Legacy) ایرانی بدون ثبت هشدارهای کاذب زیاد"
+        ],
+        "monetization": [
+          "فروش لایسنس سازمانی برای نسخه میزبانی شخصی (On-Premise) به بانک‌ها و شرکت‌های بزرگ",
+          "ارائه خدمات پشتیبانی تخصصی، سفارشی‌سازی قوانین امنیتی و مشاوره امنیت نرم‌افزار (DevSecOps)"
+        ],
+        "techStack": [
+          "Next.js",
+          "TypeScript",
+          "Python (FastAPI)",
+          "PostgreSQL",
+          "Docker",
+          "Opengrep / Trivy",
+          "Ollama / Ollama API (Local LLMs)"
+        ],
+        "confidence": 85
+      }
     },
     {
       "id": "ph-today-3",
@@ -72162,6 +72332,66 @@
       }
     },
     {
+      "id": "ph-today-2",
+      "date": "2026-12-20",
+      "rank": 2,
+      "name": "Morgen MCP",
+      "slug": "morgen-mcp",
+      "tagline": "Plan your day by asking Claude or ChatGPT",
+      "description": "Morgen MCP connects Claude, ChatGPT, Cursor and other AI apps to your Morgen calendars and tasks, so your AI can see and change all your calendars at once (Google, Outlook, iCloud, Fastmail and CalDAV) and read your tasks in Todoist, Notion, Linear, ClickUp, Google Tasks and Microsoft To Do. Ask it to rearrange your week around your priorities or block deep work every morning, and the changes show up in Morgen.",
+      "category": "Productivity • Calendar • Artificial Intelligence",
+      "categoryFa": "بهره‌وری • Calendar • هوش مصنوعی",
+      "url": "https://www.producthunt.com/products/morgen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/d0c77606-1ab0-4c7c-9afc-d38e0c0cfaa8.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/5e9d356d-c37b-4ffe-809d-fc8fc2dde88a.jpeg?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/501e2a4f-b39e-4db3-aa68-dfa4d6b6287a/abd2719551db88bd1c1dbe559fa181dc8f626c568e604a92557459bd9c814bf0.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/536aec48-c9ef-435c-a0cd-68e4865e18af/9280018823a4b57c79fef2864c53c914239796ab00d307c4b12784f1dd6721e6.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/440b2b14-c273-4510-b259-8060fc65e030/6d792f30bf909068fb7e524e0da8323fb3ae9b1f31d0d44c9a958604ced7e3f9.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/82f7d665-51f0-4ac5-823d-75f9c42e53f8/5cd251bdae99aac30b3571d1078f72fe7a939754e6eab2718842fd1d767a5adf.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/10c8e8ae-3885-4f1c-98bb-c443208b3e77/e2d17a5c38f64afdc2303439827c28728ffd9091aa415d8a509c9e622de23edc.png?auto=format"
+      ],
+      "maker": "[REDACTED]",
+      "makerTitle": "",
+      "featuredAt": "2026-12-20T08:01:00Z",
+      "votes": 164,
+      "websiteUrl": "https://www.producthunt.com/r/3YNG5BKDXI2QEB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hey Product Hunt ✌️Jim here, one of the makers of Morgen.I plan most of my week with Claude. But it reaches one calendar at a time, and I have six. Tasks are split across Notion and Linear too.Morgen MCP fixes that. One connection → all your calendars, personal and work (Google, Outlook, Apple and more), plus your tasks. Works in Claude, ChatGPT, Cursor or any MCP app. No API key.Try: \"Rearrange my week around my priorities.\"We launched it a month ago. It's already been adopted by 15% of our user base, and it's growing FAST. Today's the official launch.Bonus: Claude builds phone widgets now. Mine's a cat that stares at me during meetings. 10 prompts to copy: https://www.morgen.so/blog-posts/claude-widgetsNew to Morgen? 14 days free, MCP included: https://www.morgen.so/mcp?ref=producthuntI'm here all day. Tell me what you'd want it to do next.Jim"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "calendar and tasks in one MCP makes a lot of sense, most setups I have seen split those and the agent gets confused. are the permissions granular enough to let it read my calendar but not move or delete events?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Moving events I don't own is the part that makes me nervous. If I ask it to rearrange my week, could it shift a meeting with three attendees and send them all an update? Can I limit writes to my own focus blocks, or see a preview before anything changes?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Congrats on the launch, the MCP quality is high!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Congrats on the launch! First thing I'd ask Claude is to find an hour that's free in two of my calendars. Can I share only the busy blocks from one of them and keep its event titles hidden?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Seeing all my calendars from Google, Outlook and iCloud in one place while Claude or ChatGPT reads tasks from Todoist and Linear is a combination I have not seen in other MCP servers. If the AI blocks deep work every morning, does it actually check availability across every connected calendar before it adds the event?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Six calendars is so real — “rearrange my week around my priorities” is exactly what I'd ask first. Are those phone widgets something anyone can try, or is the cat still in experiment mode? 😄"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Morgen is so BACK !!!! Lfg"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-7",
       "date": "2026-10-05",
       "rank": 7,
@@ -72935,66 +73165,6 @@
         "confidence": 80
       },
       "aiReview": "تحلیل جامع و حرفه‌ای:\n🔹 مسئله و راه‌حل:\nمحصول Progress AI Observability به تیم‌های مهندسی کمک می‌کند تا بتوانند عملکرد هوش مصنوعی خود را در محیط تولید ردیابی، ارزیابی و بهبود بخشند. این محصول با ارائه قابلیت‌های ردیابی، ارزیابی و بهبود، به تیم‌ها کمک می‌کند تا بتوانند مشکلات و اشکالات را به سرعت شناسایی و حل کنند.\n🔹 معماری و تکنولوژی احتمالی:\nاین محصول از زبان‌های NET، Python و JavaScript پشتیبانی می‌کند و دارای یک برنامه رایگان است. همچنین، از فناوری‌های ردیابی و ارزیابی پیشرفته استفاده می‌کند.\n🔹 مدل درآمدی:\nاین محصول می‌تواند از طریق فروش به شرکت‌ها و سازمان‌ها و همچنین ارائه خدمات پشتیبانی و آموزش به مشتریان، درآمدزایی کند.\n🔹 نقاط قوت:\n- ارائه قابلیت‌های ردیابی، ارزیابی و بهبود\n- پشتیبانی از زبان‌های برنامه‌نویسی مختلف\n- دارای یک برنامه رایگان\n🔹 نقاط ضعف و ریسک‌ها:\n- رقابت با محصولات مشابه خارجی\n- نیاز به آموزش و پشتیبانی مناسب\n- نیاز به سازگاری با زبان‌های برنامه‌نویسی مختلف\n🔹 نکته طلایی برای بازار ایران:\nاین محصول می‌تواند به تیم‌های مهندسی و توسعه‌دهندگان هوش مصنوعی در ایران کمک کند تا بتوانند عملکرد هوش مصنوعی خود را در محیط تولید ردیابی، ارزیابی و بهبود بخشند و از تکرار اشتباهات جلوگیری کنند."
-    },
-    {
-      "id": "ph-today-2",
-      "date": "2026-12-20",
-      "rank": 2,
-      "name": "Morgen MCP",
-      "slug": "morgen-mcp",
-      "tagline": "Plan your day by asking Claude or ChatGPT",
-      "description": "Morgen MCP connects Claude, ChatGPT, Cursor and other AI apps to your Morgen calendars and tasks, so your AI can see and change all your calendars at once (Google, Outlook, iCloud, Fastmail and CalDAV) and read your tasks in Todoist, Notion, Linear, ClickUp, Google Tasks and Microsoft To Do. Ask it to rearrange your week around your priorities or block deep work every morning, and the changes show up in Morgen.",
-      "category": "Productivity • Calendar • Artificial Intelligence",
-      "categoryFa": "بهره‌وری • Calendar • هوش مصنوعی",
-      "url": "https://www.producthunt.com/products/morgen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/d0c77606-1ab0-4c7c-9afc-d38e0c0cfaa8.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/5e9d356d-c37b-4ffe-809d-fc8fc2dde88a.jpeg?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/501e2a4f-b39e-4db3-aa68-dfa4d6b6287a/abd2719551db88bd1c1dbe559fa181dc8f626c568e604a92557459bd9c814bf0.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/536aec48-c9ef-435c-a0cd-68e4865e18af/9280018823a4b57c79fef2864c53c914239796ab00d307c4b12784f1dd6721e6.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/440b2b14-c273-4510-b259-8060fc65e030/6d792f30bf909068fb7e524e0da8323fb3ae9b1f31d0d44c9a958604ced7e3f9.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/82f7d665-51f0-4ac5-823d-75f9c42e53f8/5cd251bdae99aac30b3571d1078f72fe7a939754e6eab2718842fd1d767a5adf.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/10c8e8ae-3885-4f1c-98bb-c443208b3e77/e2d17a5c38f64afdc2303439827c28728ffd9091aa415d8a509c9e622de23edc.png?auto=format"
-      ],
-      "maker": "[REDACTED]",
-      "makerTitle": "",
-      "featuredAt": "2026-12-20T08:01:00Z",
-      "votes": 162,
-      "websiteUrl": "https://www.producthunt.com/r/3YNG5BKDXI2QEB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hey Product Hunt ✌️Jim here, one of the makers of Morgen.I plan most of my week with Claude. But it reaches one calendar at a time, and I have six. Tasks are split across Notion and Linear too.Morgen MCP fixes that. One connection → all your calendars, personal and work (Google, Outlook, Apple and more), plus your tasks. Works in Claude, ChatGPT, Cursor or any MCP app. No API key.Try: \"Rearrange my week around my priorities.\"We launched it a month ago. It's already been adopted by 15% of our user base, and it's growing FAST. Today's the official launch.Bonus: Claude builds phone widgets now. Mine's a cat that stares at me during meetings. 10 prompts to copy: https://www.morgen.so/blog-posts/claude-widgetsNew to Morgen? 14 days free, MCP included: https://www.morgen.so/mcp?ref=producthuntI'm here all day. Tell me what you'd want it to do next.Jim"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "calendar and tasks in one MCP makes a lot of sense, most setups I have seen split those and the agent gets confused. are the permissions granular enough to let it read my calendar but not move or delete events?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Moving events I don't own is the part that makes me nervous. If I ask it to rearrange my week, could it shift a meeting with three attendees and send them all an update? Can I limit writes to my own focus blocks, or see a preview before anything changes?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Congrats on the launch, the MCP quality is high!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Congrats on the launch! First thing I'd ask Claude is to find an hour that's free in two of my calendars. Can I share only the busy blocks from one of them and keep its event titles hidden?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Seeing all my calendars from Google, Outlook and iCloud in one place while Claude or ChatGPT reads tasks from Todoist and Linear is a combination I have not seen in other MCP servers. If the AI blocks deep work every morning, does it actually check availability across every connected calendar before it adds the event?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Six calendars is so real — “rearrange my week around my priorities” is exactly what I'd ask first. Are those phone widgets something anyone can try, or is the cat still in experiment mode? 😄"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Morgen is so BACK !!!! Lfg"
-        }
-      ]
     },
     {
       "id": "ph-yesterday-9",
@@ -78816,6 +78986,66 @@
       }
     },
     {
+      "id": "ph-yesterday-5",
+      "date": "2026-12-19",
+      "rank": 5,
+      "name": "Helix GTM",
+      "slug": "helix-gtm",
+      "tagline": "Each GTM task as an AI tool",
+      "description": "For founders, CMOs and CROs at growth-stage B2B firms: size a market, sharpen positioning and test paid payback inside Claude, ChatGPT or your browser. Fixed rules in code: the same inputs give the same answer. Free, no sign-in on the web.",
+      "category": "Marketing • Growth Hacking • Artificial Intelligence",
+      "categoryFa": "بازاریابی • Growth Hacking • هوش مصنوعی",
+      "url": "https://www.producthunt.com/products/helix-gtm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/3e9f88a4-23e0-485f-8d43-f0b4b5e8edd3/da722c6d4e61f2d03be227da50a9f7c963d4f8dfcb45c8bec7b97f6ad64e69ba.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/launch-image-uploads/7dd3688e-36b1-4331-9eff-9e85cf8300f3/dc022dfab20f8a0b816603c4dde8457fd302d7cab1be97333caaca6aec247eef.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/646e6400-d0ce-4384-91e1-55175304ba12/3db6751b0c716b763f780178b2645e39db3835a8d4a3b569cf499523ea35a208.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/171dc20e-c707-405c-af5c-0fe5e6eb2056/c33364d6e3de04b181c4f8e1ba3b9fe770277f5a4f9fca92087fa3f97320a8ad.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/bea7f9d8-63d5-41bb-b6b9-38518636611e/f65203c86c529f3159a66080b4ebf1cc383dee2b930a3197f807455779f72bf4.png?auto=format",
+        "https://ph-files.imgix.net/mcp-draft-media/96388433-a821-45a8-8896-a62e0bc1faf2.gif?auto=format",
+        "https://ph-files.imgix.net/407c4a88-5e46-48bd-9d53-f4a0920c207f.jpeg?auto=format"
+      ],
+      "maker": "Shashwat Ghosh",
+      "makerTitle": "Co-Founder & FCMO, Helix GTM Consulting",
+      "featuredAt": "2026-12-19T08:01:00Z",
+      "votes": 152,
+      "websiteUrl": "https://www.producthunt.com/r/QADWXFCJM46P3J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hi Product Hunt! I'm Shashwat, and I build Helix GTM: free tools for founders, CMOs and CROs at growth-stage B2B firms that pick the go-to-market motion to lead with, size a market and sharpen positioning, right inside Claude, ChatGPT or your browser.What makes it different: the tools apply fixed rules in code. The same inputs give the same answer, every multiplication is shown, and any number you didn't give is labelled as an example. So you get an answer you can check line by line.Try these three first (free, no sign-in on the web):✅ Which motion to lead with: GTM Alpha scores the four go-to-market motions from 1 to 10 and names the one to lead with✅ Market sizing: TAM, SAM and SOM counted bottom up, in Claude through the Helix connector or in the Market Sizing Lab✅ Positioning: the Positioning Workshop, a ChatGPT Site, where your team or a prospect compares the buyer, alternatives, claim and evidence, then agrees a value propositionAlso there: a paid payback check (three numbers, payback in months) before you scale spend.Why I built it: I've run B2B go-to-market for 24+ years. Most tools answer one piece of the three calls every team argues about: which motion to lead with, who to sell to, and how to stand out. I wanted answers my own team could check.Before launch, Claude Mythos 5.2 ran a read-only cybersecurity check on the tools: 27 web addresses, 6 MCP connectors, 7 npm packages, 0 production changes.See it run, real input to real output: https://www.loom.com/share/4a6614f845b84e8bb46a1a6b58713fd7Some of you tried GTM Alpha here in July 2025; it is now one of the tools inside Helix GTM.Thanks also to:Vishal Chowksi for the early guidance in building the business plans for multiple companiesAnimesh Bajpai - Partner in crime for most of the initial work of AI, LLMs and GTM is attributed to the tremendous hard work and effort consultations done with Animesh.Subhra Tripathy: Thanks for the brand positioning and messaging exercise done for QuantumStreet.ai along with Digitas and IBM Watson team.My ask: run one on the call on your desk this week, and tell me where the answer was wrong or thin. Which GTM job should I build next?PricingTools: FREE, some plugins and connectors may not work on the free plans of Claude or ChatGPT.Fractional CMO (optional): Mentor or Advisor from USD 3,100 or INR 2.49 lakh + GST a month; Micro CMO USD 4,100 or INR 3.49 lakh; Fractional CMO USD 5,250 or INR 4.49 lakh. Details at gtmhelix.com/packs/Start here: https://gtmhelix.com/Longer walkthrough on YouTube: https://youtu.be/qu1d9ZimTHQ"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Can it automatically reschedule unfinished tasks to the next day? amazing congrats !!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "hey Shashwat, our revenue is a % of what brands spend, not a flat monthly fee. can the payback check work with that or does it need a fixed fee?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Really interesting approach to simplifying GTM workflows! Having dedicated AI tools for market sizing, positioning, and sales enablement can be extremely useful for growing teams. Love that it works directly with AI assistants like Claude and ChatGPT. Great work, team!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Turning each GTM task into an AI tool is a clear and practical idea. Fixed rules in code should make the answers feel consistent and dependable."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "For me it's still which customers to chase. Most founders I work with pick an ICP from whoever signed first, not from who stays and pays. Same inputs giving the same answer is a nice touch, it moves the argument to the inputs instead of opinions."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Fixed rules in code so the same inputs give the same answer is the part most AI strategy tools lack, since a market sizing I cannot reproduce is hard to defend in a board meeting. Does the paid payback test let me swap in my own CAC and conversion numbers, or does it use benchmarks from the tool's model?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "same inputs same answer is nice but at our size the inputs are the guess. bottom up TAM for a slovenian football app is mostly me guessing how many fans would pay"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-4",
       "date": "2026-12-19",
       "rank": 4,
@@ -79315,66 +79545,6 @@
         ],
         "confidence": 85
       }
-    },
-    {
-      "id": "ph-yesterday-5",
-      "date": "2026-12-19",
-      "rank": 5,
-      "name": "Helix GTM",
-      "slug": "helix-gtm",
-      "tagline": "Each GTM task as an AI tool",
-      "description": "For founders, CMOs and CROs at growth-stage B2B firms: size a market, sharpen positioning and test paid payback inside Claude, ChatGPT or your browser. Fixed rules in code: the same inputs give the same answer. Free, no sign-in on the web.",
-      "category": "Marketing • Growth Hacking • Artificial Intelligence",
-      "categoryFa": "بازاریابی • Growth Hacking • هوش مصنوعی",
-      "url": "https://www.producthunt.com/products/helix-gtm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/3e9f88a4-23e0-485f-8d43-f0b4b5e8edd3/da722c6d4e61f2d03be227da50a9f7c963d4f8dfcb45c8bec7b97f6ad64e69ba.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/launch-image-uploads/7dd3688e-36b1-4331-9eff-9e85cf8300f3/dc022dfab20f8a0b816603c4dde8457fd302d7cab1be97333caaca6aec247eef.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/646e6400-d0ce-4384-91e1-55175304ba12/3db6751b0c716b763f780178b2645e39db3835a8d4a3b569cf499523ea35a208.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/171dc20e-c707-405c-af5c-0fe5e6eb2056/c33364d6e3de04b181c4f8e1ba3b9fe770277f5a4f9fca92087fa3f97320a8ad.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/bea7f9d8-63d5-41bb-b6b9-38518636611e/f65203c86c529f3159a66080b4ebf1cc383dee2b930a3197f807455779f72bf4.png?auto=format",
-        "https://ph-files.imgix.net/mcp-draft-media/96388433-a821-45a8-8896-a62e0bc1faf2.gif?auto=format",
-        "https://ph-files.imgix.net/407c4a88-5e46-48bd-9d53-f4a0920c207f.jpeg?auto=format"
-      ],
-      "maker": "Shashwat Ghosh",
-      "makerTitle": "Co-Founder & FCMO, Helix GTM Consulting",
-      "featuredAt": "2026-12-19T08:01:00Z",
-      "votes": 151,
-      "websiteUrl": "https://www.producthunt.com/r/QADWXFCJM46P3J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hi Product Hunt! I'm Shashwat, and I build Helix GTM: free tools for founders, CMOs and CROs at growth-stage B2B firms that pick the go-to-market motion to lead with, size a market and sharpen positioning, right inside Claude, ChatGPT or your browser.What makes it different: the tools apply fixed rules in code. The same inputs give the same answer, every multiplication is shown, and any number you didn't give is labelled as an example. So you get an answer you can check line by line.Try these three first (free, no sign-in on the web):✅ Which motion to lead with: GTM Alpha scores the four go-to-market motions from 1 to 10 and names the one to lead with✅ Market sizing: TAM, SAM and SOM counted bottom up, in Claude through the Helix connector or in the Market Sizing Lab✅ Positioning: the Positioning Workshop, a ChatGPT Site, where your team or a prospect compares the buyer, alternatives, claim and evidence, then agrees a value propositionAlso there: a paid payback check (three numbers, payback in months) before you scale spend.Why I built it: I've run B2B go-to-market for 24+ years. Most tools answer one piece of the three calls every team argues about: which motion to lead with, who to sell to, and how to stand out. I wanted answers my own team could check.Before launch, Claude Mythos 5.2 ran a read-only cybersecurity check on the tools: 27 web addresses, 6 MCP connectors, 7 npm packages, 0 production changes.See it run, real input to real output: https://www.loom.com/share/4a6614f845b84e8bb46a1a6b58713fd7Some of you tried GTM Alpha here in July 2025; it is now one of the tools inside Helix GTM.Thanks also to:Vishal Chowksi for the early guidance in building the business plans for multiple companiesAnimesh Bajpai - Partner in crime for most of the initial work of AI, LLMs and GTM is attributed to the tremendous hard work and effort consultations done with Animesh.Subhra Tripathy: Thanks for the brand positioning and messaging exercise done for QuantumStreet.ai along with Digitas and IBM Watson team.My ask: run one on the call on your desk this week, and tell me where the answer was wrong or thin. Which GTM job should I build next?PricingTools: FREE, some plugins and connectors may not work on the free plans of Claude or ChatGPT.Fractional CMO (optional): Mentor or Advisor from USD 3,100 or INR 2.49 lakh + GST a month; Micro CMO USD 4,100 or INR 3.49 lakh; Fractional CMO USD 5,250 or INR 4.49 lakh. Details at gtmhelix.com/packs/Start here: https://gtmhelix.com/Longer walkthrough on YouTube: https://youtu.be/qu1d9ZimTHQ"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Can it automatically reschedule unfinished tasks to the next day? amazing congrats !!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "hey Shashwat, our revenue is a % of what brands spend, not a flat monthly fee. can the payback check work with that or does it need a fixed fee?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Really interesting approach to simplifying GTM workflows! Having dedicated AI tools for market sizing, positioning, and sales enablement can be extremely useful for growing teams. Love that it works directly with AI assistants like Claude and ChatGPT. Great work, team!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Turning each GTM task into an AI tool is a clear and practical idea. Fixed rules in code should make the answers feel consistent and dependable."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "For me it's still which customers to chase. Most founders I work with pick an ICP from whoever signed first, not from who stays and pays. Same inputs giving the same answer is a nice touch, it moves the argument to the inputs instead of opinions."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Fixed rules in code so the same inputs give the same answer is the part most AI strategy tools lack, since a market sizing I cannot reproduce is hard to defend in a board meeting. Does the paid payback test let me swap in my own CAC and conversion numbers, or does it use benchmarks from the tool's model?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "same inputs same answer is nice but at our size the inputs are the guess. bottom up TAM for a slovenian football app is mostly me guessing how many fans would pay"
-        }
-      ]
     },
     {
       "id": "ph-yesterday-6",
@@ -89374,7 +89544,69 @@
           "user": "[REDACTED]",
           "text": "Hey everyone, Karthik here, Toat's other co-founder. 👋AI assistants are already pretty smart. What holds them back is that they can't access much of our digital lives, because it happens inside apps.So, instead of waiting for every business to build a connector and still missing the moment, we gave the assistant what you have - a phone.Our bet is that one day you'll open apps because you want to, not because you have to. Toat is our first step. (And yes, it asks before it spends a cent.)If your AI assistant had its own phone, what's the first thing you'd offload to it?Here is a fun side-by-side of Toat with a 'leading AI assistant' 😄https://youtube.com/shorts/HciBG9A60Aw?feature=share"
         }
-      ]
+      ],
+      "faDescription": "توت (Toat) یک دستیار هوشمند شخصی است که گوشی تلفن همراه اختصاصی خود را در فضای ابری دارد. با متصل کردن برنامه‌های کاربردی خود، توت همواره اوضاع را زیر نظر می‌گیرد، کارهای ممکن را مدیریت کرده و تنها موارد ضروری را به شما اطلاع می‌دهد. این دستیار پیشنهادها و تخفیف‌های ویژه اپلیکیشن‌ها را در برنامه‌های خرید مقایسه می‌کند، عادت‌های خرید شما را یاد می‌گیرد و قبل از تمام شدن کالاها مجدداً سفارش می‌دهد، و هنگامی که دوستتان پیشنهاد شام می‌دهد میز رزرو می‌کند. همچنین می‌توانید هر کاری را که در برنامه‌های تلفن همراه انجام می‌دهید از او بخواهید تا زمان کمتری در گوشی و زمان بیشتری برای زندگی خود صرف کنید.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام پراداکت هانت! 👋 من شروتی، هم‌بنیان‌گذار توت به همراه کارتیک هستم. ما مدام متوجه می‌شدیم که چه بخش زیادی از روزمان صرف کارهای کوچک در اپلیکیشن‌ها می‌شود: بررسی وضعیت مرسوله‌ها، پیگیری افت قیمت، سفارش مجدد کالاهای تکراری و پاسخ به پیام «امشب شام بریم بیرون؟». هر اپلیکیشنی اندکی توجه می‌خواهد و مجموع این‌ها زیاد می‌شود. هوش مصنوعی قرار بود این کارها را آسان‌تر کند، اما بیشتر دستیارهای شخصی فقط از طریق وب‌سایت‌ها و APIها کار می‌کنند، در حالی که بسیاری از این امور داخل اپلیکیشن‌ها قرار دارند. بنابراین به دستیار هوش مصنوعی یک گوشی اختصاصی در فضای ابری دادیم. حالا می‌تواند کارهایی را انجام دهد که فقط درون اپلیکیشن ممکن است و این کار سریع انجام می‌شود، زیرا اعلانات را همان زمانی دریافت می‌کند که شما دریافت می‌کردید. شما برنامه‌هایی را که استفاده می‌کنید متصل می‌کنید و اجازه می‌دهید توت کارها را انجام دهد. توت اول سراغ اپلیکیشن‌ها می‌رود و در صورت نیاز به وب‌سایت‌ها سر می‌زند. توت در حال حاضر روی iOS و وب (فعلاً در آمریکا و هند، برای افراد بالای ۱۸ سال) رایگان است. خوشحال می‌شویم آن را امتحان کنید و بگویید دوست دارید در ادامه چه ویژگی‌هایی ببینید. برنامه بعدی: اقدام به خرید بلافاصله پس از افت قیمت و بهبود عملکرد اپلیکیشن‌های بیشتر. خیلی دوست دارم بدانم: آخرین باری که به خاطر گم شدن یک اعلان، چیزی را از دست دادید کی بود؟"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "اینکه فقط موقع نیاز واقعی به من پیام بدهد مثل یک رویاست 🙌 کد تأیید دو مرحله‌ای (۲FA) را چگونه مدیریت می‌کند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "تبریک برای انتشار! دادن یک گوشی اختصاصی به دستیار، راهکار هوشمندانه‌ای برای دور زدن اپلیکیشن‌های بدون API است. در حال حاضر کدام اپلیکیشن‌ها بهترین عملکرد را با آن دارند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "ایده داشتن گوشی اختصاصی توسط دستیار را دوست دارم. فضولیم گل کرده بدانم تماس‌هایی را که طرف مقابل می‌پرسد «آیا دارم با یک انسان صحبت می‌کنم؟» چگونه مدیریت می‌کنید؟ آیا از همان ابتدا افشا می‌کنید یا انتخاب را به عهده کاربر می‌گذارید؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "یادگیری خریدهای معمول و سفارش مجدد قبل از تمام شدن، اولین کاری است که واگذار می‌کنم و رزرو میز وقتی دوستی پیشنهاد شام می‌دهد دقیقا همان ابتکار عملی است که انتظار می‌رود. آیا توت قبل از خرج کردن پول برای سفارش، ابتدا تلفنی تایید می‌گیرد یا می‌توان برای آن سقف پرداختی مشخص کرد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "آیا تاریخی برای عرضه در اروپا مشخص شده است؟"
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "سپردن یک گوشی اختصاصی به دستیار به جای منتظر ماندن برای APIها راهکار تمیزی برای حل این مشکل است. اپلیکیشن‌هایی را که کاربر را از حساب خارج می‌کنند یا چالش ۲FA جدیدی روی گوشی ابری می‌فرستند چطور مدیریت می‌کنید؟ به نظر می‌رسد این بخش بیشتر از همه دچار اختلال شود."
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "سلام به همگی، من کارتیک هستم، دیگر هم‌بنیان‌گذار توت. 👋 دستیارهای هوش مصنوعی همین حالا هم بسیار باهوش هستند. چیزی که مانع آن‌ها می‌شود عدم دسترسی به بخش زیادی از زندگی دیجیتال ماست، چون این امور درون اپلیکیشن‌ها رخ می‌دهند. بنابراین به جای منتظر ماندن برای اینکه هر کسب‌وکاری یک رابط متصل‌کننده بسازد و باز هم زمان را از دست بدهیم، همان چیزی را به دستیار دادیم که شما دارید: یک تلفن همراه. رهان ما این است که روزی اپلیکیشن‌ها را به این دلیل باز می‌کنید که دوست دارید، نه به این دلیل که مجبورید. توت اولین قدم ماست. (و بله، قبل از خرج کردن حتی یک سنت سوال می‌پرسد.) اگر دستیار هوش مصنوعی شما گوشی اختصاصی داشت، اولین کاری که به آن محول می‌کردید چه بود؟ اینجا هم مقایسه جذابی از توت با یک دستیار پیشرو هوش مصنوعی آورده شده است 😄"
+        }
+      ],
+      "aiReview": "### مسئله و راه‌حل\nبزرگ‌ترین محدودیت دستیارهای هوش مصنوعی نسل فعلی، عدم دسترسی به داده‌ها و عملکرد درون اپلیکیشن‌های موبایل به دلیل نبود API آزاد است. Toat با ایده خلاقانه «تخصیص یک گوشی تلفن همراه ابری به هوش مصنوعی» این مانع را دور زده است. هوش مصنوعی مانند یک انسان اپلیکیشن‌ها را اجرا می‌کند، اعلان‌ها را دریافت کرده و اقدامات لازم را انجام می‌دهد.\n\n### معماری و تکنولوژی\nمعماری این محصول بر پایه شبیه‌سازهای ابری اندروید (Cloud Emulator Cluster) و مدل‌های چندرسانه‌ای بینایی ماشین (Vision-based AI Agents) شکل گرفته است. عامل هوش مصنوعی با پردازش تصویری صفحات برنامه و شبیه‌سازی لمس و تایپ، فرآیندها را هدایت می‌کند و معماری مبتنی بر رویداد (Event-driven) آن واکنش به اعلانات را لحظه‌ای می‌سازد.\n\n### مدل درآمدی\nمدل درآمدی استاندارد برای چنین سرویسی، اشتراک ماهانه (Subscription) بر اساس تعداد برنامه‌های متصل و تعداد سناریوهای خودکارسازی شده در ماه است. همچنین درآمد افیلیت و سهم از تخفیف‌های شکار شده می‌تواند به عنوان کانال ثانویه عمل کند.\n\n### نقاط قوت\n۱. دور زدن هوشمندانه محدودیت عدم وجود API در اپلیکیشن‌ها.\n۲. کاهش زمان خیره شدن به صفحه گوشی (Digital Wellbeing) و افزایش بهینه‌سازی زمان کاربر.\n۳. رویکرد پرواکتیو (پیش‌دستانه) در انجام امور روزمره به جای منتظر دستور ماندن.\n\n### نقاط ضعف\n۱. شکنندگی بالا در صورت تغییر UI اپلیکیشن‌ها یا چالش‌های امنیتی ۲FA و کپچا.\n۲. ریسک‌ها و نگرانی‌های حریم خصوصی کاربران در خصوص قرارگیری اکانت‌ها روی ابر.\n۳. هزینه بالایی که زیرساخت اجرای شبیه‌سازهای ابری متوالی به همراه دارد.\n\n### نکته طلایی برای بازار ایران\nدر ایران به دلیل بسته بودن سیستم‌عامل اکثر کسب‌وکارهای بزرگ (مانند عدم ارائه API توسط اسنپ، دیجی‌کالا، دیوار و...)، الگوی Toat تنها راهکار عملی ساخت یک «سوپر دستیار هوشمند» است. اگر این سیستم بتواند کدهای پیامک ورود (OTP) را با همگام‌سازی پیامک گوشی کاربر به صورت خودکار خوانده و وارد کند، ارزش افزوده فوق‌العاده‌ای برای کاربران ایرانی ایجاد خواهد کرد.",
+      "iranEquivalent": {
+        "productName": "توت ایران (دستیار ابری همراه)",
+        "description": "دستیار هوشمند بومی که با داشتن دستگاه‌های مجازی ابری، اپلیکیشن‌های خدماتی و فروشگاهی ایرانی (مانند اسنپ، دیجی‌کالا و اسنپ‌فود) را اجرا می‌کند. این سیستم با پایش اعلان‌ها و پیگیری کارهای روزمره، خریدهای تکراری، تاکسی اینترنتی و ثبت سفارش‌ها را خودکارسازی می‌نماید. کاربر بدون درگیر شدن در ده‌ها برنامه‌ی مختلف، مدیریت امور دیجیتال خود را به این دستیار واگذار می‌کند.",
+        "marketOpportunity": "عدم ارائه API عمومی توسط اکثر اپلیکیشن‌های بزرگ ایرانی، فرصت بی‌نظیری برای الگوی گوشی ابری ایجاد کرده است. کاربران ایرانی پرمشغله نیازمند ابزاری هستند که فرایندهای تکراری خرید و رزرو آنلاین را بدون نیاز به ورود مداوم به برنامه‌ها انجام دهد.",
+        "estimatedBudget": "۳ تا ۵ میلیارد تومان",
+        "targetAudience": "افراد شاغل، مدیران پرمشغله، خریداران دائمی آنلاین و علاقه‌مندان به فناوری‌های هوش مصنوعی",
+        "challenges": [
+          "پیچیدگی عبور از پیامک‌های تأیید دو مرحله‌ای (۲FA) در اپلیکیشن‌های ایرانی",
+          "تغییرات مکرر در رابط کاربری (UI) برنامه‌های داخلی که باعث بروز خطا در عامل‌های بینایی هوش مصنوعی می‌شود",
+          "نگرانی‌های امنیتی کاربران جهت ارائه دسترسی به حساب‌های کاربری و بانکی در محیط ابری"
+        ],
+        "monetization": [
+          "حق اشتراک ماهانه بر اساس تعداد اپلیکیشن‌های فعال شده در سرویس",
+          "دریافت کارمزد از تخفیف‌های شکارشده یا خریدهای موفقیت‌آمیز خودکار",
+          "ارائه پنل سازمانی برای مدیریت خریدهای اداری و پشتیبانی شرکت‌ها"
+        ],
+        "techStack": [
+          "Next.js",
+          "FastAPI (Python)",
+          "PostgreSQL",
+          "Docker / Android Emulator Cluster",
+          "Appium / Playwright",
+          "Vision LLM Models"
+        ],
+        "confidence": 80
+      }
     },
     {
       "id": "ph-yesterday-6",
@@ -92457,6 +92689,68 @@
       "aiReview": "تحلیل جامع و حرفه‌ای:\n🔹 مسئله و راه‌حل:\nKitesurf یک مرورگر بدون سر است که برای اِیجنت‌ها و بر اساس Workers از Cloudflare طراحی شده است. این مرورگر می‌تواند برای اتوماسیون وظایف مختلف و همچنین برای تست و نظارت بر وب‌سایت‌ها استفاده شود.\n🔹 معماری و تکنولوژی احتمالی:\nKitesurf از Workers از Cloudflare و Browser Run برای گرفتن اسکرین‌شات، استخراج HTML و اتوماسیون استفاده می‌کند.\n🔹 مدل درآمدی:\nفروشسنس و پشتیبانی و خدمات پس از فروش.\n🔹 نقاط قوت:\n- توانایی اتوماسیون وظایف مختلف\n- توانایی تست و نظارت بر وب‌سایت‌ها\n🔹 نقاط ضعف و ریسک‌ها:\n- رقابت با محصولات مشابه خارجی\n- نیاز به آموزش و پشتیبانی مناسب\n🔹 نکته طلایی برای بازار ایران:\nبادبان می‌تواند یکی از ابزارهای مناسب برای اتوماسیون و نظارت بر وب‌سایت‌ها در ایران باشد."
     },
     {
+      "id": "ph-today-3",
+      "date": "2026-12-20",
+      "rank": 3,
+      "name": "Aureum",
+      "slug": "aureum-3",
+      "tagline": "Talk to satellites. Track what’s really happening on Earth.",
+      "description": "Aureum satellite intelligence answers your questions about what’s really happening at the places that matter to you: ports, factories, AI data centres & more. Other AIs just read the internet. Other maps just pin raw data on old imagery, leaving you digging.",
+      "category": "Analytics • Artificial Intelligence • Maps",
+      "categoryFa": "تحلیل داده • هوش مصنوعی • Maps",
+      "url": "https://www.producthunt.com/products/aureum-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/7b9479ff-c9e9-471b-935e-bb921dd0a2e1.gif?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/bcedced5-3f3b-4e43-9d33-cd41967280cc.png?auto=format",
+        "https://ph-files.imgix.net/7cc06e8e-a7f2-4fe2-967c-b1bd2431bcf7.gif?auto=format",
+        "https://ph-files.imgix.net/f609ddfc-f701-4133-a5d2-12424aa9d2e6.png?auto=format",
+        "https://ph-files.imgix.net/53e5d062-340b-4360-bd02-45a3520c5df2.gif?auto=format",
+        "https://ph-files.imgix.net/b454c9a0-867e-486f-afe1-9738e6773288.gif?auto=format",
+        "https://ph-files.imgix.net/9caa9ddb-b4f2-4e63-a31b-ee02b66e7a63.png?auto=format",
+        "https://ph-files.imgix.net/fb128a3c-aeb7-447b-8196-fe0077c75ec3.png?auto=format",
+        "https://ph-files.imgix.net/acbcfcf7-f18a-41de-a089-8f85f6a4fd70.jpeg?auto=format"
+      ],
+      "maker": "[REDACTED]",
+      "makerTitle": "",
+      "featuredAt": "2026-12-20T08:01:00Z",
+      "votes": 130,
+      "websiteUrl": "https://www.producthunt.com/r/X74QLX244GOPXW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hi Product Hunt, I'm Michael, an aerospace engineer and the founder of Aureum.I've spent most of my career around aircraft and satellites, and what has always annoyed me about the space industry is how little of it reaches normal people. Satellites photograph every port, mine and building site on Earth every few days, and it blows my mind (and pisses me off) that we've got the ability to see and understand basically anything in the real world in near real time, and yet basically nobody (outside of governments and big businesses) uses it. It's too complex, it's too expensive, and even if you tried to use it, you wouldn't know where to begin.So we built the thing I wanted - Aureum.You ask a question about a place in plain English; Aureum pulls the latest imagery, does the analysis and gives you a written answer, with the dated images attached so you can check its working. Nothing complicated, no figuring out what the hell you need or fighting your way through complexity to understand what's going on. Just ask a question, get an answer. That's it.People use it for:Checking the news: how much oil is actually going through the Strait of Hormuz (regardless of what Donald Trump says), or are those data centers actually being built near you (regardless of what Mark Zuckerberg says)Following the physical economy through 100+ live trackers (tankers, mines, lithium ponds, AI data centre sites) that update whenever a new image lands - know what's happening to real world industries BEFORE the public announcement (and the stock price move)Being nosy about somewhere closer to home, like the building site at the end of your road (try not to be too creepy about it)It's free for you to sign up to today, and the free version will stay free forever. If you end up becoming a heavy user and you also want some of the more advanced capabilities, there's a Pro version for $35 a month. Use the code PH25 to get 25% off Pro and top-up packs until 31 December.If you've got ideas about the sorts of things you want to be able to track & use it for, tell us and I'll figure out whether we can build it in. And if you try the platform and you think it's crap, or useless for what you had in mind, then tell us - we're building this as we go, and we'll build in whatever direction you guys want us to (within reason obviously - don't get weird about it).Michael (and James, Tom, Ariel and Della, who did most of the actual work)"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "FYI - We just launched our Santa Game: https://beta.aureum-eo.ai/santa. HAVE FUN AND FLY SAFE! 🎅🏽"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "This is such a cool product and it’s gonna enable so many spatial analytics ideas and projects that have sat on the sidelines for years. How far back historically can you query the imagery? And, are any of the satellite’s equipped to detect changes in climate (e.g. heat signatures, emissions, etc) over specific lat/longs? On that note, can you upload a file of lat/longs into Aureum and ask it to track them over time?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "This is so cool!!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Love the idea of being able to fact check the news with satellite imagery. I can see myself spending hours tracking infrastructure projects and seeing how they’re actually progressing. Congrats on the launch!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Hey Product Hunt, Tom here, Founding Product Engineer at Aureum 👋Most people who'll try Aureum have never looked at a satellite image in their life, and that's who I build for. Hand someone like that an empty box asking \"what do you want to know?\" and they freeze, so the first big call was making asking a conversation - you talk to it like you'd talk to an analyst, and it works out what you actually need before anything runs.The second was trust. Beautiful maps are easy to fall for (I'm a massive sucker for them), but what matters is whether you believe the answer, so we show you the images the answer came from, and when they can't answer your question (clouds are the bane of my life, SAR I <3 u) it tells you straight instead of guessing.For the designers, devs and product people in here, I'd genuinely love your take - be honest, I can take it (an upvote wouldn't hurt either 👀). What's the one thing you'd change about your first ten minutes on Aureum?Much love 🛰️T."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Hi all - as the geospatial person at Aureum, one of the things I love about what we're doing is how thirsty this field was for something like it.I spent fifteen years as the person you had to go through to get an answer out of satellite imagery - the one with the licences, the projections, the pipeline and the six-week turnaround. Aureum is the thing that makes that person - so essentially me :) - unnecessary. Ask about a port, a plant or a stockpile in plain language, get an answer with the imagery behind it.And frankly it's about time. It's 2026, there are thousands of satellites over our heads, and almost none of it reaches anyone without a budget and a specialist.As we've just launched, I have a quick question for the people in this field - EO, GIS, spatial analytics, or anyone who's ever waited on a specialist for an answer:What would you actually want to point this at? Not the demo use cases. The thing you've wanted to check for years and never had a cheap way to.Let me know!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Saw a good question come in from Linkedin that I haven't seen here yet:\"Curious how Aureum handles cloudy imagery or incomplete satellite coverage\"My response:very good question. We leverage many different types of imagery. for clouds, we filter optical imagery to find the latest non cloudy image, BUT, the better imagery to use on cloudy or hazy locations is SAR (radar), multi-spectral, or other imagery types. We will also be adding a ton more soon like thermal, etc. Our CV models analyse the imagery as well as any change detection from previous images, but we also aggregate and leverage third party data from news sources, financial reports, land surveys, permissions plannings, etc to give a comprehensive analysis.In case you we're all wondering 😊"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-7",
       "date": "2026-12-04",
       "rank": 7,
@@ -93103,64 +93397,6 @@
         ],
         "confidence": 75
       }
-    },
-    {
-      "id": "ph-today-3",
-      "date": "2026-12-20",
-      "rank": 3,
-      "name": "Aureum",
-      "slug": "aureum-3",
-      "tagline": "Talk to satellites. Track what’s really happening on Earth.",
-      "description": "Aureum satellite intelligence answers your questions about what’s really happening at the places that matter to you: ports, factories, AI data centres & more. Other AIs just read the internet. Other maps just pin raw data on old imagery, leaving you digging.",
-      "category": "Analytics • Artificial Intelligence • Maps",
-      "categoryFa": "تحلیل داده • هوش مصنوعی • Maps",
-      "url": "https://www.producthunt.com/products/aureum-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/7b9479ff-c9e9-471b-935e-bb921dd0a2e1.gif?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/bcedced5-3f3b-4e43-9d33-cd41967280cc.png?auto=format",
-        "https://ph-files.imgix.net/7cc06e8e-a7f2-4fe2-967c-b1bd2431bcf7.gif?auto=format",
-        "https://ph-files.imgix.net/f609ddfc-f701-4133-a5d2-12424aa9d2e6.png?auto=format",
-        "https://ph-files.imgix.net/53e5d062-340b-4360-bd02-45a3520c5df2.gif?auto=format",
-        "https://ph-files.imgix.net/b454c9a0-867e-486f-afe1-9738e6773288.gif?auto=format",
-        "https://ph-files.imgix.net/9caa9ddb-b4f2-4e63-a31b-ee02b66e7a63.png?auto=format",
-        "https://ph-files.imgix.net/fb128a3c-aeb7-447b-8196-fe0077c75ec3.png?auto=format",
-        "https://ph-files.imgix.net/acbcfcf7-f18a-41de-a089-8f85f6a4fd70.jpeg?auto=format"
-      ],
-      "maker": "[REDACTED]",
-      "makerTitle": "",
-      "featuredAt": "2026-12-20T08:01:00Z",
-      "votes": 129,
-      "websiteUrl": "https://www.producthunt.com/r/X74QLX244GOPXW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hi Product Hunt, I'm Michael, an aerospace engineer and the founder of Aureum.I've spent most of my career around aircraft and satellites, and what has always annoyed me about the space industry is how little of it reaches normal people. Satellites photograph every port, mine and building site on Earth every few days, and it blows my mind (and pisses me off) that we've got the ability to see and understand basically anything in the real world in near real time, and yet basically nobody (outside of governments and big businesses) uses it. It's too complex, it's too expensive, and even if you tried to use it, you wouldn't know where to begin.So we built the thing I wanted - Aureum.You ask a question about a place in plain English; Aureum pulls the latest imagery, does the analysis and gives you a written answer, with the dated images attached so you can check its working. Nothing complicated, no figuring out what the hell you need or fighting your way through complexity to understand what's going on. Just ask a question, get an answer. That's it.People use it for:Checking the news: how much oil is actually going through the Strait of Hormuz (regardless of what Donald Trump says), or are those data centers actually being built near you (regardless of what Mark Zuckerberg says)Following the physical economy through 100+ live trackers (tankers, mines, lithium ponds, AI data centre sites) that update whenever a new image lands - know what's happening to real world industries BEFORE the public announcement (and the stock price move)Being nosy about somewhere closer to home, like the building site at the end of your road (try not to be too creepy about it)It's free for you to sign up to today, and the free version will stay free forever. If you end up becoming a heavy user and you also want some of the more advanced capabilities, there's a Pro version for $35 a month. Use the code PH25 to get 25% off Pro and top-up packs until 31 December.If you've got ideas about the sorts of things you want to be able to track & use it for, tell us and I'll figure out whether we can build it in. And if you try the platform and you think it's crap, or useless for what you had in mind, then tell us - we're building this as we go, and we'll build in whatever direction you guys want us to (within reason obviously - don't get weird about it).Michael (and James, Tom, Ariel and Della, who did most of the actual work)"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "This is such a cool product and it’s gonna enable so many spatial analytics ideas and projects that have sat on the sidelines for years. How far back historically can you query the imagery? And, are any of the satellite’s equipped to detect changes in climate (e.g. heat signatures, emissions, etc) over specific lat/longs? On that note, can you upload a file of lat/longs into Aureum and ask it to track them over time?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "This is so cool!!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Love the idea of being able to fact check the news with satellite imagery. I can see myself spending hours tracking infrastructure projects and seeing how they’re actually progressing. Congrats on the launch!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Hey Product Hunt, Tom here, Founding Product Engineer at Aureum 👋Most people who'll try Aureum have never looked at a satellite image in their life, and that's who I build for. Hand someone like that an empty box asking \"what do you want to know?\" and they freeze, so the first big call was making asking a conversation - you talk to it like you'd talk to an analyst, and it works out what you actually need before anything runs.The second was trust. Beautiful maps are easy to fall for (I'm a massive sucker for them), but what matters is whether you believe the answer, so we show you the images the answer came from, and when they can't answer your question (clouds are the bane of my life, SAR I <3 u) it tells you straight instead of guessing.For the designers, devs and product people in here, I'd genuinely love your take - be honest, I can take it (an upvote wouldn't hurt either 👀). What's the one thing you'd change about your first ten minutes on Aureum?Much love 🛰️T."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Hi all - as the geospatial person at Aureum, one of the things I love about what we're doing is how thirsty this field was for something like it.I spent fifteen years as the person you had to go through to get an answer out of satellite imagery - the one with the licences, the projections, the pipeline and the six-week turnaround. Aureum is the thing that makes that person - so essentially me :) - unnecessary. Ask about a port, a plant or a stockpile in plain language, get an answer with the imagery behind it.And frankly it's about time. It's 2026, there are thousands of satellites over our heads, and almost none of it reaches anyone without a budget and a specialist.As we've just launched, I have a quick question for the people in this field - EO, GIS, spatial analytics, or anyone who's ever waited on a specialist for an answer:What would you actually want to point this at? Not the demo use cases. The thing you've wanted to check for years and never had a cheap way to.Let me know!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Saw a good question come in from Linkedin that I haven't seen here yet:\"Curious how Aureum handles cloudy imagery or incomplete satellite coverage\"My response:very good question. We leverage many different types of imagery. for clouds, we filter optical imagery to find the latest non cloudy image, BUT, the better imagery to use on cloudy or hazy locations is SAR (radar), multi-spectral, or other imagery types. We will also be adding a ton more soon like thermal, etc. Our CV models analyse the imagery as well as any change detection from previous images, but we also aggregate and leverage third party data from news sources, financial reports, land surveys, permissions plannings, etc to give a comprehensive analysis.In case you we're all wondering 😊"
-        }
-      ]
     },
     {
       "id": "ph-yesterday-9",
@@ -103212,9 +103448,9 @@
       }
     },
     {
-      "id": "ph-yesterday-6",
+      "id": "ph-yesterday-7",
       "date": "2026-12-19",
-      "rank": 6,
+      "rank": 7,
       "name": "DeepSeek-V4.1-Flash-1214",
       "slug": "deepseek-v4-1-flash-1214",
       "tagline": "Open-weight 1M-context model with parallel tool execution",
@@ -103254,9 +103490,9 @@
       ]
     },
     {
-      "id": "ph-yesterday-7",
+      "id": "ph-yesterday-6",
       "date": "2026-12-19",
-      "rank": 7,
+      "rank": 6,
       "name": "ElevenLabs Voice Changer v2",
       "slug": "elevenlabs-voice-changer-v2",
       "tagline": "Swap your voice but keep your emotion and timing",
@@ -105324,7 +105560,54 @@
           "user": "[REDACTED]",
           "text": "what happens with an older server that doesnt support the new stuff yet, does it still let me connect"
         }
-      ]
+      ],
+      "faDescription": "کوانتوم گارد (Quantum Guard) یک برنامه رایگان و متن‌باز برای منوبار سیستم‌عامل مک است که امنیت دستگاه شما را در برابر تهدیدات رایانش کوانتومی ارتقا می‌دهد. این ابزار بخش‌هایی از سیستم را که هنوز از تبادل کلید رمزنگاری کلاسیک استفاده می‌کنند (مانند SSH، curl، git، لاگین از راه دور، تنظیمات TLS اپل و مرورگرها) شناسایی کرده و آسیب‌پذیری‌های قابل اصلاح را برطرف می‌سازد. تمامی تغییرات پیش از اعمال به تایید مستقیم شما می‌رسند و امکان بازگرداندن (Undo) تمام تغییرات وجود دارد. این نرم‌افزار بدون ارسال داده یا نیاز به حساب کاربری، امنیت ارتباطات شما را تضمین می‌کند.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام به اهالی پروداکت هانت، گیب هستم! این هفته شرکت‌های انتروپیک، اپل، گوگل، مایکروسافت و چند شرکت دیگر از فراخوان دولت آمریکا برای مهاجرت سریع‌تر به رمزنگاری پسا-کوانتومی حمایت کردند. خطر فعلی این است که کسی می‌تواند ترافیک رمزنگاری‌شده امروز شما را ضبط کند و بعداً با آمدن کامپیوترهای کوانتومی آن را رمزگشایی نماید. مک شما از قبل از راهکار موجود (ML-KEM) پشتیبانی می‌کند، اما برخی ابزارها هنوز ابتدا از تبادل کلید کلاسیک استفاده می‌کنند و آسیب‌پذیر هستند. کوانتوم گارد این شکاف‌ها را پیدا و تا حد امکان اصلاح می‌کند: در SSH بلوک مشخصی به ~/.ssh/config اضافه می‌کند تا ML-KEM در اولویت قرار گیرد و سرورهای قدیمی‌تر هم متصل بمانند. در git برای هاست‌هایی که کلید شما فعال است از SSH به جای HTTPS استفاده می‌کند. در curl اگر از Homebrew استفاده کنید، ترمینال را به curl اختصاصی Homebrew که از پسا-کوانتوم پشتیبانی می‌کند سوییچ می‌کند. در برنامه‌های اپل و سافاری (در macOS ۱۵/۲۶) تنظیمی مخفی برای بازگشت به حالت کلاسیک را بررسی و پاک می‌کند. در Remote Login سرور SSH مک را چک می‌کند. مرورگرهای فاقد TLS پسا-کوانتومی را نشانه‌گذاری می‌کند. عملکرد آن کاملاً ایمن است: قبل از تغییر خطوط را می‌بینید، فایل‌ها بک‌آپ گرفته می‌شوند و قابل بازگشت هستند. برای SSH قبل و بعد از تغییر اتصال به گیت‌هاب، گیت‌لب و بیت‌باکت را تست می‌کند. هیچ تل‌متری یا حسابی ندارد. متن‌باز است (Apache ۲.۰). پیشنهاد بعدی شما چیست: VPNها، کلیدهای GnuPG یا DNS رمزنگاری‌شده؟"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "دسترس‌پذیر کردن امنیت پسا-کوانتومی با تغییرات پیکربندی بازگشت‌پذیر رویکرد فوق‌العاده‌ای است. آیا برنامه‌ای برای ارائه نسخه لینوکس جهت استفاده توسعه‌دهندگانی که سرورها را مدیریت می‌کنند دارید؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "تبریک برای انتشار پروژه، گیب! اینکه هر تغییری قابل بازگشت است امتحان کردن آن را خیلی راحت می‌کند. آیا این ابزار برنامه‌های دسکتاپ مثل اسلاک یا زوم را هم بررسی می‌کند یا فقط ابزارهای سطحی سیستم و مرورگرها؟"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "عاشق این هستم که متن‌باز است و هیچ چیز بدون نمایش خطوط دقیق تغییر نمی‌کند — ابزاری که ~/.ssh/config را ویرایش می‌کند باید این اعتماد را جلب کند و بک‌آپ + تست گیت‌هاب/گیت‌لب/بیت‌باکت این کار را انجام می‌دهد. برای اقدام بعدی، رای من VPNها است — این تنها جایی است که هیچ‌وقت وضعیت دقیقم را در آن نمی‌دانم."
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "چه اتفاقی برای سرور قدیمی‌تری می‌افتد که هنوز از استانداردهای جدید پشتیبانی نمی‌کند، آیا باز هم اجازه اتصال می‌دهد؟"
+        }
+      ],
+      "aiReview": "**مسئله و راه‌حل:**\nبا نزدیک شدن به عصر رایانش کوانتومی، مهاجرت به الگوریتم‌های مقاوم در برابر کوانتوم (Post-Quantum Cryptography) حیاتی است. خطر اصلی حملات «ذخیره امروز، رمزگشایی در آینده» است. Quantum Guard با پایش ابزارهای کلیدی سیستم‌عامل مک (مانند SSH، Curl، Git و مرورگرها)، اولویت را به پروتکل‌های جدید مثل ML-KEM می‌دهد و پیکربندی‌ها را به صورت خودکار، شفاف و قابل بازگشت اصلاح می‌کند.\n\n**معماری و تکنولوژی:**\nبرنامه به صورت نیتیو برای منوبار مک توسعه یافته، کاملاً سبک و متن‌باز (Apache ۲.۰) است. معماری آن بر پایه حفظ حریم خصوصی، عدم جمع‌آوری تل‌متری و ایجاد نسخه پشتیبان قبل از هر ویرایش بنا شده است. همچنین با اجرای تست‌های اتصال قبل و بعد از تغییرات، پایداری سیستم را تضمین می‌کند.\n\n**مدل درآمدی:**\nدر حال حاضر ابزار رایگان است، اما می‌تواند با ارائه نسخه‌های تجاری جهت مدیریت متمرکز امنیت سیستم‌های یک سازمان (Centralized Policy Management) و ارائه خدمات ممیزی امنیت به درآمدزایی برسد.\n\n**نقاط قوت:**\n- قابلیت بازگشت (Undo) تمامی تغییرات و شفافیت کامل کدها\n- حفظ امنیت و پایداری اتصال به سرورهای قدیمی (Backward Compatibility)\n- عدم جمع‌آوری داده‌ها و کارکرد ۱۰۰٪ محلی\n\n**نقاط ضعف:**\n- محدود بودن به سیستم‌عامل macOS در فاز اول\n- وابستگی به پشتیبانی ابزارهای شخص ثالث از استانداردهای پسا-کوانتوم\n\n**نکته طلایی برای بازار ایران:**\nدر ایران به دلیل عدم به‌روزرسانی منظم برخی سرورهای داخلی، ارائه ابزاری که بتواند ضمن فعال‌سازی پروتکل‌های پسا-کوانتومی، اتصال بی‌نقص به سرورهای قدیمی‌تر را تضمین کند و قابلیت مدیریت متمرکز برای تیم‌های DevOps ایرانی داشته باشد، ارزش بالایی ایجاد خواهد کرد.",
+      "iranEquivalent": {
+        "productName": "آریا کوانتوم (پایشگر و ارتقادهنده امنیت پسا-کوانتومی)",
+        "description": "این محصول یک ابزار بومی برای پایش و ارتقای خودکار سطح رمزنگاری سیستم‌عامل و ابزارهای توسعه به استانداردهای پسا-کوانتومی است. سامانه با بررسی پیکربندی ابزارهایی مانند SSH و TLS، شکاف‌های امنیتی را شناسایی و به صورت شفّاف و بازگشت‌پذیر اصلاح می‌کند. تمام فرایندها به صورت کاملاً محلی (Local) و بدون خروج داده‌ها از دستگاه کاربر انجام می‌شود.",
+        "marketOpportunity": "با توجه به ابلاغیه‌های جدید امنیتی و نیاز سازمان‌ها، بانک‌ها و شرکت‌های بزرگ به مقاوم‌سازی زیرساخت‌ها در برابر حملات سایبری آتی، تقاضای بالایی برای ابزارهای امنیتی پیشگیرانه وجود دارد. بازار توسعه‌دهندگان و مدیران سیستم در ایران به شدت نیازمند ابزارهایی است که امنیت را بدون اختلال در دسترسی‌ها ارتقا دهند.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "توسعه‌دهندگان نرم‌افزار، مدیران سیستم و DevOps، شرکت‌های دانش‌بنیان و سازمان‌های دارنده زیرساخت‌های حساس",
+        "challenges": [
+          "آگاهی پایین برخی مدیران فنی نسبت به خطرات حملات ذخیره‌سازی امروز و رمزگشایی در آینده (Store Now, Decrypt Later)",
+          "وجود سرورها و زیرساخت‌های قدیمی در ایران که از استانداردهای جدید رمزنگاری پشتیبانی نمی‌کنند"
+        ],
+        "monetization": [
+          "ارائه نسخه Enterprise با داشبورد مدیریتی متمرکز برای تیم‌های فنی سازمان‌ها",
+          "ارائه خدمات ممیزی امنیت و مشاوره پیاده‌سازی رمزنگاری پسا-کوانتومی"
+        ],
+        "techStack": [
+          "Next.js",
+          "PostgreSQL",
+          "Swift",
+          "Go",
+          "Shell Scripting"
+        ],
+        "confidence": 80
+      }
     },
     {
       "id": "ph-yesterday-9",
@@ -110419,6 +110702,47 @@
       }
     },
     {
+      "id": "ph-today-4",
+      "date": "2026-12-20",
+      "rank": 4,
+      "name": "Fish Audio Realtime1-Mini ",
+      "slug": "fish-audio-realtime1-mini",
+      "tagline": "Open-weight full-duplex voice agent with 77 ms latency",
+      "description": "Fish Audio Realtime1-Mini is an open-weight full-duplex voice agent stack built for live calls, pairing a 35B-A3B audio reasoning model (3B active params) with Fish Audio ATD for 320 ms turn detection across 10 languages. It hits 77-85 ms TTFT, scores 84.9 on Artificial Analysis S2S v2.1 (#1 on Big Bench Audio at 99.7 and τ-Voice 2.0 at 80.7), and serves 640 concurrent ATD sessions on one H200. Try it at fish.audio and fish.ai, or grab the weights on Hugging Face and GitHub.",
+      "category": "Artificial Intelligence",
+      "categoryFa": "هوش مصنوعی",
+      "url": "https://www.producthunt.com/products/fish-speech?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/2cc91bf8-2bbd-45c1-9950-c215f9c1f85b.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/05dc1da7-2ae7-4a37-a779-5d48c76327fb.jpeg?auto=format",
+        "https://ph-files.imgix.net/0797ba10-34ec-4aff-b51e-2d7d4d80f5c8.png?auto=format",
+        "https://ph-files.imgix.net/7e2cc361-ea82-4198-a0f1-17776ffb6363.png?auto=format",
+        "https://ph-files.imgix.net/0ebc9095-6345-4c76-84a6-ddea6ca27f07.png?auto=format",
+        "https://ph-files.imgix.net/ed331baf-dc8a-45ff-b9de-53eca18aac22.png?auto=format",
+        "https://ph-files.imgix.net/6495a751-a095-422d-b356-424a8c00e7ac.png?auto=format",
+        "https://ph-files.imgix.net/364c3727-3be0-4085-aa68-7bfa6904565f.jpeg?auto=format"
+      ],
+      "maker": "",
+      "makerTitle": "",
+      "featuredAt": "2026-12-20T08:01:00Z",
+      "votes": 111,
+      "websiteUrl": "https://www.producthunt.com/r/F7WQLDOVQM6IDQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Fish Audio Realtime1-Mini is an open-weight full-duplex voice agent stack built for live phone calls and real-time spoken conversations.Problem: Traditional voice agent pipelines stitch together separate speech-to-text, LLM, and voice activity detection components, leading to awkward pauses, false interruptions on brief backchannels like \"uh-huh,\" and sluggish turn-taking under real call noise.Solution: A unified full-duplex stack that pairs a causal streaming audio encoder and 35B-A3B Mixture-of-Experts reasoning model (only 3B active parameters per token) with Fish Audio ATD, a dedicated streaming turn-detection layer that evaluates raw 16 kHz audio every 320 ms without a traditional VAD.What makes it different: It handles real-time interruptions while ignoring non-interrupting backchannels, third-person remarks, and background speech across 10 languages, while keeping latency low enough for live calls. On Artificial Analysis's Speech-to-Speech v2.1 benchmark, Fish Audio's production agent powered by Realtime1-Mini scores 84.9 on the S2S Index (#5 of 23 systems overall) and ranks #1 among compared flagships on Big Bench Audio (99.7) and τ-Voice 2.0 (80.7, including 95.3 in telecom).Key features:35B total / 3B active parameter MoE audio reasoning model (fishaudio/realtime1-mini-thinker) initialized from Qwen3.5-35B-A3BFish Audio ATD 320 ms streaming turn detection without a VAD, reaching 92.5% end-of-turn F1 in English and 85.3% to 92.8% F1 across 10 languages77 to 85 ms time-to-first-token with persistent SGLang sessions, and 640 concurrent real-time ATD sessions on a single NVIDIA H200 at 53.3 ms p99Multi-turn spoken reasoning at 63.6% on Audio MultiChallenge, plus strong offline audio benchmarks on MMSU (84.3) and MMAR (72.0)Open weights on Hugging Face and code at github.com/fishaudio/fish-realtime under the Fish Audio Community License v1.1, pairing cleanly with streaming TTS engines like Fish Speech or Fish Audio S3 ProWho it's for: Developers and teams building real-time phone agents, customer support bots, and interactive voice applications that need fast turn-taking and self-hosted or hosted deployment options.Try it live at fish.ai and fish.audio, or inspect the weights and technical reports on GitHub and Hugging Face.P.S. I hunt the latest and greatest launches in tech, SaaS and AI, follow to be notified → @rohanrecommends"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Could I use this to track the progress of a construction project over time? congratss !!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "how does ATD hold up on crappy 8khz phone audio? not cutting off on uh-huh is exactly what kills most voice bots ive tried. also any chance a quantized build fits on one 24gb card"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-8",
       "date": "2026-11-20",
       "rank": 8,
@@ -111519,47 +111843,6 @@
         {
           "user": "کاربر ProductHunt 4",
           "text": "فقط به Vizard Agent بگویید چه ویدئویی می‌خواهید بسازید، سپس بنشینید و بگذارید شما را شگفت‌زده کند. تبریک برای راه‌اندازی! 🚀"
-        }
-      ]
-    },
-    {
-      "id": "ph-today-4",
-      "date": "2026-12-20",
-      "rank": 4,
-      "name": "Fish Audio Realtime1-Mini ",
-      "slug": "fish-audio-realtime1-mini",
-      "tagline": "Open-weight full-duplex voice agent with 77 ms latency",
-      "description": "Fish Audio Realtime1-Mini is an open-weight full-duplex voice agent stack built for live calls, pairing a 35B-A3B audio reasoning model (3B active params) with Fish Audio ATD for 320 ms turn detection across 10 languages. It hits 77-85 ms TTFT, scores 84.9 on Artificial Analysis S2S v2.1 (#1 on Big Bench Audio at 99.7 and τ-Voice 2.0 at 80.7), and serves 640 concurrent ATD sessions on one H200. Try it at fish.audio and fish.ai, or grab the weights on Hugging Face and GitHub.",
-      "category": "Artificial Intelligence",
-      "categoryFa": "هوش مصنوعی",
-      "url": "https://www.producthunt.com/products/fish-speech?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/2cc91bf8-2bbd-45c1-9950-c215f9c1f85b.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/05dc1da7-2ae7-4a37-a779-5d48c76327fb.jpeg?auto=format",
-        "https://ph-files.imgix.net/0797ba10-34ec-4aff-b51e-2d7d4d80f5c8.png?auto=format",
-        "https://ph-files.imgix.net/7e2cc361-ea82-4198-a0f1-17776ffb6363.png?auto=format",
-        "https://ph-files.imgix.net/0ebc9095-6345-4c76-84a6-ddea6ca27f07.png?auto=format",
-        "https://ph-files.imgix.net/ed331baf-dc8a-45ff-b9de-53eca18aac22.png?auto=format",
-        "https://ph-files.imgix.net/6495a751-a095-422d-b356-424a8c00e7ac.png?auto=format",
-        "https://ph-files.imgix.net/364c3727-3be0-4085-aa68-7bfa6904565f.jpeg?auto=format"
-      ],
-      "maker": "",
-      "makerTitle": "",
-      "featuredAt": "2026-12-20T08:01:00Z",
-      "votes": 110,
-      "websiteUrl": "https://www.producthunt.com/r/F7WQLDOVQM6IDQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Fish Audio Realtime1-Mini is an open-weight full-duplex voice agent stack built for live phone calls and real-time spoken conversations.Problem: Traditional voice agent pipelines stitch together separate speech-to-text, LLM, and voice activity detection components, leading to awkward pauses, false interruptions on brief backchannels like \"uh-huh,\" and sluggish turn-taking under real call noise.Solution: A unified full-duplex stack that pairs a causal streaming audio encoder and 35B-A3B Mixture-of-Experts reasoning model (only 3B active parameters per token) with Fish Audio ATD, a dedicated streaming turn-detection layer that evaluates raw 16 kHz audio every 320 ms without a traditional VAD.What makes it different: It handles real-time interruptions while ignoring non-interrupting backchannels, third-person remarks, and background speech across 10 languages, while keeping latency low enough for live calls. On Artificial Analysis's Speech-to-Speech v2.1 benchmark, Fish Audio's production agent powered by Realtime1-Mini scores 84.9 on the S2S Index (#5 of 23 systems overall) and ranks #1 among compared flagships on Big Bench Audio (99.7) and τ-Voice 2.0 (80.7, including 95.3 in telecom).Key features:35B total / 3B active parameter MoE audio reasoning model (fishaudio/realtime1-mini-thinker) initialized from Qwen3.5-35B-A3BFish Audio ATD 320 ms streaming turn detection without a VAD, reaching 92.5% end-of-turn F1 in English and 85.3% to 92.8% F1 across 10 languages77 to 85 ms time-to-first-token with persistent SGLang sessions, and 640 concurrent real-time ATD sessions on a single NVIDIA H200 at 53.3 ms p99Multi-turn spoken reasoning at 63.6% on Audio MultiChallenge, plus strong offline audio benchmarks on MMSU (84.3) and MMAR (72.0)Open weights on Hugging Face and code at github.com/fishaudio/fish-realtime under the Fish Audio Community License v1.1, pairing cleanly with streaming TTS engines like Fish Speech or Fish Audio S3 ProWho it's for: Developers and teams building real-time phone agents, customer support bots, and interactive voice applications that need fast turn-taking and self-hosted or hosted deployment options.Try it live at fish.ai and fish.audio, or inspect the weights and technical reports on GitHub and Hugging Face.P.S. I hunt the latest and greatest launches in tech, SaaS and AI, follow to be notified → @rohanrecommends"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Could I use this to track the progress of a construction project over time? congratss !!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "how does ATD hold up on crappy 8khz phone audio? not cutting off on uh-huh is exactly what kills most voice bots ive tried. also any chance a quantized build fits on one 24gb card"
         }
       ]
     },
@@ -119377,7 +119660,63 @@
           "user": "[REDACTED]",
           "text": "Congratulations on the launch, I like the idea of the films. Best of Luck."
         }
-      ]
+      ],
+      "faDescription": "مارسل فرآیندهای تولید محتوا، بازاریابی و فروش را به صورت کاملاً خودکار و روی حالت خلبان خودکار اجرا می‌کند. تنها کافی است آدرس وب‌سایت خود را به آن بدهید یا اجازه دهید هوش مصنوعی اختصاصی‌تان تنظیمات آن را انجام دهد. این ابزار کل ماه را برنامه‌ریزی کرده، محتوا را تولید و منتشر می‌سازد و خریداران واقعی را پیدا می‌کند. همچنین لندینگ‌پیج‌ها و فانل‌های فروش را طراحی کرده، فرآیند جذب مخاطب را پیش می‌برد و برای هر مشتری احتمالی یک ویدئوی اختصاصی می‌سازد. در نهایت، هر روز صبح گزارش کامل عملکرد را از طریق ایمیل، تلگرام یا اسلک برای شما ارسال می‌کند.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "مارسل بازاریابی خودش را هم با استفاده از مارسل انجام می‌دهد. اگر نمی‌توانست برای سازنده خودش کاربر جذب کند، آن را به کسی نمی‌فروختم. من این ابزار را ساختم چون هر محصولی می‌ساختم همین مشکل را داشت؛ ساخت محصول فقط بخشی از کار بود و بعد از آن نوبت به محتوا، پست‌ها، گفت‌وگوها و فروش می‌رسید. وب‌سایت خود را به آن بدهید یا اجازه دهید هوش مصنوعی‌تان آن را راه‌اندازی کند. مارسل کسب‌وکار، لحن و ظاهر برند شما را یاد می‌گیرد، ماه را برنامه‌ریزی می‌کند و پست‌ها، کاروسل‌ها، تصاویر، ویدئوها و صفحات را می‌سازد. آن‌ها را منتشر می‌کند، افرادی که جویای محصول شما هستند را پیدا می‌کند، روی سئو و پاسخ‌های هوش مصنوعی کار می‌کند و صفحات فرود و فانل‌ها را می‌سازد. ۱۰ ایجنت هوش مصنوعی دارد که هر کدام یک وظیفه دارند. قابلیت جدید: ویدئوی اختصاصی برای جذب مخاطب. آدرس وب‌سایت یا پروفایل مشتری را به آن بدهید تا مارسل کسب‌وکار آن‌ها را بررسی کرده، چند ایده پیشنهاد دهد، سناریو بنویسد، استوری‌بورد بکشد، صداگذاری کند و یک فیلم کوتاه اختصاصی برای همان مشتری بسازد. می‌توانید خودتان آن را بفرستید یا لینکی ارسال کنید که تعداد بازدیدها را بشمارد. قبل از هر مرحله پولی، قیمت را می‌بینید. در چند روز اول ترجیحات شما را یاد می‌گیرد، سپس خودکار کار می‌کند و هر زمان بخواهید می‌توانید آن را هدایت کنید. هوش مصنوعی شما می‌تواند از طریق پروتکل MCP با آن کار کند. این ابزار برای بنیان‌گذاران تک‌نفره و کسب‌وکارهای کوچک طراحی شده که معمولاً یک یا دو نفر همه کارها را انجام می‌دهند. قیمت برنامه‌ها از ۴۹ دلار در ماه شروع می‌شود و کد تخفیف MARSELL۲۰ تخفیف ۲۰ درصدی ۳ ماهه روی پلن‌های پایه، رشد یا شبکه می‌دهد. اسکرین‌شات‌ها نرم‌افزار واقعی را در حال اداره یک کسب‌وکار فرضی نشان می‌دهند. دمو پس از ثبت‌نام رایگان باز می‌شود: https://getmarsell.com/app/demotell. بگویید چه چیزی گیج‌کننده است، چه چیزی کم است یا دوست دارید در آینده چه کاری انجام دهد."
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "به‌روزرسانی روز رونمایی: ما یک فیلم برای آن ساختیم (در گالری موجود است) و همراه با آن یک پیشنهاد رونمایی ویژه داریم. امروز یا مارسل منفجر می‌شود یا ما با اهدای ۵.۱ میلیون دلار ورشکست می‌شویم! ۱۰۰ کسب‌وکار اولی که اشتراک یک‌ساله مارسل را تهیه کنند، یک وب‌سایت ساخته‌شده توسط تیم ما (که بین ۳ تا ۱۵ هزار دلار می‌فروشیم) و ۱۲ ماه پشتیبانی مستقیم به ارزش ماهانه ۳,۰۰۰ دلار را به صورت رایگان دریافت می‌کنند؛ یعنی تا ۵۱ هزار دلار ارزش برای هر رزرو. ۱۰۰ ظرفیت وجود دارد و هر کدام با یک تماس با من شروع می‌شود: https://getmarsell.com/founding-۱۰۰"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "۱۰۰ دنبال‌کننده! فوق‌العاده است! از همه ممنونم!"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "تبریک برای رونمایی! چطور می‌فهمد که اطلاعات کافی برای شروع دارد؟ اگر فقط وب‌سایتم را به اشتراک بگذارم و چیز دیگری اضافه نکنم کافی است، یا ابتدا به اطلاعات بیشتری از طرف من نیاز دارد؟ 🚀"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "محتوای تولیدشده با هوش مصنوعی طبق تجربه من چندان عالی نبوده و بعد از چند بار استفاده تکراری شده است. آیا مارسل این مشکل را حل می‌کند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "از چه پلتفرم‌هایی برای انتشار پست پشتیبانی می‌شود؟ آیا می‌توانم از طریق مارسل در ردیت پست بگذارم؟ و آیا به حساب‌های کاربری خودم نیاز دارم؟"
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "سلام ایلیا، زاویه دید جالبی است! مشتاقم بدانم این ابزار چقدر بر اساس نیازهای شخص قابل سفارشی‌سازی است. تبریک برای رونمایی!"
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "تبریک برای رونمایی، ایده ویدئوها را خیلی دوست دارم. با آرزوی موفقیت."
+        }
+      ],
+      "aiReview": "**مسئله و راه‌حل:** اکثر بنیان‌گذاران تک‌نفره و کسب‌وکارهای کوچک، زمان و توان کافی برای مدیریت هم‌زمان تولید محتوا، بازاریابی و فروش را ندارند. مارسل با بهره‌گیری از ۱۰ ایجنت هوش مصنوعی، تمام فرآیند بازاریابی، از برنامه‌ریزی ماهانه تا ساخت ویدئوهای تبلیغاتی اختصاصی و ایجاد فانل فروش را کاملاً خودکار می‌کند.\n\n**معماری و تکنولوژی:** سیستم بر پایه معماری چند ایجنتی (Multi-Agent System) طراحی شده که هر ایجنت وظیفه‌ای خاص را بر عهده دارد. همچنین از پروتکل جدید MCP برای اتصال هوش مصنوعی کاربر به سیستم و قابلیت بازاریابی ویدئویی اختصاصی (Video Outreach) با تولید سناریو، تصویر و صدا پشتیبانی می‌کند.\n\n**مدل درآمدی:** مدل درآمدی پلتفرم به‌صورت اشتراک ماهیانه (شروع از ۴۹ دلار) همراه با هزینه‌های متغیر شفاف برای مراحل پردازش‌های سنگین (مانند ساخت ویدئو) تنظیم شده است.\n\n**نقاط قوت:** اتومیشن کامل و جامع فرآیند فروش، ایده جذاب تولید ویدئوی اختصاصی برای هر مشتری، قابلیت اتصال به سیستم‌های گزارش‌دهی مانند تلگرام و اسلک، و شفافیت در هزینه‌ها.\n\n**نقاط ضعف:** ریسک تکراری شدن محتوای هوش مصنوعی در طول زمان، وابستگی به APIهای خارجی برای انتشار، و نیاز به بررسی دقیق توسط کاربر در روزهای اولیه آموزش.\n\n**نکته طلایی برای ایران:** در نسخه بومی‌سازی‌شده، به جای اتکا به پلتفرم‌هایی نظیر ایکس یا لینکدین، تمرکز بر اتومیشن اینستاگرام و تلگرام، همراه با ابزار خودکار ساخت سناریو و ویدئوهای ریلز (Reels) به زبان فارسی، می‌تواند موفقیت کلیدی محصول را تضمین کند.",
+      "iranEquivalent": {
+        "productName": "مارسل ایران (دستیار هوشمند بازاریابی)",
+        "description": "پلتفرم جامع مدیریت خودکار بازاریابی، تولید محتوا و فروش ویژه کسب‌وکارهای کوچک و سولوفاوندرهای ایرانی است. این سیستم با آنالیز سایت یا پیج اینستاگرام کسب‌وکار، سناریوی ویدئوها، پست‌ها و پیام‌های فروش اختصاصی را تولید و منتشر می‌سازد. همچنین امکان ارسال گزارش‌های روزانه به تلگرام یا بله و پیگیری خودکار لیدها را فراهم می‌آورد.",
+        "marketOpportunity": "با توجه به رشد فزاینده آنلاین‌شاپ‌ها و کسب‌وکارهای تک‌نفره در ایران و هزینه‌های سنگین تیم‌های بازاریابی، نیاز مبرمی به ابزارهای هوشمند بازاریابی وجود دارد. این پلتفرم می‌تواند سهم بازار قابل توجهی از فروشگاه‌های اینترنتی و کسب‌وکارهای اینستاگرامی جذب کند.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "بنیان‌گذاران تک‌نفره (Solo Founders)، صاحب‌کاران اینستاگرامی، فروشگاه‌های اینترنتی کوچک و متوسط، و آژانس‌های دیجیتال مارکتینگ نوپا.",
+        "challenges": [
+          "محدودیت‌ها و چالش‌های اتصال اتوماتیک API به شبکه‌های اجتماعی خارجی و داخلی در ایران",
+          "نیاز به بومی‌سازی عمیق هوش مصنوعی برای تولید محتوای جذاب، غیرتکراری و متناسب با فرهنگ فارسی"
+        ],
+        "monetization": [
+          "فروش اشتراک ماهیانه و سالیانه (SaaS)",
+          "دریافت کارمزد مجزا به ازای ساخت ویدئوهای اختصاصی مشتریان (Personalized Video Outreach)"
+        ],
+        "techStack": [
+          "Next.js",
+          "PostgreSQL"
+        ],
+        "confidence": 75
+      }
     },
     {
       "id": "ph-yesterday-10",
@@ -121508,7 +121847,63 @@
           "user": "[REDACTED]",
           "text": "looks neat, congrats on the launch!"
         }
-      ]
+      ],
+      "faDescription": "حالت نویسنده یک فضای کاری آرام و با دسترسی آسان برای ترکیب نوشتن، تحقیق و هوش مصنوعی است. شما می‌توانید بدون حواس‌پرتی بنویسید، با تکمیل خودکار هوش مصنوعی از سد نویسنده عبور کنید، و فایل‌های PDF را سازماندهی و هایلایت کنید. این ابزار به شما امکان می‌دهد با تحقیقات خود چت کنید و ارجاعات و فهرست منابع آکادمیک را به صورت خودکار تولید کنید. با فونت‌های قابل دسترس، تم‌های سفارشی، اهداف نوشتاری و ابزارهای تمرکز، این پلتفرم را متناسب با نیازهای خود شخصی‌سازی کنید. این محصول برای دانشجویان، پژوهشگران، نویسندگان و هر کسی که عاشق نوشتن است طراحی شده است و شروع استفاده از آن رایگان است.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام به محصول هانت! 👋 من برگشتم! برخی از شما ممکن است مرا به عنوان سازنده حالت خواننده به خاطر داشته باشید. من در حال ساخت تجربه‌ای قابل دسترس و بدون حواس‌پرتی برای خواندن بوده‌ام و اکنون همان تجربه را برای نوشتن می‌آورم. با حالت نویسنده آشنا شوید - یک فضای کاری آرام و با دسترسی آسان برای نوشتن، تحقیق و هوش مصنوعی. برای جشن گرفتن راه‌اندازی، ما یک معامله مادام‌العمر ویژه برای بنیان‌گذاران ارائه می‌دهیم که فقط تا ۱۶ دسامبر ۲۰۲۶، ساعت ۱ بعدازظهر GMT در دسترس است. حالت نویسنده را رایگان امتحان کنید یا معامله مادام‌العمر خود را دریافت کنید 👉 https://writermode.io این‌ها کارهایی هستند که می‌توانید با حالت نویسنده انجام دهید: ✨ تکمیل خودکار، ویرایش و چت هوش مصنوعی 📚 کتابخانه تحقیقات، هایلایت‌ها و یادداشت‌های PDF 🧠 خلاصه‌سازی مقالات، مقایسه و ارجاعات 🎨 فونت‌های قابل دسترس و تم‌های سفارشی ⏱️ اهداف نوشتاری، تایمرها و استودیوی تمرکز 🔑 آوردن هوش مصنوعی خود از طریق OpenRouter یک بار پرداخت کنید. برای مادام‌العمر بنویسید. شامل ۱۰,۰۰۰ اعتبار یک‌بار مصرف اضافی هوش مصنوعی است. واقعاً دوست دارم نظرات، بازخورد و پیشنهادات شما را بشنوم! نوشتن شاد، همه! :))"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "راستش فونت‌ها و تم‌های قابل دسترس مرا جذب کرد. ما یک اپلیکیشن کودکان را به ۵ زبان می‌سازیم و انتخاب فونت برای خوانندگان مبتدی اهمیت بسیار بیشتری داشت از آنچه انتظار داشتم. آیا آن‌ها را با خوانندگان دیسلکسیک تست کرده‌اید یا بیشتر بر اساس تحقیقات موجود است؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "تبریک بابت راه‌اندازی! اولویت‌دهی به دسترسی در ابزارهای نوشتن نادر است. امروز چه چیزهایی را پوشش می‌دهد، صفحه‌خوان‌ها، فقط کیبورد، فونت‌های دوستانه برای دیسلکسی؟"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "تبریک بابت راه‌اندازی ryzal. خوب است که فونت‌های قابل دسترس را می‌بینم، در تست‌های کاربردپذیری می‌بینم که افراد دیسلکسیک تقریباً هرگز در ابزارهای نوشتن در نظر گرفته نمی‌شوند. یک آرزو: وقتی هوش مصنوعی تکمیل خودکار می‌کند، آیا می‌توانم به وضوح ببینم کدام متن مال من است و کدام از هوش مصنوعی؟ بعد از یک ساعت نوشتن واقعاً فراموش می‌کنم )"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "چرا باید از Notion برای پیش‌نویس‌ها جابه‌جا شوم؟ آیا کتابخانه تحقیقات اصلی چیزی است که بهتر انجام می‌دهد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "رفتن از حالت خواننده به حالت نویسنده منطقی به نظر می‌رسد. یک سوال سریع: آیا تکمیل خودکار وقتی به زبان دیگری، مثلاً آلمانی، می‌نویسید، دوام می‌آورد؟ بسیاری از چیزهایی که می‌نویسیم نصف انگلیسی و نصف آلمانی است و اکثر ابزارها به‌صورت خاموش در میانه جمله به انگلیسی برمی‌گردند."
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "آیا برنامه‌ای برای BYOK بدون open router وجود دارد؟ شاید Cloudflare AI Gateway؟"
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "خوب به نظر می‌رسد، تبریک بابت راه‌اندازی!"
+        }
+      ],
+      "aiReview": "مسئله اصلی، پراکندگی ابزارهای مورد استفاده نویسندگان و پژوهشگران بین اپلیکیشن‌های مختلف برای نوشتن، مدیریت منابع و هوش مصنوعی است که منجر به حواس‌پرتی و کاهش بهره‌وری می‌شود. راه‌حل ارائه یک فضای کاری یکپارچه و متمرکز است که با اولویت‌دهی به دسترسی‌پذیری، تجربه‌ای روان و بدون استرس ایجاد می‌کند. از نظر معماری، این محصول احتمالاً از یک فرانت‌اند مدرن برای مدیریت وضعیت پیچیده اسناد و یک بک‌اند برای پردازش هوش مصنوعی و مدیریت داده‌ها استفاده می‌کند. مدل درآمدی مبتنی بر اشتراک و معاملات مادام‌العمر است که برای کاربران وفادار جذاب است. نقاط قوت شامل تمرکز بر نیش بازار (دسترسی‌پذیری و تمرکز)، یکپارچه‌سازی هوش مصنوعی در چرخه کار، و برندسازی قوی حول مفهوم آرامش است. نقاط ضعف می‌تواند شامل وابستگی به کیفیت مدل‌های هوش مصنوعی خارجی و رقابت با غول‌هایی مانند Notion باشد. نکته طلایی برای ایران: تمرکز بر بهینه‌سازی برای زبان فارسی و ایجاد قابلیت‌های خاص برای فرمت‌بندی مقالات دانشگاهی ایرانی می‌تواند مزیت رقابتی فوری ایجاد کند.",
+      "iranEquivalent": {
+        "productName": "نویسنده هوشمند",
+        "description": "پلتفرمی یکپارچه برای نویسندگان، دانشجویان و پژوهشگران ایرانی که ترکیبی از محیط نوشتن متمرکز، مدیریت اسناد تحقیقاتی و ابزارهای هوش مصنوعی را ارائه می‌دهد. این محصول با تمرکز بر دسترسی‌پذیری و کاهش حواس‌پرتی، فرآیند تولید محتوا و تحقیق را ساده‌تر و کارآمدتر می‌کند. کاربران می‌توانند از قابلیت‌هایی مانند خلاصه‌سازی خودکار مقالات، تولید ارجاعات آکادمیک و چت با اسناد خود بهره‌مند شوند.",
+        "marketOpportunity": "بازار ایران با وجود تعداد بالای دانشجویان و پژوهشگران، فاقد ابزار بومی یکپارچه‌ای است که همزمان به نیازهای نوشتن، تحقیق و هوش مصنوعی پاسخ دهد. رقابت با ابزارهای خارجی محدود به دلیل مشکلات دسترسی و هزینه‌های ارزی است، که فرصت بزرگی برای یک محصول بومی ایجاد می‌کند.",
+        "estimatedBudget": "۳ تا ۵ میلیارد تومان",
+        "targetAudience": "دانشجویان تحصیلات تکمیلی، پژوهشگران دانشگاهی، نویسندگان مستقل و متخصصان محتوا که به دنبال ابزارهای کارآمد برای تولید متون آکادمیک و حرفه‌ای هستند.",
+        "challenges": [
+          "نیاز به یکپارچه‌سازی هوش مصنوعی با زیرساخت‌های داخلی یا استفاده از APIهای خارجی با چالش‌های پرداخت ارزی",
+          "ساخت الگوریتم‌های دقیق برای پردازش زبان فارسی در بخش‌های تکمیل خودکار و خلاصه‌سازی"
+        ],
+        "monetization": [
+          "مدل اشتراک ماهانه برای دسترسی به تمام قابلیت‌های هوش مصنوعی و فضای ذخیره‌سازی بیشتر",
+          "فروش لایسنس سازمانی به دانشگاه‌ها و مراکز پژوهشی"
+        ],
+        "techStack": [
+          "Next.js",
+          "PostgreSQL"
+        ],
+        "confidence": 80
+      }
     },
     {
       "id": "ph-yesterday-8",
@@ -125598,7 +125993,57 @@
           "user": "[REDACTED]",
           "text": "For the record, producthunt.com does use post-quantum TLS. Thanks, @mikekerzhner!"
         }
-      ]
+      ],
+      "faDescription": "ابزار arewepostquantum.com به شما امکان می‌دهد وضعیت استفاده وب‌سایتتان از مبادله کلید TLS پساکوانتومی را به سادگی بررسی کنید. کافی است یک دامنه عمومی را وارد کنید تا متوجه شوید آیا مرورگرها هنگام اتصال، کلیدهای رمزنگاری مقاوم در برابر رایانه‌های کوانتومی دریافت می‌کنند یا خیر. این ابزار مشخص می‌کند سرور چه الگوریتمی را انتخاب کرده، هاست‌ها و سرویس‌دهندگان مرتبط از چه استانداردی استفاده می‌کنند و سایت‌های مطرح جهان چه وضعیتی دارند. همچنین می‌توانید همین بررسی را بدون نیاز به ثبت‌نام یا کلید API، از طریق یک سرور رایگان MCP مستقیماً درون عامل کدنویسی هوش مصنوعی خود اجرا کنید.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام به اعضای پراداکت هانت 👋 ما داشتیم استک خودمان در Polylane را برای رمزنگاری‌های قدیمی بررسی می‌کردیم و می‌خواستیم به یک سوال پاسخ دهیم: آیا اتصال HTTPS به سایت ما واقعاً از مبادله کلید پساکوانتومی استفاده می‌کند؟ ما arewepostquantum.com را ساختیم تا بتوانید دامنه‌های تحت مدیریت خود را بررسی کنید. آن را وارد کنید تا ببینید کلاینت‌های مشابه مرورگر چه نوع مبادله کلیدی دریافت می‌کنند، سرور شما در تست‌های مستقیم از چه گروه‌های پساکوانتومی پشتیبانی می‌کند و هاست‌ها و سرویس‌دهندگان مرتبط شما چه وضعیتی دارند. صفحه اصلی همچنین سایت‌های معروف را به صورت روزانه دوباره بررسی می‌کند. سرور MCP کاملاً رایگان است و به ثبت‌نام یا کلید API نیاز ندارد. می‌توانید آن را به Claude Code، Codex، Cursor، OpenCode یا Copilot اضافه کنید و از عامل هوش مصنوعی خود بپرسید کدام دامنه‌های پروژه‌تان TLS پساکوانتومی را توافق می‌کنند. آن را در arewepostquantum.com امتحان کنید یا عامل کدنویسی خود را متصل کنید. انتظار دیدن چه چیزی را داشتید و آیا نتیجه با آن مطابقت داشت؟"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "بررسی هاست‌های مرتبط بخشی است که این ابزار را برای من کاربردی می‌کند؛ دامنه اصلی من یک طرف قضیه است، اما سوال اصلی درباره تمام سرویس‌های اطراف آن است: هاست‌های API، شبکه توزیع محتوا (CDN) و سرویس‌های ثالثی که برنامه‌های من واقعاً با آن‌ها ارتباط برقرار می‌کنند. نسخه MCP هم ایده جذابی است و باعث می‌شود عامل کدنویسی من به جای جابه‌جایی تک‌تک دامنه‌ها، تمام دامنه‌های پروژه را یک‌جا اسکن کند. کنجکاوم بدانم ساختاری که لندینگ پیج آن پشت کلادفلر است اما API این‌طور نیست را چگونه گزارش می‌کند."
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "بسیاری از وب‌سایت‌هایی که ما می‌سازیم روی فریم‌ور (Framer) یا وب‌فلو (Webflow) اجرا می‌شوند، بنابراین خودمان نمی‌توانیم تنظیمات TLS را تغییر دهیم. آیا نتیجه ابزار توضیح می‌دهد که سرویس‌دهنده هاست چه چیزهایی را می‌تواند تغییر دهد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "تبریک برای انتشار ماتیانیا. بیشتر بنیان‌گذاران SaaSهای کوچک که می‌شناسم پشت کلادفلر یا ورسل هستند، بنابراین این مسئله توسط آن‌ها تعیین می‌شود نه ما. آیا خروجی ابزار نشان می‌دهد که مسئولیت با کیست، CDN یا سرور اصلی؟ این موضوع باعث می‌شود ابزار برای افراد غیرامنیتی هم مفید باشد."
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "بسیار جذاب، کاربردی و به‌روز!"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "جهت اطلاع، وب‌سایت producthunt.com از TLS پساکوانتومی استفاده می‌کند. ممنون مایک!"
+        }
+      ],
+      "aiReview": "مسئله و راه‌حل:\nبا نزدیک شدن به عصر رایانه‌های کوانتومی، الگوریتم‌های رمزنگاری سنتی در معرض خطر افشا قرار دارند. محصول arewepostquantum.com ابزاری ساده و در عین حال کاربردی برای ارزیابی میزان آمادگی وب‌سایت‌ها در استفاده از پروتکل‌های TLS پساکوانتومی (Post-Quantum TLS) ارائه می‌دهد. این ابزار نه تنها دامنه اصلی، بلکه APIها و سرویس‌های جانبی را آنالیز کرده و امکان استعلام خودکار از طریق سرور MCP را فراهم می‌کند.\n\nمعماری و تکنولوژی:\nابزار بر پایه بررسی مستقیم دست‌تکانی (Handshake) در TLS کار می‌کند. نقطه عطف تکنولوژیک آن، توسعه سرور رایگان MCP (Model Context Protocol) است که به عامل‌های هوش مصنوعی در محیط‌های توسعه مانند Cursor و Claude Code اجازه می‌دهد بدون نیاز به کلید API، وضعیت امنیت دامنه‌ها را تحلیل کنند.\n\nمدل درآمدی:\nمحصول فعلاً به صورت رایگان و به عنوان ابزاری جهت بازاریابی محتوایی (Lead Magnet) برای شرکت Polylane عمل می‌کند. مدل درآمدی آتی می‌تواند شامل فروش گزارش‌های جامع امنیتی، اسکن‌های پولی سازمانی و ارائه API ارزیابی امنیتی باشد.\n\nنقاط قوت:\n۱. کاربری ساده بدون نیاز به ثبت‌نام یا تنظیمات پیچیده.\n۲. یکپارچه‌سازی خلاقانه با ابزارهای هوش مصنوعی توسعه‌دهندگان از طریق MCP.\n۳. تحلیل هم‌زمان سرویس‌های جانبی و CDNها به همراه دامنه اصلی.\n\nنقاط ضعف:\n۱. عدم امکان تغییر مستقیم تنظیمات TLS توسط توسعه‌دهندگان در صورت استفاده از پلتفرم‌های میزبانی (مانند Vercel یا Cloudflare).\n۲. محدود بودن بازار هدف به شرکت‌های پیشرو در امنیت، به دلیل عدم فوریت عمومی موضوع در شرایط فعلی.\n\nنکته طلایی برای ایران:\nدر بازار ایران، ارائه این ابزار با قابلیت تفکیک مسئولیت امنیت بین CDNهای داخلی (مانند ابرآروان یا ستون) و سرورهای اصلی کسب‌وکارها، به همراه راهنمای فارسی جهت پیکربندی سرورهای Nginx/HAProxy، می‌تواند این ابزار را به یک استاندارد در ارزیابی‌های DevSecOps سازمان‌ها و بانک‌ها تبدیل کند.",
+      "iranEquivalent": {
+        "productName": "پایشگر امنیت کوانتومی وب (QuantumCheck Iran)",
+        "description": "این محصول یک ابزار تخصصی برای سنجش آمادگی وب‌سایت‌ها و سامانه‌های ایرانی در مواجهه با فناوری‌های رمزنگاری پساکوانتومی است. پلتفرم با آنالیز خودکار اتصالات TLS، وضعیت امنیتی دامنه اصلی، زیرساخت‌های CDN و سرویس‌های جانبی را شفاف‌سازی می‌کند. همچنین با ارائه افزونه‌های قابل اتصال به ابزارهای توسعه، فرایند ارزیابی امنیتی را در طول چرخه توسعه نرم‌افزار خودکار می‌سازد.",
+        "marketOpportunity": "با توجه به الزامات روزافزون پدافند غیرعامل و بانک مرکزی برای ارتقای زیرساخت‌های امنیتی، نیاز شدیدی به ابزارهای خودکار پایش رمزنگاری در ایران وجود دارد. این موضوع فرصت مناسبی برای ارائه خدمات ارزیابی امنیتی به بانک‌ها، سازمان‌های دولتی و شرکت‌های بزرگ فناوری ایجاد می‌کند.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "مدیران ارشد امنیت اطلاعات (CISO)، مهندسان DevSecOps، بانک‌ها و موسسات مالی، ارائه دهندگان خدمات ابری و CDNهای داخلی.",
+        "challenges": [
+          "عدم پشتیبانی کامل زیرساخت‌ها و CDNهای داخلی از استانداردهای جدید پساکوانتومی",
+          "آگاهی پایین مدیران فنی کسب‌وکارهای ایرانی نسبت به تهدیدات کوانتومی در کوتاه مدت"
+        ],
+        "monetization": [
+          "فروش اشتراک سازمانی برای پایش مداوم، صدور گواهی امنیتی و گزارش‌دهی دوره‌ای",
+          "ارائه خدمات مشاوره تخصصی DevSecOps برای ارتقای پروتکل‌های امنیتی سرورها"
+        ],
+        "techStack": [
+          "Next.js",
+          "Go",
+          "PostgreSQL",
+          "Docker"
+        ],
+        "confidence": 75
+      }
     },
     {
       "id": "ph-yesterday-7",
@@ -127450,6 +127895,58 @@
       }
     },
     {
+      "id": "ph-today-7",
+      "date": "2026-12-20",
+      "rank": 7,
+      "name": "Boop Diary",
+      "slug": "boop-diary",
+      "tagline": "A doodle diary that draws your days for you",
+      "description": "Journals feel like homework. Boop is a diary that draws: snap a photo and it's redrawn in crayon, add a line and the day's song, tick your habits, and each day becomes a small doodle. A month or a whole year fits on one page. Trips turn into postage stamps on a globe. Free to start.",
+      "category": "iOS • Writing • Drawing",
+      "categoryFa": "آی‌او‌اس • نوشتن • Drawing",
+      "url": "https://www.producthunt.com/products/boop-diary?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/6b3d0dfe-f281-4cf7-843c-78cc7e66f387.jpeg?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/c1ef0aab-470d-46de-9882-54bb4971a489.png?auto=format",
+        "https://ph-files.imgix.net/f584c019-4a33-4f26-bae4-4a53452cabca.png?auto=format",
+        "https://ph-files.imgix.net/358aaea9-6cd6-423a-b607-859b3b625008.png?auto=format",
+        "https://ph-files.imgix.net/4fd610f5-0823-4411-8db2-19b0096326eb.png?auto=format",
+        "https://ph-files.imgix.net/cbb14e7a-2fb2-4292-8010-ca1e16150361.png?auto=format",
+        "https://ph-files.imgix.net/f852f866-d54c-489d-9d64-dc549d65b8c3.png?auto=format",
+        "https://ph-files.imgix.net/feb50bab-8ec9-4ff0-bd87-44677c87abe1.png?auto=format",
+        "https://ph-files.imgix.net/2dd6346c-6457-465d-90bf-9caf85ba05d0.png?auto=format",
+        "https://ph-files.imgix.net/7a0ac15c-03f6-4242-bd0f-e166de42bc8e.png?auto=format",
+        "https://ph-files.imgix.net/20879ad6-3367-4283-b845-c1bf064fb725.jpeg?auto=format"
+      ],
+      "maker": "Aleksei Lobanov",
+      "makerTitle": "Solo iOS maker of Boop",
+      "featuredAt": "2026-12-20T08:01:00Z",
+      "votes": 89,
+      "websiteUrl": "https://www.producthunt.com/r/NCUANN2IGBPB3Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hi Product Hunt 👋 I'm Aleksei, and I make Boop on my own.I kept paper diaries for years and never reread a single page. Writing felt like homework, and habit apps felt like spreadsheets. What I did go back to were photos and the odd page I'd doodled on. So I built a diary that draws: each day becomes a small doodle, and a whole year fits on one page you actually want to look at.What a day can hold:a photo, redrawn in crayon right on your iPhonea few lines, your mood and the song of the dayhabits that colour the day, and a little pot that blooms while you keep writingthe city you were in: its photo becomes a postage stamp on a little globeUnlike doodle journals where you draw yourself, Boop does the drawing: you just snap a photo.No account, no ads. Free to start, Boop Plus for the rest. On iPhone and iPad.🎁 For Product Hunt: 3 months of Boop Plus free with code PRODUCTHUNT (until Dec 31). Redeem: https://apps.apple.com/redeem?ct...One thing I'd really like to know: which would you open every day — the crayon photo, the song, or the stamps?I'm here all day and will answer everything. Thanks for taking a look!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "the 'page won't change behind your back' bit sold me tbh, I'd 100% be the one rubbing bits out and redoing them 😅 crayon photo would be my everyday one — do people mostly stick to one style or switch it up day to day?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "The song, for me. A year later the track says more about a day than the mood tag does. With no account, where does the diary live: iCloud sync between iPhone and iPad, or on one device only? And can the year page be exported as a print-size image? That one feels made for a wall."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "I like the whole visual appearance + the option to mark the travels. :)"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "the crayon photo for me, esp since the redraw happens on the phone and the photo never has to leave it. how long does one take on an older iPad?"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-10",
       "date": "2026-11-21",
       "rank": 10,
@@ -128135,54 +128632,6 @@
         ],
         "confidence": 65
       }
-    },
-    {
-      "id": "ph-today-7",
-      "date": "2026-12-20",
-      "rank": 7,
-      "name": "Boop Diary",
-      "slug": "boop-diary",
-      "tagline": "A doodle diary that draws your days for you",
-      "description": "Journals feel like homework. Boop is a diary that draws: snap a photo and it's redrawn in crayon, add a line and the day's song, tick your habits, and each day becomes a small doodle. A month or a whole year fits on one page. Trips turn into postage stamps on a globe. Free to start.",
-      "category": "iOS • Writing • Drawing",
-      "categoryFa": "آی‌او‌اس • نوشتن • Drawing",
-      "url": "https://www.producthunt.com/products/boop-diary?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/6b3d0dfe-f281-4cf7-843c-78cc7e66f387.jpeg?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/c1ef0aab-470d-46de-9882-54bb4971a489.png?auto=format",
-        "https://ph-files.imgix.net/f584c019-4a33-4f26-bae4-4a53452cabca.png?auto=format",
-        "https://ph-files.imgix.net/358aaea9-6cd6-423a-b607-859b3b625008.png?auto=format",
-        "https://ph-files.imgix.net/4fd610f5-0823-4411-8db2-19b0096326eb.png?auto=format",
-        "https://ph-files.imgix.net/cbb14e7a-2fb2-4292-8010-ca1e16150361.png?auto=format",
-        "https://ph-files.imgix.net/f852f866-d54c-489d-9d64-dc549d65b8c3.png?auto=format",
-        "https://ph-files.imgix.net/feb50bab-8ec9-4ff0-bd87-44677c87abe1.png?auto=format",
-        "https://ph-files.imgix.net/2dd6346c-6457-465d-90bf-9caf85ba05d0.png?auto=format",
-        "https://ph-files.imgix.net/7a0ac15c-03f6-4242-bd0f-e166de42bc8e.png?auto=format",
-        "https://ph-files.imgix.net/20879ad6-3367-4283-b845-c1bf064fb725.jpeg?auto=format"
-      ],
-      "maker": "Aleksei Lobanov",
-      "makerTitle": "Solo iOS maker of Boop",
-      "featuredAt": "2026-12-20T08:01:00Z",
-      "votes": 88,
-      "websiteUrl": "https://www.producthunt.com/r/NCUANN2IGBPB3Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hi Product Hunt 👋 I'm Aleksei, and I make Boop on my own.I kept paper diaries for years and never reread a single page. Writing felt like homework, and habit apps felt like spreadsheets. What I did go back to were photos and the odd page I'd doodled on. So I built a diary that draws: each day becomes a small doodle, and a whole year fits on one page you actually want to look at.What a day can hold:a photo, redrawn in crayon right on your iPhonea few lines, your mood and the song of the dayhabits that colour the day, and a little pot that blooms while you keep writingthe city you were in: its photo becomes a postage stamp on a little globeUnlike doodle journals where you draw yourself, Boop does the drawing: you just snap a photo.No account, no ads. Free to start, Boop Plus for the rest. On iPhone and iPad.🎁 For Product Hunt: 3 months of Boop Plus free with code PRODUCTHUNT (until Dec 31). Redeem: https://apps.apple.com/redeem?ct...One thing I'd really like to know: which would you open every day — the crayon photo, the song, or the stamps?I'm here all day and will answer everything. Thanks for taking a look!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "The song, for me. A year later the track says more about a day than the mood tag does. With no account, where does the diary live: iCloud sync between iPhone and iPad, or on one device only? And can the year page be exported as a print-size image? That one feels made for a wall."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "I like the whole visual appearance + the option to mark the travels. :)"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "the crayon photo for me, esp since the redraw happens on the phone and the photo never has to leave it. how long does one take on an older iPad?"
-        }
-      ]
     },
     {
       "id": "ph-today-8",
@@ -129210,6 +129659,117 @@
     },
     {
       "id": "ph-yesterday-10",
+      "date": "2026-12-19",
+      "rank": 10,
+      "name": "Ginnel",
+      "slug": "ginnel",
+      "tagline": "A taskbar, Start menu and PC keys for your Mac",
+      "description": "Ginnel adds a taskbar with a button per window, a Start menu, an Alt-Tab window switcher, Win+arrow snapping and PC-style keys to macOS. Every feature has its own switch. 14-day free trial, then $29 once for 3 Macs.",
+      "category": "Mac • Productivity • Menu Bar Apps",
+      "categoryFa": "مک • بهره‌وری • Menu Bar Apps",
+      "url": "https://www.producthunt.com/products/ginnel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/66ac628d-e7ef-47c7-b43a-5f438e7f5da8.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/fd774cd5-3b77-4f8c-8759-804665ebb7ef.png?auto=format",
+        "https://ph-files.imgix.net/5578c4a4-8df5-4ce4-a31b-5bf4a73245ac.png?auto=format",
+        "https://ph-files.imgix.net/c181a695-e80a-4cfc-adb1-a18b98e9ee14.png?auto=format",
+        "https://ph-files.imgix.net/4c22b3b2-0c02-4542-8472-e36210e80885.png?auto=format",
+        "https://ph-files.imgix.net/2a410380-d784-439e-a4d7-5253b4d9a9b2.png?auto=format",
+        "https://ph-files.imgix.net/ed92b68e-4709-48e5-808b-b0c9abb4321c.png?auto=format",
+        "https://ph-files.imgix.net/3bb11399-c236-4905-994f-e60c4b60c038.png?auto=format",
+        "https://ph-files.imgix.net/mcp-draft-media/75d8c82e-5659-43c4-84ea-c071b556eae2.jpeg?auto=format"
+      ],
+      "maker": "Naval Bhandari",
+      "makerTitle": "Maker at Onibaku",
+      "featuredAt": "2026-12-19T08:01:00Z",
+      "votes": 86,
+      "websiteUrl": "https://www.producthunt.com/r/VSO3MYTF54KTMA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hi Product Hunt. I'm Nav, and I built Ginnel because my hands never stopped expecting Windows on a Mac: Alt-Tab between windows, Win+arrows to snap, Ctrl+C, a taskbar with a button for every window.It replaces the handful of apps I used for that (a taskbar, a switcher, a window snapper, a menu-bar tidier and keyboard remapping) with one native app. Turn on only the parts you want, or pause it and your Mac is back to normal straight away.14-day trial with everything on, no card. Then $29 once for up to 3 Macs, $19 until 31 January. It needs macOS 26, and it isn't affiliated with or endorsed by Microsoft.What Windows habit do you miss most on the Mac?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "i'd turn on alt tab & window snapping and leave everything else off, glad each one has its own switch haha"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "The button-per-window taskbar is the part I'd actually use — with a few editor and browser windows open, the Dock only tells me the app, not which window I want. Pairing that with Win+arrow snapping and per-app key remapping makes it feel like a coherent layer rather than three separate utilities. How does the taskbar handle windows spread across multiple Spaces or a second display — does it show everything, or just the current Space?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "This is heresy! I have so many fond memories of XP! Those sounds were just so good!Also, Windows XP SP2 was the last good version of Windows. :("
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Home and End jumping to the start and end of the line, not the top of the document. That one still catches me mid-edit. Does the remap cover those inside browser text fields too? And is macOS 26 needed because of the taskbar, or something deeper?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "muscle memory from Windows shortcuts is weirdly hard to shake on a Mac, especially alt-tabbing between windows. how does Ginnel handle full-screen Mac apps when you bring up the taskbar?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "How does the taskbar handle Spaces? With three desktops, do I get buttons only for the windows on the one I'm looking at, or for everything, with a click jumping me over to the right Space?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Alt Tab per window, easily. Cmd Tab switching apps instead of windows still trips me up after years on a Mac. Love that every feature has its own switch."
+        }
+      ]
+    },
+    {
+      "id": "ph-yesterday-10",
+      "date": "2026-12-19",
+      "rank": 10,
+      "name": "Once UI 3.x",
+      "slug": "once-ui-3-x",
+      "tagline": "The design system your AI agent writes, checks and runs",
+      "description": "Once UI 3.x is an open-source React design system made for coding agents as much as for people. Your agent writes from it: compact rules, a component catalog and task bundles, over MCP or from node_modules. It's checked against it: once-ui-validate-ai-code flags renamed props, hex colours and inline styles. And it can use your app through the agent bridge. Same prompt, same model: apps cost 29% less to build with it than with shadcn/ui. All 42 apps are public.",
+      "category": "Open Source • Developer Tools • Artificial Intelligence • GitHub",
+      "categoryFa": "متن‌باز • ابزار توسعه‌دهندگان • هوش مصنوعی • گیت‌هاب",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/874694c6-fc20-4f87-8586-8e06493dd968.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/launch-image-uploads/19f3b8e0-fc32-45f2-95ef-c5dd63d09855/4ead5412bd9fc5488b24f122690732cefcc243aebba693041088fc97a407589a.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/e93bcb92-92e0-41b7-a075-0dca4d2b3a61/c5086923e4fa7f2eb2e56d21abd22ee1cc6fe6540cd36b0b8005d73a068e6965.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/f8a4e4ed-058b-4dd5-a871-4193566a14e9/6ee7df2241e8930383bcabc6eb082b14d86b78d6ca7da78048bf37ac44fcbc4b.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/c8ede288-ea9d-45d8-8e84-ab212e1f2068/53c1eaa758b76849804dc8f0aa9716a7c8a634dbd49756771c8311ccfa7dbe5c.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/10fee973-e488-447d-ae56-f35827c00099/d47655847c386dbc968599bbf558d753117f08c0f159da585c85e926665188d8.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/01e1530a-7884-4ad5-ace0-7fb69cd24629/f944cbccf6c313535cd567100a5f249e5de9d790c2927e7148e8c879249fcfed.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/b1c7ec7b-af25-418c-836e-9b80a1fbfb5a/f325bab396537a0a4460181e998462f68df7014e477a1150745ff389045f3b36.png?auto=format"
+      ],
+      "maker": "Lorant One",
+      "makerTitle": "Building Once UI",
+      "featuredAt": "2026-12-19T08:01:00Z",
+      "votes": 86,
+      "websiteUrl": "https://www.producthunt.com/r/3KBQHG74MYPXCS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hi Product Hunt, Lorant here. I make Once UI from Budapest, bootstrapped, with Claude as my pair.Most of the UI I ship now is written by an agent. Getting code is easy. Getting code that stays on brand and doesn't quietly break things is the hard part. 3.x is built for that, and Once UI is the contract your agent works to:It writes from it: a few kilobytes of rules, a component catalog and task bundles, read over MCP or straight from node_modules.It's checked against it: once-ui-validate-ai-code catches renamed props, hex colours and inline styles before they land.It can use your app through it: the agent bridge lets an assistant change settings the way a person does, and your app can refuse anything that needs a person's yes.We wanted proof, not adjectives. Claude Sonnet 5.5 built the same seven briefs on Once UI and on shadcn/ui, three times each. Once UI's apps cost 29% less (median $0.34 against $0.48 per app) and passed their checks first time about as often. On looks, a blind judge split the everyday screens, and still preferred shadcn/ui on the two advanced apps. That's what we fix next. Every app is at once-ui.com/bench/vs-shadcn, so you can judge the looks yourself.(29% = median cost per app, $0.34 vs $0.48, Claude Sonnet 5.5, 21 apps per library, Once UI 3.4.0 vs shadcn/ui, Dec 2026. Method at once-ui.com/bench/vs-shadcn.)It's still a design system for people too: our own icon set, charts with no recharts dependency, Calendar, Combobox, a rich text editor and the mascot. The core is open source.Pro is 50% off its first year with PRODUCTHUNT until 26 Dec.One question: what's the first thing you'd let your agent build, or change, on its own?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "An older app would light up once-ui-validate-ai-code on day one, we have hex colours scattered everywhere. Can it take a baseline and only flag what's new in a diff? That's the difference between me adding it to CI this week and parking it for a rewrite."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Today's leaderboard is interesting because there is this design system for AI agent, and then there is another product called @Agentrail, which is analytics, evals, and gateway of AI agent users. Products are now shifting and gearing for AI agents from users. It seems like building for humans and agents are now important equally."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "putting \"29% cheaper than shadcn\" out there w/ all 42 apps public is brave, ppl can go check it line by line"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "The validator is the part I'd trust first — catching renamed props, hex colors and inline styles is exactly where my agent-generated UI drifts off-system. Appreciate you publishing the benchmark method and the losses too, not just the 29%. To your question: first thing I'd let it change on its own is a settings screen via the bridge, since that's low-risk but annoying to wire by hand. How strict is the bridge about refusing actions that need a person?"
+        }
+      ]
+    },
+    {
+      "id": "ph-yesterday-10",
       "date": "2026-10-03",
       "rank": 10,
       "name": "eu/jev",
@@ -129402,6 +129962,10 @@
         },
         {
           "user": "[REDACTED]",
+          "text": "I converted my nextjs project to upwind project, it worked pretty smooth, it works well with arkor’s own hosting!"
+        },
+        {
+          "user": "[REDACTED]",
           "text": "Keeping the actual next build output instead of reimplementing Next on Vite or adapting the standalone output is the interesting bet here — fewer places for behavior to quietly drift. I'd test a cached listing shell with a per-user dynamic strip first, since that's where Cache Components would either feel identical or show the seams. What does preview --check flag when a route can't run on Workers yet?"
         }
       ]
@@ -129552,68 +130116,6 @@
         ],
         "confidence": 85
       }
-    },
-    {
-      "id": "ph-today-10",
-      "date": "2026-12-19",
-      "rank": 10,
-      "name": "Ginnel",
-      "slug": "ginnel",
-      "tagline": "A taskbar, Start menu and PC keys for your Mac",
-      "description": "Ginnel adds a taskbar with a button per window, a Start menu, an Alt-Tab window switcher, Win+arrow snapping and PC-style keys to macOS. Every feature has its own switch. 14-day free trial, then $29 once for 3 Macs.",
-      "category": "Mac • Productivity • Menu Bar Apps",
-      "categoryFa": "مک • بهره‌وری • Menu Bar Apps",
-      "url": "https://www.producthunt.com/products/ginnel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/66ac628d-e7ef-47c7-b43a-5f438e7f5da8.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/fd774cd5-3b77-4f8c-8759-804665ebb7ef.png?auto=format",
-        "https://ph-files.imgix.net/5578c4a4-8df5-4ce4-a31b-5bf4a73245ac.png?auto=format",
-        "https://ph-files.imgix.net/c181a695-e80a-4cfc-adb1-a18b98e9ee14.png?auto=format",
-        "https://ph-files.imgix.net/4c22b3b2-0c02-4542-8472-e36210e80885.png?auto=format",
-        "https://ph-files.imgix.net/2a410380-d784-439e-a4d7-5253b4d9a9b2.png?auto=format",
-        "https://ph-files.imgix.net/ed92b68e-4709-48e5-808b-b0c9abb4321c.png?auto=format",
-        "https://ph-files.imgix.net/3bb11399-c236-4905-994f-e60c4b60c038.png?auto=format",
-        "https://ph-files.imgix.net/mcp-draft-media/75d8c82e-5659-43c4-84ea-c071b556eae2.jpeg?auto=format"
-      ],
-      "maker": "Naval Bhandari",
-      "makerTitle": "Maker at Onibaku",
-      "featuredAt": "2026-12-19T08:01:00Z",
-      "votes": 83,
-      "websiteUrl": "https://www.producthunt.com/r/VSO3MYTF54KTMA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hi Product Hunt. I'm Nav, and I built Ginnel because my hands never stopped expecting Windows on a Mac: Alt-Tab between windows, Win+arrows to snap, Ctrl+C, a taskbar with a button for every window.It replaces the handful of apps I used for that (a taskbar, a switcher, a window snapper, a menu-bar tidier and keyboard remapping) with one native app. Turn on only the parts you want, or pause it and your Mac is back to normal straight away.14-day trial with everything on, no card. Then $29 once for up to 3 Macs, $19 until 31 January. It needs macOS 26, and it isn't affiliated with or endorsed by Microsoft.What Windows habit do you miss most on the Mac?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "The button-per-window taskbar is the part I'd actually use — with a few editor and browser windows open, the Dock only tells me the app, not which window I want. Pairing that with Win+arrow snapping and per-app key remapping makes it feel like a coherent layer rather than three separate utilities. How does the taskbar handle windows spread across multiple Spaces or a second display — does it show everything, or just the current Space?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "This is heresy! I have so many fond memories of XP! Those sounds were just so good!Also, Windows XP SP2 was the last good version of Windows. :("
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Home and End jumping to the start and end of the line, not the top of the document. That one still catches me mid-edit. Does the remap cover those inside browser text fields too? And is macOS 26 needed because of the taskbar, or something deeper?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "muscle memory from Windows shortcuts is weirdly hard to shake on a Mac, especially alt-tabbing between windows. how does Ginnel handle full-screen Mac apps when you bring up the taskbar?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "How does the taskbar handle Spaces? With three desktops, do I get buttons only for the windows on the one I'm looking at, or for everything, with a click jumping me over to the right Space?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Alt Tab per window, easily. Cmd Tab switching apps instead of windows still trips me up after years on a Mac. Love that every feature has its own switch."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "does remapping the keys clash with terminal shortcuts or can u turn it off per app"
-        }
-      ]
     },
     {
       "id": "ph-yesterday-10",
@@ -130091,7 +130593,53 @@
           "user": "[REDACTED]",
           "text": "nothing an agent asks to delete going through until someone approves is the rule i'd want first, reads are fine but deletes on audit data wiht no review would be scarywhen an agent seals a file, does the proof show it was the agent and not me directly??? and can an admin pull a list of everything one agent touched in a given week???"
         }
-      ]
+      ],
+      "faDescription": "ROOTKey MCP با استفاده از یک سرور محلی، دستیارهای هوش مصنوعی محبوب مانند Claude، ChatGPT، GitHub Copilot و Cursor را به پلتفرم ROOTKey متصل می‌کند. شما می‌توانید با زبان ساده درخواست‌هایی مانند ایجاد گاوصندوق‌ها، افزودن و مهر و موم کردن فایل‌ها یا خواندن ردپای ممیزی را مطرح کنید تا هوش مصنوعی آن‌ها را در محیط ROOTKey اجرا کند. این ابزار دقیقاً با سطح دسترسی شما عمل می‌کند و هرگز دسترسی بیشتری از آنچه شما در اپلیکیشن دارید، نخواهد داشت. تا زمانی که یک مدیر سازمانی اجازه ندهد، عامل‌های هوش مصنوعی فقط در حالت خواندنی هستند و هرگونه تغییر، نام سازمانی که در آن عمل شده است را در تاریخچه ثبت می‌کند.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام به همه در Product Hunt، من گونکالو از ROOTKey.AI هستم. عامل‌های هوش مصنوعی می‌توانند داده‌های شما را بخوانند و بنویسند، اما بسیار کم از آن‌ها می‌توانند اثبات کنند که دقیقاً چه چیزی را لمس کرده‌اند. ROOTKey MCP دستیار هوش مصنوعی شما را به ROOTKey متصل می‌کند. شما با زبان ساده می‌پرسید - «یک گاوصندوق بساز و این قراردادها را اضافه کن» یا «چه کسی این رکورد را تغییر داد و چه زمانی؟» - و این کارها درون ROOTKey انجام می‌شود، جایی که هر فایل و رکورد با یک اثبات رمزنگاری مهر و موم شده و هر تغییر تاریخچه خود را حفظ می‌کند. چیزی که بیش از همه بر آن تأکید داشتیم کنترل بود: این ابزار به عنوان شما عمل می‌کند و هرگز دسترسی بیشتری از آنچه شما در اپلیکیشن دارید، نخواهد داشت. عامل‌ها تا زمانی که یک مدیر سازمانی دسترسی کامل را مجاز کند، فقط خواندنی هستند. گاوصندوق‌های محدود بسته می‌مانند مگر اینکه شما آن‌ها را برای چند دقیقه با یک عامل دوم تازه باز کنید. هیچ چیزی که یک عامل برای حذف درخواست کند، تا زمانی که شما آن را تأیید نکنید، انجام نمی‌شود. هر تغییر نام سازمانی که در آن عمل شده است را مشخص می‌کند. چت‌اپلیکیشن‌ها به سرور میزبانی در mcp.rootkey.ai/mcp متصل می‌شوند، بدون نیاز به چسباندن توکن. عامل‌های کدنویسی با npx -y @rootkey/mcp اجرا می‌شوند. ROOTKey بخشی از برنامه استارتاپ‌های Anthropic است. اولین چیزی که از هوش مصنوعی خود می‌خواهید با ROOTKey انجام دهد چیست؟"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "اینکه گاوصندوق‌های محدود بسته می‌مانند مگر اینکه شما آن‌ها را برای چند دقیقه با یک عامل دوم تازه باز کنید، جزئیاتی بود که توجه من را جلب کرد - این برای داده‌های حساس بسیار مناسب‌تر از یک مجوز کلی خواندن/نوشتن است. پیش‌فرض خواندنی بودن به علاوه تأیید برای حذف‌ها نیز به نظر می‌رسد نقطه شروع درستی باشد. آیا می‌توان یک عامل را فقط به یک گاوصندوق یا جدول محدود کرد، یا مجوزها در سطح سازمان مدیریت می‌شوند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "تبریک بابت راه‌اندازی! یک سرور محلی برای claude، cursor، codex و بقیه، راه تمیزی برای انجام این کار است. آیا این ابزار با عامل‌هایی که به صورت دورانی (remote) اجرا می‌شوند نیز کار می‌کند، یا فعلاً فقط روی همان ماشین؟"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "ماندن در حالت خواندنی تا زمانی که یک مدیر اجازه بیشتری بدهد، پیش‌فرضی است که من برای هر چیزی که با یک گاوصندوق سروکار دارد می‌خواهم، و نام بردن از سازمان در هر تغییر، ردپای ممیزی را قابل استفاده می‌کند. وقتی یک عامل یک فایل را مهر و موم می‌کند، آیا رکورد نشان می‌دهد که این عامل از طریق حساب من عمل کرده است، نه من به صورت مستقیم؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "قاعده‌ای که من اول از همه می‌خواهم این است که هیچ چیزی که یک عامل برای حذف درخواست کند، تا زمانی که کسی آن را تأیید نکند، انجام نشود؛ خواندن‌ها مشکلی ندارند، اما حذف روی داده‌های ممیزی بدون بررسی ترسناک خواهد بود. وقتی یک عامل یک فایل را مهر و موم می‌کند، آیا اثبات نشان می‌دهد که این عامل بوده و نه من به صورت مستقیم؟ و آیا یک مدیر می‌تواند لیستی از همه چیزهایی که یک عامل در یک هفته مشخص لمس کرده است را استخراج کند؟"
+        }
+      ],
+      "aiReview": "مسئله اصلی این است که هوش مصنوعی‌ها دسترسی نامحدود و غیرقابل ردیابی به داده‌های حساس سازمانی دارند که ریسک امنیتی بالایی ایجاد می‌کند. راه‌حل ارائه‌شده، یک لایه واسط (MCP) است که دسترسی‌ها را محدود می‌کند، عملیات را ممیزی می‌کند و با احراز هویت چندمرحله‌ای، کنترل نهایی را در دست انسان نگه می‌دارد. از نظر معماری، استفاده از سرور محلی برای ابزارهای کدنویسی و سرور میزبانی برای چت‌بات‌ها، انعطاف‌پذیری خوبی ایجاد می‌کند و استفاده از اثبات‌های رمزنگاری برای هر تغییر، اعتمادسازی فنی قوی‌ای است. مدل درآمدی احتمالاً B۲B و مبتنی بر اشتراک سازمانی خواهد بود. نقاط قوت شامل تمرکز بر «کنترل» و «شفافیت» است که دقیقاً همان چیزی است که مدیران IT می‌خواهند. نقاط ضعف می‌تواند پیچیدگی تنظیمات اولیه برای کاربران غیرفنی و وابستگی به اکوسیستم‌های خارجی (مانند Anthropic) باشد. نکته طلایی برای ایران: تمرکز بر «استقرار داخلی» (On-premise) و «استانداردهای ملی رمزنگاری» می‌تواند این محصول را برای بانک‌ها و سازمان‌های دولتی که نمی‌توانند داده‌ها را به ابرهای خارجی بفرستند، جذاب و ضروری کند.",
+      "iranEquivalent": {
+        "productName": "کلید امن (KeySecure)",
+        "description": "کلید امن یک پل ارتباطی امن بین دستیارهای هوش مصنوعی و زیرساخت‌های داده سازمانی است که با استفاده از پروتکل‌های استاندارد، دسترسی کنترل‌شده به داده‌های حساس فراهم می‌کند. این پلتفرم با اعمال اصول حداقل دسترسی و احراز هویت چندمرحله‌ای، اطمینان حاصل می‌کند که هوش مصنوعی هرگز فراتر از اختیارات کاربر عمل نکند. تمام تعاملات با ردپای رمزنگاری شده ثبت می‌شوند تا شفافیت و ممیزی کامل در سازمان‌ها تضمین شود.",
+        "marketOpportunity": "با رشد سریع استفاده از هوش مصنوعی در شرکت‌های ایرانی، نیاز به ابزارهایی که بتوانند داده‌های حساس را بدون نگرانی از نشت اطلاعات به دست AI بدهند، بسیار بالاست. این محصول می‌تواند شکاف امنیتی موجود بین ابزارهای هوش مصنوعی عمومی و نیازهای سخت‌گیرانه سازمان‌های بزرگ را پر کند.",
+        "estimatedBudget": "۳.۵ میلیارد تومان",
+        "targetAudience": "شرکت‌های فناوری اطلاعات، بانک‌ها، سازمان‌های دولتی و استارتاپ‌هایی که با داده‌های حساس مشتریان سروکار دارند و از ابزارهای هوش مصنوعی در فرآیندهای داخلی استفاده می‌کنند.",
+        "challenges": [
+          "اعتمادسازی در بازار ایران که نسبت به ابزارهای ابری و هوش مصنوعی بی‌خبری یا تردید دارد.",
+          "پیاده‌سازی زیرساخت‌های رمزنگاری سخت‌افزاری و نرم‌افزاری مطابق با استانداردهای داخلی و بین‌المللی."
+        ],
+        "monetization": [
+          "مدل اشتراک سازمانی ماهانه بر اساس تعداد کاربران و حجم داده‌های مدیریت شده.",
+          "فروش لایسنس‌های دائمی برای سازمان‌های بزرگ با نیاز به استقرار در سرورهای داخلی (On-premise)."
+        ],
+        "techStack": [
+          "Next.js",
+          "PostgreSQL",
+          "Node.js",
+          "WebAssembly"
+        ],
+        "confidence": 82
+      }
     },
     {
       "id": "ph-today-10",
@@ -130715,12 +131263,12 @@
     }
   ],
   "audit": {
-    "products": 1287,
-    "withRealComments": 1287,
-    "withPersianComments": 1184,
-    "withPersianDescription": 1184,
-    "withAiReview": 1121,
-    "withIranEquivalent": 1184,
-    "totalRealComments": 8184
+    "products": 1288,
+    "withRealComments": 1288,
+    "withPersianComments": 1193,
+    "withPersianDescription": 1193,
+    "withAiReview": 1130,
+    "withIranEquivalent": 1193,
+    "totalRealComments": 8192
   }
 }

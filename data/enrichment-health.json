@@ -1,28 +1,20 @@
 {
-  "checkedAt": "2026-12-20T01:27:22.650Z",
-  "latestDataset": "2026-12-20.json",
+  "checkedAt": "2026-12-21T01:36:55.844Z",
+  "latestDataset": "2026-12-21.json",
   "batchLimit": 10,
   "attempted": 10,
-  "succeeded": 7,
-  "failed": 3,
-  "backlogBefore": 195,
-  "backlogAfter": 193,
-  "completedProducts": 1084,
-  "missingFaDescription": 95,
-  "missingFaComments": 132,
-  "missingAiReview": 159,
-  "missingIranEquivalent": 101,
+  "succeeded": 9,
+  "failed": 1,
+  "backlogBefore": 204,
+  "backlogAfter": 195,
+  "completedProducts": 1093,
+  "missingFaDescription": 97,
+  "missingFaComments": 134,
+  "missingAiReview": 161,
+  "missingIranEquivalent": 103,
   "failures": [
     {
       "slug": "deeta",
-      "reason": "AI failed: gemini: Gemini gemini-3.6-flash: HTTP 503 | {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAI"
-    },
-    {
-      "slug": "cybedefend-open-source",
-      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your pro"
-    },
-    {
-      "slug": "toat",
       "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your pro"
     }
   ]
