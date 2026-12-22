@@ -1,21 +1,21 @@
 {
-  "checkedAt": "2026-12-21T01:36:55.844Z",
-  "latestDataset": "2026-12-21.json",
+  "checkedAt": "2026-12-22T03:35:07.723Z",
+  "latestDataset": "2026-12-22.json",
   "batchLimit": 10,
   "attempted": 10,
   "succeeded": 9,
   "failed": 1,
-  "backlogBefore": 204,
-  "backlogAfter": 195,
-  "completedProducts": 1093,
-  "missingFaDescription": 97,
-  "missingFaComments": 134,
-  "missingAiReview": 161,
-  "missingIranEquivalent": 103,
+  "backlogBefore": 206,
+  "backlogAfter": 200,
+  "completedProducts": 1099,
+  "missingFaDescription": 99,
+  "missingFaComments": 136,
+  "missingAiReview": 166,
+  "missingIranEquivalent": 105,
   "failures": [
     {
-      "slug": "deeta",
-      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your pro"
+      "slug": "sixwings",
+      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: Groq qwen/qwen3.8-27b: HTTP 400 | {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for mor"
     }
   ]
 }
