@@ -1,16 +1,33 @@
 {
-  "checkedAt": "2026-12-23T02:54:20.469Z",
-  "latestDataset": "2026-12-23.json",
+  "checkedAt": "2026-12-24T02:59:21.453Z",
+  "latestDataset": "2026-12-24.json",
   "batchLimit": 10,
   "attempted": 10,
-  "succeeded": 10,
-  "failed": 0,
-  "backlogBefore": 211,
-  "backlogAfter": 203,
-  "completedProducts": 1107,
-  "missingFaDescription": 100,
-  "missingFaComments": 137,
-  "missingAiReview": 169,
-  "missingIranEquivalent": 106,
-  "failures": []
+  "succeeded": 6,
+  "failed": 4,
+  "backlogBefore": 213,
+  "backlogAfter": 208,
+  "completedProducts": 1112,
+  "missingFaDescription": 104,
+  "missingFaComments": 141,
+  "missingAiReview": 173,
+  "missingIranEquivalent": 111,
+  "failures": [
+    {
+      "slug": "dfirst",
+      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your pro"
+    },
+    {
+      "slug": "jason-ai-2-0",
+      "reason": "AI failed: gemini: Gemini gemini-3.6-flash: HTTP 503 | {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAI"
+    },
+    {
+      "slug": "coderabbit-v2-review-harness",
+      "reason": "AI failed: gemini: Gemini gemini-3.6-flash: HTTP 503 | {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAI"
+    },
+    {
+      "slug": "arcjet-2",
+      "reason": "AI failed: gemini: Gemini gemini-3.6-flash: HTTP 503 | {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAI"
+    }
+  ]
 }
