@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "scrapedAt": "2026-12-25T00:35:30.028Z",
+  "scrapedAt": "2026-12-25T02:43:19.351Z",
   "periods": {
     "today": [
       {
@@ -27,12 +27,20 @@
         "maker": "Serafim",
         "makerTitle": "collecting shadcn/ui at 21st.dev",
         "featuredAt": "2026-12-24T08:01:00Z",
-        "votes": 212,
+        "votes": 218,
         "websiteUrl": "https://www.producthunt.com/r/PIV2M27CX4LS5Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey Product Hunt! I'm Serafim, one of the makers of 21st.Coding agents write working UI now. The trouble is that it all looks the same, because the agent knows nothing about what you like.So we rebuilt 21st around one idea: give your agent taste.Here is how it works:1. Find. Search real apps, landing pages, videos and components, by what happens on the screen.2. Save with a reason. \"Keep this calm spacing, it reads well on a phone.\" That goes into your project's Taste.3. Let your agent read it. Claude Code, Codex or Cursor recalls your Taste before it designs, and saves a new note only when you give a reason.4. Compare on a canvas. Directions sit side by side. Pin a comment on a spot and the agent answers with the next version.One command sets it up:npx -y @21st-dev/cli@latest setupStarter is free. Professional is $10 per editor a month, billed yearly.What is one design rule you keep repeating to your agent? Tell me below, it probably belongs in your Taste."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats Serafim. Saving the reason along with the reference is the part I like. What happens when two reasons pull against each other, say \"keep this calm and spacious\" from a landing page and \"fit more on screen\" from a dashboard? Does the agent work out which applies from context, or ask?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Mine's probably \"calm spacing, please\" — I keep saying it and somehow everything still comes out looking the same 😅 Love that you save it with a reason, Serafim."
           },
           {
             "user": "[REDACTED]",
@@ -53,14 +61,6 @@
           {
             "user": "[REDACTED]",
             "text": "saving a ref with the reason attached is the smart part, \"make it look like Linear\" means nothing to an agent without the whyif two people on the same project save opposite notes, like one wants dense and the other wants airy, wich one does the agent follow??? or does it ask"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "I like the idea of teaching an AI agents your design taste instead of explaining everything from scratch. That could save so much back and forth."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "can i save references straight from a figma file?"
           }
         ]
       },
@@ -85,7 +85,7 @@
         "maker": "Han Wang",
         "makerTitle": "Building Mintlify",
         "featuredAt": "2026-12-24T08:01:00Z",
-        "votes": 163,
+        "votes": 171,
         "websiteUrl": "https://www.producthunt.com/r/YU2D62TU5WUUMN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -144,7 +144,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-24T08:01:00Z",
-        "votes": 153,
+        "votes": 156,
         "websiteUrl": "https://www.producthunt.com/r/FTD4W55LH324IX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -190,7 +190,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-24T08:01:00Z",
-        "votes": 146,
+        "votes": 148,
         "websiteUrl": "https://www.producthunt.com/r/DI2R5CRRQVNSXD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -232,12 +232,16 @@
         "maker": "Anish Kr Singh",
         "makerTitle": "maker of Fastdive, fast and with taste!",
         "featuredAt": "2026-12-24T08:01:00Z",
-        "votes": 106,
+        "votes": 107,
         "websiteUrl": "https://www.producthunt.com/r/I4HHLUJXCJW7O4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey Product Hunt, I'm Anish, and I made Fastdive at Velofy.I wanted to talk to my Mac and watch it do the thing, like OpenAI's Skydive, but on the Claude Code I already pay for, and with source anyone can read. So that's Fastdive: a little orange pointer that is always listening. You say \"set the name to Mila Joshi, choose the large plan and save it\", and it goes and does that, in the app you're looking at.It asks first. Sending, paying and deleting wait for your click, and Escape stops it at once.It explains by drawing. Ask how a chart works and it circles, sketches and writes right on top of it.It talks back like a person. It has one natural voice for 31 languages, which runs on the Mac itself, free and without a key.At your Mac, your voice stays there. It becomes text on the Mac. The model you chose gets that text and a picture of your screen, when you ask for something.It's free. You bring Claude Code, or a Claude, Google or OpenAI key.You can also host Fastdive on iMessage and FaceTime at chert.dev. That puts it on a phone line, so you can text or FaceTime your Mac while you're out: \"send Paul the San Francisco quotes\", and it texts you back for a yes before it sends. Chert is a separate paid service, and I work there as a founding engineer.What to know before you try it: it needs macOS 26 on Apple silicon, and Apple hasn't notarised it yet. That's why you install it with one line in Terminal or with Homebrew. The script is short and you can read it first.I'd love to hear what you asked it to do, and where it got things wrong. That helps me most."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats Anish. Letting fixed rules overrule the model, as you described to Taha, seems like the right call. What about afterwards: can I see a list of what it clicked and typed? When something goes wrong that's the first thing I'd look for, especially if I'd asked from my phone and wasn't watching."
           },
           {
             "user": "[REDACTED]",
@@ -265,6 +269,52 @@
         "id": "ph-today-6",
         "date": "2026-12-24",
         "rank": 6,
+        "name": "ChatGPT Dot for Meetings",
+        "slug": "chatgpt-dot-for-meetings",
+        "tagline": "An AI meeting assistant that acts on your next steps",
+        "description": "ChatGPT Dot for Meetings transcribes meetings, answers your questions privately and helps turn conversations into action. It captures meeting notes, identifies action items and proactively prepares follow-up work. Your dot uses your computer's audio without joining the call as a participant and saves meeting notes in ChatGPT Space.",
+        "category": "Notes • Meetings • Artificial Intelligence",
+        "categoryFa": "یادداشت • Meetings • هوش مصنوعی",
+        "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/f904aec8-e324-4aed-ae3b-ff68795ce44f.png?auto=format",
+        "screenshots": [
+          "https://ph-files.imgix.net/e7513529-9b2a-45f2-86a3-220309e16863.jpeg?auto=format",
+          "https://ph-files.imgix.net/4f1e948b-1d30-453b-988c-2155a1077d6e.jpeg?auto=format",
+          "https://ph-files.imgix.net/8f4b8848-139f-4535-a33c-ecffc5051688.jpeg?auto=format",
+          "https://ph-files.imgix.net/a6b91b38-7d9a-4033-911d-6e540d28fcb5.png?auto=format"
+        ],
+        "maker": "",
+        "makerTitle": "",
+        "featuredAt": "2026-12-24T08:01:00Z",
+        "votes": 102,
+        "websiteUrl": "https://www.producthunt.com/r/ZU5BKLD22ZDXMI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "Hey Product Hunt 👋Excited to hunt ChatGPT Dot for Meetings by OpenAI!Most AI meeting assistants simply take notes. ChatGPT Dot goes a step further by turning conversations into action.→ Live meeting transcription→ Ask questions privately during meetings→ Automatic meeting notes and action items→ Proactive follow-up tasks→ No additional meeting bot joining the callWhat I find particularly interesting is the shift from passive note-taking to proactive AI assistance.Huge credit to the entire OpenAI Dots team for building this!I'm independently hunting this release and would love to hear what the community thinks.Could this replace your current AI meeting assistant?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The private in-meeting questions are the interesting bit to me — being able to check context without derailing the call. On the proactive follow-ups: how does Dot tell a firm commitment from a tentative idea we were just exploring? Can you review and edit the action items before it starts preparing tasks, or does it act first and let you undo?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Haven't bought it yet, just going off what a few people in my circle have shared so far—they seem to love the no-bot approach. For anyone actually using it daily, how good is it at handling the follow-up work? Most note-takers just dump a summary and leave me with 15 minutes of cleanup anyway.🌚💀"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Using my computer's audio instead of sending a meeting bot into the call is what would actually get me to try this, since half of my calls have outside guests who notice a bot joining. When it prepares follow-up tasks from the action items, does it need access to my email and calendar to draft the messages, or does it only list the tasks in ChatGPT?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "No bot in the call is nicer for the person using it, but it also means the other side doesn't see they're being transcribed. A lot of my calls at Eden AI are with European teams, and some would expect to be told first. Does Dot have a simple way to let participants know, like a line it can drop in the chat when it starts? That would make it much easier to use on client calls."
+          }
+        ]
+      },
+      {
+        "id": "ph-today-8",
+        "date": "2026-12-24",
+        "rank": 8,
         "name": "OpenSurgery",
         "slug": "opensurgery",
         "tagline": "Take over a simulated gallbladder operation in your browser",
@@ -321,7 +371,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-24T08:01:00Z",
-        "votes": 99,
+        "votes": 100,
         "websiteUrl": "https://www.producthunt.com/r/JB7OZXAZIZZKV4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -335,48 +385,6 @@
           {
             "user": "[REDACTED]",
             "text": "1.5 cents of compute for 20 minutes is a nice number, and it makes the other line in Nico's post the interesting one: the model is billed separately. With several agents running in parallel, that's where the real bill is. At Eden AI we see teams put a budget per agent on the model side for exactly this reason. Would be great if a preview showed both, environment cost and tokens used, next to the diff before I approve."
-          }
-        ]
-      },
-      {
-        "id": "ph-today-8",
-        "date": "2026-12-24",
-        "rank": 8,
-        "name": "ChatGPT Dot for Meetings",
-        "slug": "chatgpt-dot-for-meetings",
-        "tagline": "An AI meeting assistant that acts on your next steps",
-        "description": "ChatGPT Dot for Meetings transcribes meetings, answers your questions privately and helps turn conversations into action. It captures meeting notes, identifies action items and proactively prepares follow-up work. Your dot uses your computer's audio without joining the call as a participant and saves meeting notes in ChatGPT Space.",
-        "category": "Notes • Meetings • Artificial Intelligence",
-        "categoryFa": "یادداشت • Meetings • هوش مصنوعی",
-        "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/f904aec8-e324-4aed-ae3b-ff68795ce44f.png?auto=format",
-        "screenshots": [
-          "https://ph-files.imgix.net/e7513529-9b2a-45f2-86a3-220309e16863.jpeg?auto=format",
-          "https://ph-files.imgix.net/4f1e948b-1d30-453b-988c-2155a1077d6e.jpeg?auto=format",
-          "https://ph-files.imgix.net/8f4b8848-139f-4535-a33c-ecffc5051688.jpeg?auto=format",
-          "https://ph-files.imgix.net/a6b91b38-7d9a-4033-911d-6e540d28fcb5.png?auto=format"
-        ],
-        "maker": "",
-        "makerTitle": "",
-        "featuredAt": "2026-12-24T08:01:00Z",
-        "votes": 99,
-        "websiteUrl": "https://www.producthunt.com/r/ZU5BKLD22ZDXMI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "comments": [
-          {
-            "user": "[REDACTED]",
-            "text": "Hey Product Hunt 👋Excited to hunt ChatGPT Dot for Meetings by OpenAI!Most AI meeting assistants simply take notes. ChatGPT Dot goes a step further by turning conversations into action.→ Live meeting transcription→ Ask questions privately during meetings→ Automatic meeting notes and action items→ Proactive follow-up tasks→ No additional meeting bot joining the callWhat I find particularly interesting is the shift from passive note-taking to proactive AI assistance.Huge credit to the entire OpenAI Dots team for building this!I'm independently hunting this release and would love to hear what the community thinks.Could this replace your current AI meeting assistant?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Haven't bought it yet, just going off what a few people in my circle have shared so far—they seem to love the no-bot approach. For anyone actually using it daily, how good is it at handling the follow-up work? Most note-takers just dump a summary and leave me with 15 minutes of cleanup anyway.🌚💀"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Using my computer's audio instead of sending a meeting bot into the call is what would actually get me to try this, since half of my calls have outside guests who notice a bot joining. When it prepares follow-up tasks from the action items, does it need access to my email and calendar to draft the messages, or does it only list the tasks in ChatGPT?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "No bot in the call is nicer for the person using it, but it also means the other side doesn't see they're being transcribed. A lot of my calls at Eden AI are with European teams, and some would expect to be told first. Does Dot have a simple way to let participants know, like a line it can drop in the chat when it starts? That would make it much easier to use on client calls."
           }
         ]
       },
@@ -420,30 +428,56 @@
         "id": "ph-today-10",
         "date": "2026-12-24",
         "rank": 10,
-        "name": "Flights by The Weather Channel",
-        "slug": "flights-by-the-weather-channel",
-        "tagline": "Know why your flight is late, not only that it is",
-        "description": "Flights pairs live flight status with the forecasts airline dispatchers plan with. See your Delay Risk with each cause listed, turbulence on your route, de-icing risk and when to leave for the airport. On iPhone, Android and web. Premium free for a limited time.",
-        "category": "Weather • Travel • Maps",
-        "categoryFa": "Weather • سفر • Maps",
-        "url": "https://www.producthunt.com/products/flights-by-the-weather-channel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/d9bb165f-7dd7-4249-9adf-9bbabc3db10b.svg?auto=format",
+        "name": "PlainReq",
+        "slug": "plainreq",
+        "tagline": "Local Git-native .http API client for VS Code & Cursor",
+        "description": "PlainReq is a 100% local, Git-nativehttp API client extension for VS Code, Cursor, Windsurf, VSCodium, and code-server. Store requests as plain-texthttp files inplainreq/, keep secret variables in OS SecretStorage, and import Thunder Client v1.2 or Postman v2.0/v2.1 JSON collections in one click. Free core with unlimited local requests; optional Pro is $29 one-time.",
+        "category": "API • Software Engineering • Developer Tools",
+        "categoryFa": "API • Software Engineering • ابزار توسعه‌دهندگان",
+        "url": "https://www.producthunt.com/products/plainreq?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/dd22d436-cfc7-46c0-8c05-0f6b1372b791.png?auto=format",
         "screenshots": [
-          "https://ph-files.imgix.net/40d33630-df26-44cd-93d9-4bc49c3cdfc2.png?auto=format",
-          "https://ph-files.imgix.net/495bafa1-57d5-43ad-958f-d5c85a0887af.png?auto=format",
-          "https://ph-files.imgix.net/3aebaf16-02e7-4562-8383-7998dbf22609.png?auto=format",
-          "https://ph-files.imgix.net/30fc511d-d5a3-4644-8acf-d98cbb369fc6.png?auto=format",
-          "https://ph-files.imgix.net/118b8023-9de4-4445-a423-78529cbde5fc.jpeg?auto=format"
+          "https://ph-files.imgix.net/16322820-b2a0-454a-a6cd-8aa6c784744f.png?auto=format",
+          "https://ph-files.imgix.net/5b9f9882-e142-4e5f-b086-19eadbeaefd7.png?auto=format",
+          "https://ph-files.imgix.net/57234f52-fe7d-4244-a6d7-eda85fbd56b3.png?auto=format"
         ],
-        "maker": "Nicholas Brazil",
-        "makerTitle": "Director of Product Design",
+        "maker": "Suhwan Kim",
+        "makerTitle": "Building SourceControl Studio",
         "featuredAt": "2026-12-24T08:01:00Z",
-        "votes": 86,
-        "websiteUrl": "https://www.producthunt.com/r/A3SRTNJZEUWZQD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "votes": 87,
+        "websiteUrl": "https://www.producthunt.com/r/EV7SJVH2BICQKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
-            "text": "Hi everyone, I'm Nick, and I work on Flights by The Weather Channel.Most flight trackers tell you that your flight is late. We wanted to tell you why. Airline dispatchers and ground crews already use our forecasts and data to decide when to de-ice, how to fly around turbulence and when to slow arrivals, so we put those same forecasts next to your flight.For any flight you track you get a Delay Risk rating with each cause listed, the turbulence and storms along your route at cruising altitude, where your inbound plane is, and a time to leave for the airport that counts back from your departure. Much of these insights and data are available up to 72 hours ahead of a flight departure.It's on iPhone, Android and the web. You can track your first flight without an account, and Premium is free for a limited time.It's still new, so I'd really like to hear what's confusing, what's missing and what you'd want to see before your next trip. I'll be around in the comments."
+            "text": "Hi Product Hunt! PlainReq (claspware.plainreq) is a local, Git-native API client extension from Claspware, now live on both the VS Code Marketplace and Open VSX Registry.What is included in Free (forever, no account, zero telemetry):• Unlimited local HTTP and GraphQL requests stored as plain-text .http files in .plainreq/collections/ plus plainreq.env.json for clean PR diffs.• Works natively in VS Code, Cursor, Windsurf, VSCodium, and code-server.• Multi-environment {{var}} interpolation, OS SecretStorage isolation for secret keys, and masked cURL copy.• 1-click local import for Thunder Client v1.2 (including legacy colName and orphaned IDs) and Postman Collection v2.0/v2.1 JSON files.• Response viewer with pretty JSON, raw view, headers, timing, and a 5 MB preview cap.What is in Pro ($29 one-time on Gumroad, no subscription):• AES-256-GCM encrypted shared environments (plainreq.env.enc.json) for Git-based team sharing.• Structural JSON and header response diff with local snapshots.• Batch collection runner (JSON/Markdown reports) and local CLI runner (plainreq-cli).• License checks hit api.gumroad.com at most every 24 hours, with a 14-day offline grace period.PlainReq is an independent product and is not affiliated with Microsoft, Postman, or Thunder Client.We'd love feedback on .http syntax edge cases or collection import quirks you run into!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "does the agent working in Cursor see the secret values, or do they stay in the OS store where it can't read them? that's the part I'd want before putting real keys in it."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Requests living as plain .http files next to the code is the part that clicks for me — they're reviewable in a PR and an agent can read and edit them without a separate workspace to sync. The $secret markers are a neat touch too. How do you handle an agent picking an environment, so it doesn't accidentally run a request against prod when I meant staging?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "can my agent run these .http files from the terminal?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "the one-click Postman and Thunder Client import is a useful addition. switching tools becomes much less painful when existing collections can move over without starting from scratch."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Hey @sourcecontrolstudio congrats on launch :) Lovely product. Keeping requests as plain .http files in the repo is such a simple idea, they just get reviewed like any other code. And $29 one time instead of one more subscription, loved that. Best wishes ahead 😄"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Keeping requests as plain .http files in the repo with secrets held in the OS SecretStorage is exactly what I want in an API client, since then the whole team can review endpoint changes in a pull request instead of asking who has the collection. The one click import from Postman is a nice way in; does it bring over environment variables as well, or only the requests?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the launch. Keeping requests as plain .http files in the repo is what got my attention. I am tired of exporting Postman JSON just to get a diff someone can actually review.Since you asked for edge cases: I build small PDF and file tools, so half my requests are multipart uploads and a lot of the responses are binary. Two questions:1. Does PlainReq support the \"< ./fixtures/sample.pdf\" file include inside a multipart body, with the path resolved relative to the .http file? That is what keeps fixture files portable across machines and CI.2. For an application/pdf response, what does the viewer show past the 5 MB preview cap? Being able to write the body straight to disk (JetBrains uses \">> ./out.pdf\") would let me compare output files between runs.Keeping secrets in OS SecretStorage and only committing the marker is a smart call, by the way."
           }
         ]
       }
@@ -530,7 +564,7 @@
         "maker": "Arthur Mensch",
         "makerTitle": "Co-founder and CEO @Mistral AI. ",
         "featuredAt": "2026-12-23T08:01:00Z",
-        "votes": 256,
+        "votes": 257,
         "websiteUrl": "https://www.producthunt.com/r/NH72Y3JJNMJAMS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -633,7 +667,7 @@
         "maker": "Mike Krieger",
         "makerTitle": "Instagram co-founder & former CTO",
         "featuredAt": "2026-12-23T08:01:00Z",
-        "votes": 166,
+        "votes": 167,
         "websiteUrl": "https://www.producthunt.com/r/RAGX3WEZ5SXMJ5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1602,12 +1636,16 @@
         "maker": "Sam Park",
         "makerTitle": "Co-founder, Freebuff",
         "featuredAt": "2026-12-08T08:01:00Z",
-        "votes": 713,
+        "votes": 715,
         "websiteUrl": "https://www.producthunt.com/r/RD6EF55BQSF572?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey Product Hunt, Sam from the Freebuff team!Today we are launching Buffy, the free personal assistant built into Freebuff. Buffy books tables, shops (you approve every payment), runs tasks on a schedule, works across Gmail, Calendar, Slack, Notion and thousands of other apps, and pings you proactively when something needs you. Because Buffy lives inside Freebuff, he can delegate complex tasks for you. He starts the chats (using our own completely free Freebuff coding agent, or your own Claude Code or Codex), watches them, answers their questions where he can, and messages you when they land. Buffy also handles the rest of your life: he books a table, orders a gift once you approve the payment, sends you important updates from your email/calendar every morning, and more. He connects to Gmail, Calendar, Slack, Notion, Linear and thousands more.You might be wondering what the differences between Buffy and other personal agents like Grok Bot or Muse are. For one - we're completely free and unlimited, powered by non-intrusive ads! Yes there is no catch, it really is free! Two - Buffy is a lot more powerful and seamless to use. We've built all the complicated tooling for you for doing things like shopping and even booking reservations in a single click. Best of all, Buffy is built right into Freebuff - this means it can go beyond light personal tasks and build using our powerful coding harness or even your own Claude Code, Antigravity, or Codex subs!We also have an extremely polished mobile and desktop app experience. Enjoy Buffy and we're happy to answer any questions down below!Try Buffy here!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "It's really good and very dependable, and the best part, it's free."
           },
           {
             "user": "[REDACTED]",
@@ -1632,10 +1670,6 @@
           {
             "user": "[REDACTED]",
             "text": "I'm really enjoying everything offered by Freebuff so far!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "I've been pleasantly surprised by how competent Buffy (and FreeBuff in general are). One example project I've been working on with success is breathing life into an old gaming laptop. Also the predicted prompts are often devastatingly close to what I was going to prompt next so I just need to double tap and move on."
           }
         ]
       },
