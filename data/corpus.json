@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:27:04.943Z",
+  "generatedAt": "2026-12-26T02:37:40.888Z",
   "sourceFiles": 128,
   "products": [
     {
@@ -18058,7 +18058,66 @@
           "user": "[REDACTED]",
           "text": "my store sells in france, belgium and switzerland, so two currencies. can one template switch the price format per country, or is it one feed per market?"
         }
-      ]
+      ],
+      "faDescription": "ویرایشگر خلاقانه G-MOS فرایند تولید محتوای تبلیغاتی برنددار را برای تمام کاتالوگ‌های محصول به صورت خودکار درمی‌آورد. شما می‌توانید از فیلدهای فید محصول در طراحی‌های خود استفاده کنید، تخفیف‌ها را به طور خودکار محاسبه نمایید و برای زمان نمایش بنرها یا سایر عناصر قواعد مشخصی تعیین کنید. همچنین امکان اختصاص طرح‌های مختلف به گروه‌های محصولات و به‌روزرسانی خودکار بنرها هم‌زمان با تغییر داده‌های فید وجود دارد. در نهایت، می‌توانید فیدهای غنی‌شده محصولات را برای کمپین‌های تبلیغاتی در متا، پینترست، تیک‌تاک، اسنپ‌چت، ردیت، بازاریابی ایمیلی و سایر پلتفرم‌ها خروجی بگیرید.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام به تیم سازنده! ویرایشگر از کجا متوجه می‌شود که چه قیمتی را باید روی تصویر هر محصول قرار دهد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "سلام. آیا این ابزار بیشتر برای کسب‌وکارهای فروشگاهی با کاتالوگ‌های بزرگ مفید است یا خرده‌فروشان کوچک‌تر هم می‌توانند از آن بهره ببرند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "واقعاً شایسته رتبه اول بود! 🥇 بنرهای تبلیغاتی که هم‌زمان با فید به‌روزرسانی می‌شوند به معنای پایان بنرهای با قیمت قدیمی است. این ابزار برای فروشگاه‌های شاپیفای فوق‌العاده است."
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "آیا می‌توانیم قالب‌ها و نشان‌های تخفیف را مطابق با راهنمای هویت بصری برندمان سفارشی‌سازی کنیم؟ این قابلیت برای تیم‌هایی که چند محصول مختلف را مدیریت می‌کنند بسیار کاربردی خواهد بود."
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "انتشار محصول جدید را تبریک می‌گویم! نشان حراجی که پس از پایان تخفیف خودبه‌خود ناپدید می‌شود بخش مورد علاقه من است. نصف فروشگاه‌های کوچکی که در هند با آن‌ها صحبت می‌کنم فراموش می‌کنند برچسب حراج را هفته‌ها از روی پست‌هایشان بردارند! 😅 آیا قیمت‌گذاری برای فروشگاهی با ۵۰ تا ۱۰۰ محصول مناسب است یا بیشتر برای کاتالوگ‌های بزرگ ساخته شده؟"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "این ابزار می‌تواند زمان زیادی را برای آژانس‌های تبلیغاتی صرفه‌جویی کند. به طور متوسط چقدر زمان تولید بنرهای تبلیغاتی را کاهش می‌دهد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "تبریک برای انتشار محصول! این ابزار چگونه چیدمان‌ها را برای کانال‌های تبلیغاتی مختلف تطبیق می‌دهد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "فروشگاه من در فرانسه، بلژیک و سوئیس فروش دارد، یعنی دو ارز مختلف. آیا یک قالب می‌تواند فرمت قیمت را بر اساس کشور تغییر دهد یا برای هر بازار به یک فید جداگانه نیاز است؟"
+        }
+      ],
+      "aiReview": "**مسئله و راه‌حل:** فروشگاه‌های اینترنتی و آژانس‌های تبلیغاتی هنگام اجرای کمپین‌های با تنوع بالای محصول، زمان و هزینه هنگفتی را صرف طراحی دستی بنرها و تغییر قیمت‌ها می‌کنند؛ پلتفرم G-MOS با اتصال مستقیم به فید کاتالوگ محصولات، ساخت بنرهای تبلیغاتی پویا و به‌روزرسانی اتوماتیک قیمت‌ها و نشان‌های تخفیف را خودکار می‌سازد.\n\n**معماری و تکنولوژی:** این سرویس از موتورهای رندر پویای تصویر، سیستم‌های تعیین قواعد (Rule-based engine) برای اعمال هوشمند عناصر گرافیکی و خروجی‌سازهای استاندارد جهت یکپارچه‌سازی با پلتفرم‌های بزرگ تبلیغاتی بهره می‌برد.\n\n**مدل درآمدی:** مدل اشتراک نرم‌افزاری (SaaS) بر اساس تعداد محصولات موجود در فید و حجم خروجی بنرها برای پلتفرم‌های مختلف یا تعداد برندهای آژانس‌ها.\n\n**نقاط قوت:** جلوگیری از نمایش تبلیغات با قیمت منقضی‌شده، کاهش چشمگیر زمان تولید محتوا برای آژانس‌ها، قابلیت شخصی‌سازی بر اساس هویت بصری برند و پشتیبانی از پلتفرم‌های متنوع.\n\n**نقاط ضعف:** وابستگی شدید به ساختار درست فید محصولات فروشگاه‌ها، احتمال پیچیدگی مدل قیمت‌گذاری برای فروشگاه‌های بسیار کوچک و چالش‌های پردازشی سرور در رندر هم‌زمان هزاران تصویر.\n\n**نکته طلایی برای ایران:** اتصال این پلتفرم به فروشگاه‌سازهای محبوب ایرانی (مانند ووکامرس، سازیتو، پورتال) و ارائه خروجی بهینه‌شده برای پلتفرم‌های تبلیغات کلیکی داخلی (یکتانت، تپسل و صباویژن) می‌تواند این ابزار را به دستیار اصلی آژانس‌های تبلیغاتی در ایران تبدیل کند.",
+      "iranEquivalent": {
+        "productName": "پیکسل‌فید (سازنده پویا بنرهای فروشگاهی)",
+        "description": "بومی‌سازی اتوماسیون ساخت بنرهای تبلیغاتی بر اساس فید محصولات برای فروشگاه‌های اینترنتی ایرانی طراحی می‌شود. این پلتفرم با اتصال مستقیم به سیستم‌های فروشگاهی نظیر وردپرس، پورتال و سازیتو، بنرهای تخفیف و تبلیغاتی پویایی تولید می‌کند که هم‌زمان با تغییر قیمت یا موجودی به‌روزرسانی می‌شوند. هدف اصلی آن کاهش هزینه و زمان تیم‌های مارکتینگ در اجرای کمپین‌های تبلیغاتی است.",
+        "marketOpportunity": "فروشگاه‌های اینترنتی متعدد در ایران و آژانس‌های دیجیتال مارکتینگ به دلیل نبود ابزار اتوماتیک سفارشی‌سازی بنر، هزینه‌های سنگینی بابت طراحی دستی می‌پردازند. ایجاد ابزاری که فید محصولات را به بنرهای جذاب برای شبکه شبکه‌های اجتماعی و پلتفرم‌های تبلیغات کلیکی تبدیل کند شانس بالایی برای جذب مشتری دارد.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "فروشگاه‌های اینترنتی، آژانس‌های دیجیتال مارکتینگ، فعالان حوزه ای‌کامرس و ادمین‌های مارکت‌پلیس‌ها",
+        "challenges": [
+          "عدم یکپارچگی و استاندارد مشخص در فید محصولات فروشگاه‌سازهای ایرانی",
+          "محدودیت‌های فنی در اتصال مستقیم API به برخی پلتفرم‌های تبلیغاتی داخلی"
+        ],
+        "monetization": [
+          "فروش اشتراک ماهانه و سالانه بر اساس تعداد محصولات کاتالوگ",
+          "پلن ویژه آژانس‌ها بر اساس تعداد بنر رندرشده و برندهای تحت مدیریت"
+        ],
+        "techStack": [
+          "Next.js",
+          "Node.js",
+          "PostgreSQL",
+          "Canvas API",
+          "Redis"
+        ],
+        "confidence": 80
+      }
     },
     {
       "id": "ph-week-2",
@@ -22456,7 +22515,68 @@
           "user": "[REDACTED]",
           "text": "Can two AI agents collaborate during the same meeting?"
         }
-      ]
+      ],
+      "faDescription": "این پلتفرم امکان ساخت ایجنت‌های هوش مصنوعی را فراهم می‌کند که می‌توانند صحبت کنند، ببینند، بشنوند و به طور همزمان با شما کار کنند. شما می‌توانید برای هر ایجنت وظیفه‌ای مشخص، صدایی مجزا و دسترسی به ابزارهای کاری تیم را تعیین کرده و سپس آن را به جلسات بعدی خود دعوت کنید. این دستیاران هوشمند قادرند آمارهای مورد نیاز را استخراج کنند، خلاصه‌نامه‌ها را نگارش نمایند و پیگیری وظایف را بر عهده بگیرند. با استفاده از این ابزار، تعاملات جلسات آنلاین بسیار سریع‌تر و پربازده‌تر خواهد شد.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام پروداکت هانت! من کلی هستم، یکی از سازندگان Kea 👋 طی چند سال گذشته، هوش مصنوعی در یک جعبه متنی محبوس شده بود. تصور کنید فردی را استخدام کنید اما هرگز اجازه ندهید وارد جلسات شود. یک همکار واقعی باید در جلسه حاضر شود، حرف‌های همه را بشنود، به صفحه نمایش یکسانی نگاه کند و وقتی مطلبی برای اضافه کردن دارد صحبت کند. این همان چیزی است که می‌توانید با Kea بسازید: همکاران هوش مصنوعی که به تماس‌های شما می‌پیوندند و هرکدام وظیفه، صدا و ابزارهای خاص خود را دارند. می‌توانید یکی بسازید تا: وقتی کسی می‌پرسد چرا آمار ثبت‌نام جهش داشته، اعداد را استخراج کند؛ در حالی که هنوز در حال توافق روی طرح اولیه هستید، سند انتشار را بنویسد؛ و بعد از قطع تماس، پیگیری‌ها را در اسلک، گیت‌هاب و ایمیل دنبال کند. آن‌ها هنگام صحبت کردن گوش می‌دهند، بنابراین می‌توانید وسط حرفشان بپرید یا نظر خود را تغییر دهید. همچنین می‌توانند بدون ترک گفتگو در داده‌ها کاوش کنند، کاری که هیچ کارآموزی نمی‌تواند انجام دهد. ما معتقدیم یک تیم سه نفره باید بتواند مانند یک تیم بیست نفره کار کند. Kea امروز در گوگل میت کار می‌کند و ساخت اولین ایجنت در joinkea.com رایگان است. اگر فردا می‌توانستید یک همکار هوش مصنوعی اضافه کنید، چه وظیفه‌ای به آن می‌دادید؟"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "آیا Kea به طور خودکار و خودش صحبت می‌کند یا فقط زمانی که کسی از آن سؤالی بپرسد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "سرعت آن چقدر است؟ مثلاً اگر بپرسم 'دیگو در جلسه روز دوشنبه درباره مشتری جدید چه گفت'، چقدر طول می‌کشد تا پاسخ دهد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "اگر تماس روی گوگل میت نباشد، آیا باز هم می‌تواند وارد جلسه شود؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "بخش پیگیری نظر من را جلب کرد. نصف جلسات ما با 'یک نفر خلاصه را می‌فرستد' تمام می‌شود و هیچ‌کس این کار را نمی‌کند! اما فضولم بدانم چگونه تصمیم می‌گیرد چه زمانی صحبت کند؛ آیا منتظر مکث می‌ماند یا فقط وقتی نامش را صدا بزنید حرف می‌زند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "تبریک برای عرضه، کلی و نیل! دیدم فعلاً فقط برای گوگل میت است، آیا برنامه‌ای برای زوم دارید؟ اکثر تماس‌های مشتریان ما آنجا برگزار می‌شود و این موضوع مانعی برای ماست. همچنین وقتی بعد از جلسه در اسلک یا گیت‌هاب پست می‌گذارد، آیا ابتدا از کسی تاییدیه می‌گیرد یا مستقیماً می‌فرستد؟ می‌خواهم بدانم قبل از اقدام مستقل چقدر کنترل داریم."
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "محصول کاربردی است، تبریک برای عرضه! چگونه قصد دارید با آنتروپیک و دیگرانی که ابزارهای مشابهی عرضه می‌کنند رقابت کنید؟"
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "آیا دو ایجنت هوش مصنوعی می‌توانند در طول یک جلسه با یکدیگر همکاری کنند؟"
+        }
+      ],
+      "aiReview": "مسئله و راه‌حل: چالش اصلی ایجنت‌های هوش مصنوعی فعلی محبوس بودن در کادرهای متنی و عدم حضور فعال در جلسات تعاملی است. Kea با ارائه ایجنت‌های چندوجهی (Multimodal) که به تماس‌های تصویری می‌پیوندند، داده‌ها را لحظه‌ای استخراج کرده، صورت‌جلسه می‌نویسند و پیگیری‌ها را در ابزارهایی مانند اسلک و گیت‌هاب خودکار می‌کنند.\nمعماری و تکنولوژی: سیستم بر پایه ارتباطات کم‌تاخیر WebRTC، مدل‌های هوش مصنوعی دیداری-شنیداری همزمان، مکانیسم قطعی صحبت (Interruptibility) هنگام قطع کلام توسط کاربر و ادغام عمیق با API ابزارهای مدیریت کار استوار است.\nمدل درآمدی: مدل Freemium شامل یک ایجنت رایگان برای تست و سپس فروش اشتراک بر اساس تعداد ایجنت، ساعات جلسه و میزان فراخوانی ابزارها.\nنقاط قوت: تعامل طبیعی صوتی، امکان قطعی کلام توسط انسان، مشاهده همزمان تصویر صفحه و اقدام مستقیم پس از جلسه.\nنقاط ضعف: محدودیت فعلی پلتفرم فقط به Google Meet، ابهامات مربوط به سطح دسترسی و تاییدیه انسانی پیش از ارسال پیام یا کد، و رقابت سنگین با غول‌های تکنولوژی.\nنکته طلایی برای ایران: بومی‌سازی این سرویس با تمرکز بر تبدیل دقیق گفتار فارسی به متن (STT) و اتصال آن به پیام‌رسان‌های بومی (مانند بله و ایتا) و ابزارهای مدیریت پروژه ایرانی، می‌تواند بازار بکر شرکت‌های سازمانی و تیم‌های استارتاپی کشور را تصاحب کند.",
+      "iranEquivalent": {
+        "productName": "جلسه‌یار هوشمند (JalaseYar)",
+        "description": "جلسه‌یار یک دستیار هوشمند مبتنی بر ایجنت‌های صوتی و تصویری برای جلسات آنلاین پلتفرم‌های بومی و بین‌المللی است. این سیستم با اتصال به ابزارهای سازمانی و مدیریت پروژه، خلاصه‌سازی و پیگیری مصوبات جلسه را اتوماتیک می‌کند. هدف اصلی محصول افزایش بهره‌وری تیم‌های کوچک است تا بتوانند خروجی یک تیم بزرگ را ارائه دهند.",
+        "marketOpportunity": "با توجه به رشد روزافزون جلسات آنلاین در کسب‌وکارهای ایرانی و چالش همیشگی در پیگیری مصوبات، نیاز مبرمی به ایجنت‌های هوشمند تعاملی احساس می‌شود. این محصول می‌تواند به‌سرعت بازار آژانس‌ها، شرکت‌های نرم‌افزاری و تیم‌های ریموت ایرانی را جذب کند.",
+        "estimatedBudget": "۳ تا ۵ میلیارد تومان",
+        "targetAudience": "شرکت‌های فناوری، آژانس‌های دیجیتال مارکتینگ، مدیران پروژه و تیم‌های دورکار در ایران",
+        "challenges": [
+          "تأخیر (Latency) در پردازش همزمان صوت و تصویر فارسی و چالش‌های پردازش گفتار به متن (STT)",
+          "عدم دسترسی ساده به API برخی پلتفرم‌های بومی برگزاری ویدیوکنفرانس"
+        ],
+        "monetization": [
+          "فروش اشتراک ماهانه سازمانی بر اساس تعداد ایجنت فعال و ساعات حضور در جلسات",
+          "دریافت هزینه به ازای اتصال ایجنت‌ها به ابزارهای اتوماسیون اختصاصی کسب‌وکارها"
+        ],
+        "techStack": [
+          "Next.js",
+          "PostgreSQL",
+          "Node.js",
+          "WebRTC",
+          "Python",
+          "Whisper (Persian STT)",
+          "LLMs (Claude / GPT-۴o API)"
+        ],
+        "confidence": 85
+      }
     },
     {
       "id": "ph-week-9",
@@ -46091,7 +46211,68 @@
           "user": "[REDACTED]",
           "text": "Strong work on this one! I have been using the beta version for a while and the notetaker is fantastic. I was already a huge fan of the scribe functionality but adding the notetaker has made this app indispensable in my work day. Easy to export notes to claude/obsidian. Love this!!"
         }
-      ]
+      ],
+      "faDescription": "نرم‌افزار ویلو جلسات آنلاین شما را بدون نیاز به ورود هیچ‌گونه بات یا افزونه مزاحمی ضبط و ثبت می‌کند و متن کامل مکالمات، خلاصه جلسه و فهرست اقدامات لازم را در اختیارتان قرار می‌دهد. شما می‌توانید درباره بخش‌هایی از جلسه که از دست داده‌اید سوال بپرسید، یادداشت‌ها را در پوشه‌های گروهی با همکاران به اشتراک بگذارید یا از طریق پروتکل MCP آن‌ها را به هوش مصنوعی‌هایی مانند Claude، ChatGPT و Codex متصل کنید. همچنین هنگام پیگیری کارها، دستیار هوشمند Scribe با استفاده از یادداشت‌های جلسه، ایمیلی دقیقاً منطبق بر لحن شخصی شما پیش‌نویس می‌کند. این ابزار فرایند مدیریت دانش و پیگیری تصمیمات مدیریتی را به شدت تسهیل می‌کند.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام به همگی! شارات هستم از تیم ویلو. اتفاقات زیادی در جلسات ۳۰ دقیقه‌ای می‌افتد که هرگز وارد اسلک نمی‌شوند؛ مثل یک جمله ساده که دلیل تغییر برنامه را توضیح می‌دهد و یک هفته بعد همه به دنبال همان جمله می‌گردند. امروز ما نسخه مک Willow Notetaker را عرضه می‌کنیم. طبق معمول وارد تماس شوید و ویلو به‌طور خودکار و بدون افزودن هیچ فرد یا بات اضافه‌ای، شروع به یادداشت‌برداری از روی رایانه شما می‌کند. امکانات برنامه: پیگیری زنده متن جلسات؛ جستجو در جلسات گذشته با پرسش سوالاتی مثل «چه زمانی تاریخ رونمایی را تغییر دادیم؟»؛ اشتراک‌گذاری یادداشت‌ها با یک لینک یا در پوشه مشترک؛ پیش‌نویس ایمیل‌های پیگیری در Scribe با لحن خودتان؛ و اتصال یادداشت‌ها به مدل‌های زبانی از طریق MCP برای ساخت نمونه اولیه یا به‌روزرسانی شیت‌ها. می‌توانید آن را رایگان امتحان کنید و نظرتان را به ما بگویید!"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "آیا این ابزار روی ویندوز هم کار می‌کند یا فعلاً فقط مخصوص مک است؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "تبریک برای رونمایی! بسیار جالب به نظر می‌رسد. طبق تجربه من، همیشه با دقت تشخیص کلمات تخصصی صنایع و اسامی مشکل دارم. آیا این ابزار این بخش را به خوبی مدیریت می‌کند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "عدم حضور بات در تماس واقعاً تصمیم درستی است 👏 من دیده‌ام که افراد با ورود ناگهانی یک «یادداشت‌بردار» به جلسه احساس ناراحتی می‌کنند. فردا آن را در یک جلسه تست می‌کنم. فقط یک سوال سریع: این ابزار جلساتی با چند زبان مختلف را چگونه مدیریت می‌کند؟ جلسات ما اغلب در یک جمله بین فرانسوی، انگلیسی و عربی تغییر می‌کنند. آیا متن و خلاصه جلسه متناسب با آن عمل خواهد کرد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "آیا ابزار Scribe خودش آن ایمیل پیگیری را ارسال هم می‌کند یا فقط پیش‌نویس می‌سازد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "سلام، تبریک می‌گویم! یک سوال داشتم: من همیشه فکر می‌کردم برنامه موجود یادداشت‌برداری مثل Granola یا Loom وارد تماس می‌شوند تا به سایر کاربران اطلاع دهند کسی در حال ضبط/یادداشت‌برداری است و تصور می‌کردم این طبق قانون الزامی است. آیا این‌طور نیست؟ و چه چیزی مانع می‌شود که آن برنامه‌ها هم به صورت نامرئی کار کنند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "تبریک! با عدم حضور بات، چگونه به سایر حاضرین در تماس اطلاع می‌دهید که صدا ضبط می‌شود؟ از این نظر حدس می‌زنم شبیه به برنامه Granola باشد، درست است؟"
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "کار فوق‌العاده‌ای انجام دادید! من مدتی است از نسخه بتا استفاده می‌کنم و این یادداشت‌بردار عالی است. من قبلاً هم از طرفداران پر و پا قرص قابلیت Scribe بودم اما افزودن یادداشت‌بردار، این برنامه را به ابزاری ضروری در روز کاری من تبدیل کرده است. خروجی گرفتن از یادداشت‌ها به Claude/Obsidian بسیار راحت است. واقعاً عاشقشم!!"
+        }
+      ],
+      "aiReview": "### مسئله و راه‌حل\nدر اکثر جلسات کاری آنلاین، تصمیمات کلیدی و جزئیاتی مطرح می‌شوند که به دلیل عدم ثبت دقیق، فراموش شده یا در انبوه پیام‌های برنامه‌های ارتباطی گم می‌شوند. ابزارهای سنتـی یادداشت‌برداری با فرستادن یک ربات (Bot) به داخل جلسه، حس ناخوشایند نظارت یا عدم امنیت را به حاضرین منتقل می‌کنند. ویلو با حذف کامل ربات و ضبط مستقیم صدای سیستم از طریق اپلیکیشن دسکتاپ، تجربه‌ای بی‌دردسر ارائه می‌دهد و متون جلسات، خلاصه‌ها و اقدامات اجرایی را تحویل می‌دهد.\n\n### معماری و تکنولوژی\nویلو از معماری کلاینت-محور برای ضبط صوتی ورودی/خروجی دستگاه استفاده می‌کند. در بخش هوش مصنوعی، علاوه بر پردازش گفتار به متن (STT)، از پردازش زبان طبیعی (NLP) برای خلاصه‌سازی و استخراج Action Items استفاده شده است. نقطه عطف تکنولوژیک ویلو استفاده از پروتکل MCP (Model Context Protocol) است که امکان اتصال مستقیم داده‌های جلسه به مدل‌های زبانی مطرح مثل Claude و ChatGPT را برای اتوماسیون کارهای بعدی فراهم می‌سازد.\n\n### مدل درآمدی\nمدل درآمدی این محصول SaaS و به صورت Freemium است. کاربران در سطح رایگان محدودیت زمانی یا تعداد جلسه دارند و برای استفاده از قابلیت‌های پیشرفته مانند دستیار ایمیل Scribe، اتصال MCP و فضای ذخیره‌سازی نامحدود تیمی باید اشتراک ماهانه یا سالانه تهیه کنند.\n\n### نقاط قوت\n۱. **عدم حضور ربات:** ایجاد حس راحتی و امنیت برای شرکت‌کنندگان جلسه.\n۲. **یکپارچگی فوق‌العاده (MCP):** قابلیت انتقال مستقیم داده‌ها به LLMها و ابزارهایی مثل Obsidian.\n۳. **دستیار پیگیری (Scribe):** شخصی‌سازی لحن ایمیل‌های پیگیری بر اساس خلاصه جلسه.\n\n### نقاط ضعف\n۱. **محدودیت سیستم‌عامل:** ارائه اولیه فقط برای مک و عدم پشتیبانی از ویندوز.\n۲. **ابهامات اخلاقی و قانونی:** ضبط صدا بدون اعلام رسمی به سایر اعضای جلسه ممکن است در برخی قوانین بین‌المللی چالش‌برانگیز باشد.\n۳. **چالش زبان‌های ترکیبی:** احتمال افت دقت در جلساتی که بین چند زبان جابه‌جا می‌شوند.\n\n### نکته طلایی برای بازار ایران\nدر بازار ایران، شرکت‌ها حساسیت بالایی روی ورود ربات‌های ناشناخته به بسترهایی مثل اسکای‌روم یا گوگل‌میت دارند. توسعه ابزاری مشابه ویلو که بتواند اصطلاحات عامیانه کاری و «فینگیلیش» (ترکیب کلمات انگلیسی تخصصی در جملات فارسی) را به درستی بفهمد و بدون نیاز به ربات عمل کند، شانس بالایی برای تصاحب بازار نرم‌افزارهای B۲B ایران دارد.",
+      "iranEquivalent": {
+        "productName": "نویسار (Nevisar)",
+        "description": "نویسار یک دستیار هوشمند یادداشت‌برداری جلسات است که بدون نیاز به ورود ربات به تماس، صدای سیستم را پردازش کرده و خلاصه جلسه و اقدامات لازم را به زبان فارسی ارائه می‌دهد. این ابزار به کاربران اجازه می‌دهد در میان جلسات گذشته به زبان فارسی جستجو کرده و پاسخ سوالات خود را پیدا کنند. همچنین قابلیت اتصال به مدل‌های هوش مصنوعی و تولید ایمیل یا پیام‌های پیگیری به زبان فارسی را دارا می‌باشد.",
+        "marketOpportunity": "با توجه به گسترش روزافزون جلسات آنلاین در شرکت‌های ایرانی و حساسیت مدیران نسبت به حضور ربات‌های بیگانه در پلتفرم‌هایی مانند گوگل‌میت و اسکای‌روم، نیاز شدیدی به ابزار ثبت جلسات بومی احساس می‌شود. عدم وجود ابزار تخصصی که مکالمات ترکیبی فارسی-انگلیسی را با دقت بالا خلاصه کند، فرصت رشد فوق‌العاده‌ای ایجاد کرده است.",
+        "estimatedBudget": "۲.۵ تا ۴.۵ میلیارد تومان",
+        "targetAudience": "مدیران محصول، تیم‌های فنی و فروش، مدیران ارشد سازمان‌ها، بنگاه‌های مشاوره‌ای و فریلنسرهایی که جلسات متعدد آنلاین دارند.",
+        "challenges": [
+          "دقت مدل‌های تبدیل گفتار به متن (STT) در تشخیص زبان فارسی و کلمات تخصصی/فینگیلیش",
+          "چالش‌های حقوقی و اخلاقی مربوط به ضبط صدای جلسات بدون اطلاع‌رسانی مستقیم به سایر شرکت‌کنندگان",
+          "محدودیت‌های فنی دسترسی به صدای درونی سیستم در نسخه‌های مختلف ویندوز و مک"
+        ],
+        "monetization": [
+          "اشتراک ماهانه و سالانه بر اساس میزان ساعات ضبط و پردازش جلسه (مدل Freemium)",
+          "فروش لایسنس سازمانی (Enterprise) با قابلیت نصب روی سرورهای داخلی جهت امنیت اطلاعات سازمان‌ها"
+        ],
+        "techStack": [
+          "Next.js",
+          "Electron / Swift",
+          "PostgreSQL",
+          "Whisper AI (Fine-tuned for Persian)",
+          "FastAPI",
+          "Python"
+        ],
+        "confidence": 85
+      }
     },
     {
       "id": "ph-yesterday-3",
@@ -52368,7 +52549,67 @@
           "user": "[REDACTED]",
           "text": "Who would be an ideal user for @SparrowCRM? Would it be enterprise teams, would it be small startup teams, or maybe some small businesses? Who would it best suit? Congrats on the launch."
         }
-      ]
+      ],
+      "faDescription": "اطلاعات و زمینه‌های مربوط به مشتریان معمولاً میان صندوق‌های ورودی ایمیل، یادداشت‌ها، جلسات و تماس‌های تلفنی پراکنده است. نرم‌افزار SparrowCRM این داده‌های پراکنده را در یک مکان واحد یکپارچه کرده و به یک دستیار زنده و فعال فروش تبدیل می‌شود. در این پلتفرم، ایجنت‌های هوش مصنوعی تمام مراحل فرایند فروش را از تحقیقات اولیه تا مرحله بستن معامله مدیریت می‌کنند. در همین حال، کارشناسان فروش هدایت اصلی هر معامله را تا دستیابی به نهایی‌سازی بر عهده خواهند داشت.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام پروداکت هانت! من گانش هستم، مدیر واحد کسب‌وکار در SparrowCRM. ما همان تیم سازنده SurveySparrow هستیم و یک دهه تجربه در مدیریت تجربه مشتری داریم. امروز محصولی را معرفی می‌کنیم که مدت‌ها بود قصد ساختنش را داشتیم: SparrowCRM.\n\nحقیقت صادقانه درباره CRMها:\nطی بیست سال گذشته، CRM گران‌ترین دفترچه یادداشت شرکت‌ها بوده است. ما از فروشندگان می‌خواستیم اتفاقات را پس از وقوع بنویسند تا شخص دیگری آن را در بررسی پایپ‌لاین بخواند.\n- کارشناسان از پر کردن آن متنفر بودند.\n- مدیران به داده‌هایی که می‌خواندند اعتماد نداشتند.\n- کارشناسان هنوز کمتر از یک‌سوم هفته خود را صرف فروش واقعی می‌کنند.\n\nشیفت هوش مصنوعی:\nهر CRM یک دستیار کوپایلت به خود متصل کرد و خود را مبتنی بر هوش مصنوعی نامید. تحلیل‌گران نام دقیق‌تری برای آن دارند: CRM در حال حرکت از «سیستم ثبت» به «سیستم اقدام» است. من فکر می‌کنم این فقط نیمی از واقعیت است. دفترچه ثبت از بین نمی‌رود، زیرا ایجنت‌ها و کارشناسان شما به یک منبع حقیقت نیاز دارند. آنچه از بین می‌رود این ایده است که یک انسان باید دستی آن رکوردها را به روز نگه دارد.\n\nآنچه ما ساختیم:\nنرم‌افزار SparrowCRM کارهایی را که تیم شما در حال حاضر روی تماس‌ها، ایمیل‌ها و جلسات انجام می‌دهد به یک منبع واحد برای زمینه معامله تبدیل می‌کند.\n- پرونده‌ها خودبه‌خود پر می‌شوند.\n- مخاطبان، شرکت‌ها و معاملات متصل باقی می‌مانند.\n- هر معامله‌ای را باز کنید، می‌توانید ببینید چه اتفاقی افتاده و چه کاری باید بعداً انجام شود.\n\nچرا متفاوت است؟\nاکثر CRMها منتظر می‌مانند تا کارشناسان آن‌ها را بروزرسانی کنند. SparrowCRM در عوض کارهای اطراف معامله را انجام می‌دهد:\n- قبل از تماس: ایجنت تحقیق، خلاصه‌ای از مشتری و افراد آن را به کارشناس می‌دهد.\n- بعد از تماس: هوش مکالمه، گفتگو را به یادداشت‌ها، اقدامات بعدی و بروزرسانی پرونده تبدیل می‌کند.\n- بین تماس‌ها: توالی‌ها و گردشرکارها پیگیری‌ها را اجرا می‌کنند و ایجنت بهداشت داده‌ها را تمیز نگه می‌دارد.\nکارشناسان فروش کنترل تمام گفتگوهای مشتری را حفظ می‌کنند و SparrowCRM همه‌چیز اطراف آن را مدیریت می‌کند.\n\nامکانات داخلی:\n- Zulie: هوش مصنوعی فعال روی تمامی مخاطبان، شرکت‌ها و معاملات.\n- Ask Zulie: پرسش هرگونه سوال درباره معامله، حساب یا پایپ‌لاین و دریافت پاسخ از داده‌های خودتان.\n- ایجنت تحقیق: تحقیق درباره حساب و مخاطب قبل از هر تماس.\n- ایجنت بهداشت: تمیز و کامل نگه داشتن پرونده‌ها.\n- هوش مکالمه: تبدیل تماس‌ها و جلسات به یادداشت، مراحل بعدی و بروزرسانی پرونده.\n- پایپ‌لاین معاملات: نمایش هر معامله، مرحله آن و نیازمندی بعدی.\n- توالی‌ها و گردش‌کارها: پیگیری‌ها و فرایندهایی که خودکار اجرا می‌شوند.\n- مسیریاب هوشمند: ارسال هر لید به کارشناس مربوطه.\nطرح رایگان به همراه ۱۴ روز تست پرو. یک چیزی که CRM فعلی شما اشتباه انجام می‌دهد چیست؟ تمام روز در کامنت‌ها پاسخگو هستم."
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "من یک نسخه از ایجنت بهداشت داده را در هاب‌اسپات با n۸n ساختم. شرکت‌ها و مخاطبان جدید چند دقیقه پس از ایجاد شدن بررسی می‌شوند و کلود (Claude) فقط موارد مبهم را بررسی می‌کند. آیا سیستم شما وقتی مطمئن است خودش ادغام را انجام می‌دهد یا یک انسان باید هر ادغام را تایید کند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "تحقیق + ارتباط اولیه + حفظ مشتری در یک زمینه اطلاعاتی واحد، شرط‌بندی درست و هوشمندانه‌ای است 👌 آیا شما جایگزین هاب‌اسپات می‌شوید یا در کنار آن قرار می‌گیرید؟"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "تبریک به تیم 🙌 سیستم چگونه پیگیری‌ها و بروزرسانی خودکار اطلاعات مشتریان را مدیریت می‌کند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "تبریک برای انتشار! اشتباه CRMها این بود که ورود داده‌ها را به وظیفه کارشناس فروش تبدیل کردند. اینکه ایجنت‌ها آن کار را انجام دهند و کارشناسان تماس بگیرند، تقسیم کار کاملاً درستی است."
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "تبریک برای انتشار! SparrowCRM چگونه با سایر ایجنت‌های هوش مصنوعی یکپارچه می‌شود؟"
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "اگر یک مشتری احتمالی در تماس تلفنی پاسخ مثبت بدهد، اما سپس به همکار ایمیل بزند و بخواهد کار به تاخیر بیفتد، آیا کارشناس فروش می‌تواند هر دو منبع را قبل از ارسال پیگیری بعدی ببیند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "کاربر ایده آل برای SparrowCRM چه کسی است؟ آیا تیم‌های بزرگ سازمانی هستند، تیم‌های استارتاپی کوچک یا کسب‌وکارهای کوچک؟ این سیستم مناسب چه کسانی است؟ تبریک برای انتشار."
+        }
+      ],
+      "aiReview": "پلتفرم SparrowCRM با دست گذاردن روی یکی از بزرگ‌ترین نقاط دردناک فرایند فروش (ثبت دستی داده‌ها و اتلاف وقت فروشندگان) وارد بازار شده است. با ساختار ایجنت‌محور، این ابزار CRM را از یک «دفتریادداشت ایستا» به یک «دستیار فعال» تبدیل می‌کند که قبل، حین و بعد از تماس همراه کارشناس است.\n\nاز نظر معماری، مدرن‌سازی سیستم ثبت (System of Record) به سیستم اقدام (System of Action) با ابزارهایی مانند ایجنت‌های تحقیق و بهداشت داده، تجربه کاربری روانی ایجاد می‌کند. مدل درآمدی استاندارد SaaS مبتنی بر اشتراک و تست رایگان، ریسک ورود مشتریان جدید را کاهش می‌دهد.\n\nنقطه قوت اصلی محصول، متصل کردن تمام زمینه (Context) مشتری در یک منبع واحد و خودکارسازی پیگیری‌ها است؛ در حالی که نقطه ضعف احتمالی آن در چالش یکپارچه‌سازی عمیق با ابزارهای ثالث و حفظ دقت هوش مصنوعی در درک پیام‌های مبهم مشتریان نهفته است.\n\nنکته طلایی برای ایران: بومی‌سازی چنین ایده‌ای نیازمند اتصال قوی به VoIPهای بومی (مثل ایزابل یا ویپ‌ایران) و توسعه مدل‌های NLP دقیق برای فهم محاورات فارسی و اصطلاحات تعارفی در مذاکرات فروش ایرانی است.",
+      "iranEquivalent": {
+        "productName": "هوش‌فروش (HoushForoush CRM)",
+        "description": "هوش‌فروش یک سامانه مدیریت ارتباط با مشتری (CRM) بومی و هوشمند است که تمام اطلاعات متنی، ایمیل‌ها و مکالمات تلفنی مشتریان را یکپارچه می‌کند. این پلتفرم با حذف فرایند ورود دستی داده‌ها، یادداشت‌های جلسات و مراحل بعدی معامله را به طور خودکار ثبت می‌کند. در نهایت، کارشناسان فروش ایرانی می‌توانند بدون درگیری در کارهای اداری، تمام تمرکز خود را بر مذاکره و بستن قراردادها معطوف کنند.",
+        "marketOpportunity": "اکثر شرکت‌ها و استارتاپ‌های ایرانی از CRMهای سنتی پیچیده یا فایل‌های اکسل استفاده می‌کنند که باعث اتلاف وقت شدید کارشناسان برای ثبت دستی داده‌ها می‌شود. ارائه یک CRM هوشمند متصل به سیستم‌های تلفنی بومی (VoIP) و پیام‌رسان‌ها، نیازی کلیدی در بازار فروش B۲B ایران را برطرف می‌سازد.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "استارتاپ‌های در حال رشد، شرکت‌های B۲B، آژانس‌های دیجیتال مارکتینگ و تیم‌های فروش متوسط در ایران",
+        "challenges": [
+          "یکپارچه‌سازی فنی و پایدار با سیستم‌های مرکز تماس بومی (مانند ایزابل و سیستم‌های VoIP ایرانی) و پیام‌رسان‌ها",
+          "مقاومت سنتی تیم‌های فروش در برابر پذیرش ابزارهای جدید و نگرانی از دقت هوش مصنوعی در تحلیل زبان فارسی"
+        ],
+        "monetization": [
+          "فروش اشتراک ماهیانه و سالانه بر اساس تعداد کاربران (مدل SaaS)",
+          "دریافت هزینه مبتنی بر میزان مصرف (Pay-as-you-go) برای پردازش‌های سنگین هوش مصنوعی و تحلیل مکالمات"
+        ],
+        "techStack": [
+          "Next.js",
+          "PostgreSQL",
+          "Python",
+          "FastAPI",
+          "Tailwind CSS",
+          "Redis"
+        ],
+        "confidence": 75
+      }
     },
     {
       "id": "ph-yesterday-6",
@@ -63534,6 +63775,64 @@
       }
     },
     {
+      "id": "ph-yesterday-2",
+      "date": "2026-12-24",
+      "rank": 2,
+      "name": "git.gp",
+      "slug": "git-gp",
+      "tagline": "Turn your GitHub commits into a racing game",
+      "description": "Race through a city built from your GitHub contributions. Set the fastest lap or challenge a friend.",
+      "category": "Funny Games • GitHub",
+      "categoryFa": "Funny Games • گیت‌هاب",
+      "url": "https://www.producthunt.com/products/git-gp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/7572046c-fb49-4dc3-a84d-7a7db6d3a3f5.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/1ce1b854-8bed-4411-b26d-9fe04e3f8503.jpeg?auto=format",
+        "https://ph-files.imgix.net/7af93f16-76d4-48b5-b89a-258e19f521d4.png?auto=format",
+        "https://ph-files.imgix.net/dbd33e19-fb63-4663-bab9-2c3aaf319ab3.png?auto=format",
+        "https://ph-files.imgix.net/522220db-e48c-44ea-b463-a3a7792f5084.png?auto=format"
+      ],
+      "maker": "Han Wang",
+      "makerTitle": "Building Mintlify",
+      "featuredAt": "2026-12-24T08:01:00Z",
+      "votes": 191,
+      "websiteUrl": "https://www.producthunt.com/r/YU2D62TU5WUUMN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "developers' new favorite game by the founder of @Mintlify lfggggg"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "\"Turn your GitHub commits into a racing game\" explains the idea well. Adding a couple of real use cases to the page would help people see themselves using it."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Love that a dense contribution graph literally becomes a harder track — busy weeks as obstacles is a much funnier read on a year of work than the green squares. How do you handle the opposite case, someone with a sparse graph or long quiet stretches? Does the city just get flatter and easier, or do you pad it so lap times stay comparable?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "It's so fun! Now I want to make more commits to make a lap more difficult x)))))"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "WOOOOOWWWW WHAT?! That's impressive! So cool! I love what you've made for re-race replay, when you compete with your previous attempt! Wish you #1 Product of the day! Did you make it with AI?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "This is creative way to make coding activity competitive. Can friends race against each other in real time?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Haha this is supercool. Racing through a city made from your own commits is way more fun than staring at green squares 😆 As someone building a little 3D city for builders myself, this one made my day. Congrats on launch team & best wishes ahead :)"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Racing through a city built from my own GitHub contributions is a more fun way to look back at a year of commits than staring at the green squares, and challenging a friend for the fastest lap adds a reason to come back. When I challenge a friend, do our cars race on the same city made from both of our commits, or does each of us drive our own map?"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-3",
       "date": "2026-12-23",
       "rank": 3,
@@ -64422,64 +64721,6 @@
         ],
         "confidence": 75
       }
-    },
-    {
-      "id": "ph-yesterday-2",
-      "date": "2026-12-24",
-      "rank": 2,
-      "name": "git.gp",
-      "slug": "git-gp",
-      "tagline": "Turn your GitHub commits into a racing game",
-      "description": "Race through a city built from your GitHub contributions. Set the fastest lap or challenge a friend.",
-      "category": "Funny Games • GitHub",
-      "categoryFa": "Funny Games • گیت‌هاب",
-      "url": "https://www.producthunt.com/products/git-gp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/7572046c-fb49-4dc3-a84d-7a7db6d3a3f5.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/1ce1b854-8bed-4411-b26d-9fe04e3f8503.jpeg?auto=format",
-        "https://ph-files.imgix.net/7af93f16-76d4-48b5-b89a-258e19f521d4.png?auto=format",
-        "https://ph-files.imgix.net/dbd33e19-fb63-4663-bab9-2c3aaf319ab3.png?auto=format",
-        "https://ph-files.imgix.net/522220db-e48c-44ea-b463-a3a7792f5084.png?auto=format"
-      ],
-      "maker": "Han Wang",
-      "makerTitle": "Building Mintlify",
-      "featuredAt": "2026-12-24T08:01:00Z",
-      "votes": 190,
-      "websiteUrl": "https://www.producthunt.com/r/YU2D62TU5WUUMN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "developers' new favorite game by the founder of @Mintlify lfggggg"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "\"Turn your GitHub commits into a racing game\" explains the idea well. Adding a couple of real use cases to the page would help people see themselves using it."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Love that a dense contribution graph literally becomes a harder track — busy weeks as obstacles is a much funnier read on a year of work than the green squares. How do you handle the opposite case, someone with a sparse graph or long quiet stretches? Does the city just get flatter and easier, or do you pad it so lap times stay comparable?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "It's so fun! Now I want to make more commits to make a lap more difficult x)))))"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "WOOOOOWWWW WHAT?! That's impressive! So cool! I love what you've made for re-race replay, when you compete with your previous attempt! Wish you #1 Product of the day! Did you make it with AI?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "This is creative way to make coding activity competitive. Can friends race against each other in real time?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Haha this is supercool. Racing through a city made from your own commits is way more fun than staring at green squares 😆 As someone building a little 3D city for builders myself, this one made my day. Congrats on launch team & best wishes ahead :)"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Racing through a city built from my own GitHub contributions is a more fun way to look back at a year of commits than staring at the green squares, and challenging a friend for the fastest lap adds a reason to come back. When I challenge a friend, do our cars race on the same city made from both of our commits, or does each of us drive our own map?"
-        }
-      ]
     },
     {
       "id": "ph-yesterday-7",
@@ -68960,6 +69201,67 @@
       }
     },
     {
+      "id": "ph-today-1",
+      "date": "2026-12-25",
+      "rank": 1,
+      "name": "Pushary for Partners",
+      "slug": "pushary-for-partners",
+      "tagline": "Bring users back when your AI agent needs their OK",
+      "description": "Your user asks your AI agent to write 38 emails, then closes the tab. The emails are ready, but the agent needs their OK and nobody is there. Pushary puts the question on their lock screen, with your product's name on it. If they miss it, Pushary can phone them. They say yes and the emails go out. Deny or no answer means nothing runs. Add a link, and they can open your product right from the question. You add two functions. Your users install our free app once, so you don't build one.",
+      "category": "SaaS • Developer Tools • Artificial Intelligence",
+      "categoryFa": "نرم‌افزار ابری • ابزار توسعه‌دهندگان • هوش مصنوعی",
+      "url": "https://www.producthunt.com/products/pushary?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/91badc83-7f35-4e72-b0db-34d95b582019/39565893941bfa8cae6f7faee32d54f5b48538cf289955dbcecaca247631b868.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/mcp-draft-media/39db724c-ae63-463a-8bd4-ef9aa0d0b629.jpeg?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/ca1da03b-0918-40bc-9716-adde162b777e/d4c35298d6808b2c5bca699660d91fc9e6970af618f6834ff5b58c62c938dd03.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/1d5c3631-f1a7-4ef1-beed-6c78e6489966/255c1bdb8f1ab1212f4b62ec6bfb693339419281d4fbaa109093f5b70ba318a5.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/7d27a946-fb33-4cc4-81f9-0d03af353d89/edf5a60bf0d79bbc7834c08557f5d69ce421da2c6e3f80cc587add885ef41d41.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/f4e2bb17-1e64-4976-b17f-2e760fbe087c/c6afcf09db61a86406d0c2ecab7d41e05d536fdba41005e062b73a081e75e56b.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/3b90b86c-ecbf-4f65-899b-4e793f89b55b/0a4906176f8744017c7f26ae70c649abd41a36f57a5a5008eaf75f0e0ddad12c.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/3d29f1ef-3b08-478e-9591-59051ccd74fc/1a95f18f700302cdc714724a53eafd98f4083261112db9f2a305693bceeb00e5.png?auto=format"
+      ],
+      "maker": "Aadil Ghani",
+      "makerTitle": "Pushary founder. I make AI agents usable",
+      "featuredAt": "2026-12-25T08:01:00Z",
+      "votes": 180,
+      "websiteUrl": "https://www.producthunt.com/r/VIFKRAWX54CR6M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hey PH 👋 Aadil here, founder of Pushary.Your user asks your AI agent to write 38 emails, then closes the tab. The emails are ready. The agent needs their OK to send them, and nobody is there.Pushary asks them on their phone. Say your product is called Acme:9:14, their lock screen says \"Acme needs your approval. Send 38 emails?\" They tap Approve and the emails go out.9:19, if they missed it, Pushary can call: \"Hi Sam, this is Pushary calling for Acme.\" They say yes and the emails go out.If they say no or don't answer, nothing is sent.The part I care about most is getting them back into your product. Add a link to the question, like the 38 drafts. They tap it in our app and your product opens. When the job is done, you can message them there too: \"38 of 38 sent.\"Try it in your browser, no sign-up: pushary.com/tryWhat you add: two functions. enroll() connects a user once. decisions.ask() asks them and waits as long as you set.Good to know:Know Pushary from our earlier launches? Those were for your own AI agents. This one is for the agent inside your product.Your users install our free app once. No account, nothing to pay.The app icon and the caller are Pushary. The question carries your product's name. On Android, Approve opens our app first.Calls are off until you turn them on and your user agrees.What did your AI agent last get stuck on, waiting for you or one of your users? Tell me and I'll reply with how I'd set it up."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "The two-function split is what makes this feel shippable to me — enroll() once, then decisions.ask() blocks until there's an answer, instead of me building my own polling loop around a webhook. Curious about the return path though: when someone taps through the link back into the product after approving, does the agent resume the exact same run with its state intact, or does my app need to rehydrate that context itself? That handoff is usually where these flows get messy for me."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "@aadilghanii think keeping the agent inactive until someone approves is an important safety feature, especially when emails or payments are involved. What happens if the approval request expires?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "@aadilghanii like the idea of bringing approval requests directly to the user's lock screen. It solves the problem of agents getting stuck when someone closes the tab. Does it also support custom approval messages?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "The webhook answer back to the agent is the part I'd want most. When decisions.ask() is waiting, does the agent process stay alive holding the connection, or can it exit and resume from the webhook later? That matters a lot for long waits on serverless backends where a function can't sit idle for hours."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "How does it actually differentiate itself from other general mailing automations that could simply just have an approval button over it?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Do you provide analytics of the answers?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Iteresting product ✨Good luck with the launch!"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-7",
       "date": "2026-11-16",
       "rank": 7,
@@ -69387,67 +69689,6 @@
       }
     },
     {
-      "id": "ph-today-1",
-      "date": "2026-12-25",
-      "rank": 1,
-      "name": "Pushary for Partners",
-      "slug": "pushary-for-partners",
-      "tagline": "Bring users back when your AI agent needs their OK",
-      "description": "Your user asks your AI agent to write 38 emails, then closes the tab. The emails are ready, but the agent needs their OK and nobody is there. Pushary puts the question on their lock screen, with your product's name on it. If they miss it, Pushary can phone them. They say yes and the emails go out. Deny or no answer means nothing runs. Add a link, and they can open your product right from the question. You add two functions. Your users install our free app once, so you don't build one.",
-      "category": "SaaS • Developer Tools • Artificial Intelligence",
-      "categoryFa": "نرم‌افزار ابری • ابزار توسعه‌دهندگان • هوش مصنوعی",
-      "url": "https://www.producthunt.com/products/pushary?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/91badc83-7f35-4e72-b0db-34d95b582019/39565893941bfa8cae6f7faee32d54f5b48538cf289955dbcecaca247631b868.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/mcp-draft-media/39db724c-ae63-463a-8bd4-ef9aa0d0b629.jpeg?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/ca1da03b-0918-40bc-9716-adde162b777e/d4c35298d6808b2c5bca699660d91fc9e6970af618f6834ff5b58c62c938dd03.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/1d5c3631-f1a7-4ef1-beed-6c78e6489966/255c1bdb8f1ab1212f4b62ec6bfb693339419281d4fbaa109093f5b70ba318a5.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/7d27a946-fb33-4cc4-81f9-0d03af353d89/edf5a60bf0d79bbc7834c08557f5d69ce421da2c6e3f80cc587add885ef41d41.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/f4e2bb17-1e64-4976-b17f-2e760fbe087c/c6afcf09db61a86406d0c2ecab7d41e05d536fdba41005e062b73a081e75e56b.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/3b90b86c-ecbf-4f65-899b-4e793f89b55b/0a4906176f8744017c7f26ae70c649abd41a36f57a5a5008eaf75f0e0ddad12c.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/3d29f1ef-3b08-478e-9591-59051ccd74fc/1a95f18f700302cdc714724a53eafd98f4083261112db9f2a305693bceeb00e5.png?auto=format"
-      ],
-      "maker": "Aadil Ghani",
-      "makerTitle": "Pushary founder. I make AI agents usable",
-      "featuredAt": "2026-12-25T08:01:00Z",
-      "votes": 179,
-      "websiteUrl": "https://www.producthunt.com/r/VIFKRAWX54CR6M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hey PH 👋 Aadil here, founder of Pushary.Your user asks your AI agent to write 38 emails, then closes the tab. The emails are ready. The agent needs their OK to send them, and nobody is there.Pushary asks them on their phone. Say your product is called Acme:9:14, their lock screen says \"Acme needs your approval. Send 38 emails?\" They tap Approve and the emails go out.9:19, if they missed it, Pushary can call: \"Hi Sam, this is Pushary calling for Acme.\" They say yes and the emails go out.If they say no or don't answer, nothing is sent.The part I care about most is getting them back into your product. Add a link to the question, like the 38 drafts. They tap it in our app and your product opens. When the job is done, you can message them there too: \"38 of 38 sent.\"Try it in your browser, no sign-up: pushary.com/tryWhat you add: two functions. enroll() connects a user once. decisions.ask() asks them and waits as long as you set.Good to know:Know Pushary from our earlier launches? Those were for your own AI agents. This one is for the agent inside your product.Your users install our free app once. No account, nothing to pay.The app icon and the caller are Pushary. The question carries your product's name. On Android, Approve opens our app first.Calls are off until you turn them on and your user agrees.What did your AI agent last get stuck on, waiting for you or one of your users? Tell me and I'll reply with how I'd set it up."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "The two-function split is what makes this feel shippable to me — enroll() once, then decisions.ask() blocks until there's an answer, instead of me building my own polling loop around a webhook. Curious about the return path though: when someone taps through the link back into the product after approving, does the agent resume the exact same run with its state intact, or does my app need to rehydrate that context itself? That handoff is usually where these flows get messy for me."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "@aadilghanii think keeping the agent inactive until someone approves is an important safety feature, especially when emails or payments are involved. What happens if the approval request expires?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "@aadilghanii like the idea of bringing approval requests directly to the user's lock screen. It solves the problem of agents getting stuck when someone closes the tab. Does it also support custom approval messages?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "The webhook answer back to the agent is the part I'd want most. When decisions.ask() is waiting, does the agent process stay alive holding the connection, or can it exit and resume from the webhook later? That matters a lot for long waits on serverless backends where a function can't sit idle for hours."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "How does it actually differentiate itself from other general mailing automations that could simply just have an approval button over it?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Do you provide analytics of the answers?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Iteresting product ✨Good luck with the launch!"
-        }
-      ]
-    },
-    {
       "id": "ph-yesterday-6",
       "date": "2026-11-18",
       "rank": 6,
@@ -69747,7 +69988,65 @@
           "user": "[REDACTED]",
           "text": "Does the AI terminal only propose the command, or can it run it too? On a live server I'd want to see the exact command and approve it every time, not just the first time."
         }
-      ]
+      ],
+      "faDescription": "CtrlOps ۲.۰ ابزاری است که به شما امکان می‌دهد بدون نیاز به تایید دستورات پیچیده، تمام کانتینرهای Docker خود را از یک صفحه واحد مدیریت کنید. این پلتفرم با ارسال هشدارهای فوری از طریق اسلک یا تلگرام، حتی زمانی که اپلیکیشن بسته است، از در دسترس بودن سرور شما اطمینان حاصل می‌کند. بخش هوش مصنوعی این محصول، اسکریپت‌های مورد نیاز شما را بر اساس توضیحات ساده به زبان انگلیسی می‌نویسد و نیازی به نصب هیچ آژنتی اضافی روی سرور ندارد. نکته جالب توجه این است که اکثر قابلیت‌های روزمره مانند ترمینال SSH، مدیریت فایل و مانیتورینگ زنده اکنون به صورت رایگان در دسترس هستند.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام Product Hunt👋 پیشنهاد کریسمس برای Product Hunt؛ با کد SANTA۲۵ تا ۲۵٪ تخفیف روی پلن‌های پولی دریافت کنید، معتبر تا ۳۱ دسامبر. 🎄 ما CtrlOps را ساختیم چون مدیریت یک سرور لینوکس نباید به معنای زندگی در ترمینال باشد. امروز CtrlOps ۲.۰ را راه‌اندازی می‌کنیم. اینها چیزهای جدید هستند: Docker بدون تایپ دستورات. همه کانتینرها را در یک صفحه ببینید. با یک کلیک شروع، توقف، بررسی لاگ‌ها یا باز کردن ترمینال. بدانید وقتی سرور شما آفلاین می‌شود. هشدارها را در اسلک یا تلگرام دریافت کنید، حتی وقتی اپلیکیشن بسته است. هوش مصنوعی که اسکریپت‌های شما را می‌نویسد. آنچه نیاز دارید را به زبان ساده انگلیسی بگویید، مانند «هر شب دیتابیس من را بکاپ بگیر». یک اسکریپت کارآمد دریافت می‌کنید که در دایرکتوری اسکریپت‌ها ذخیره می‌شود. نیازی به نصب آژنت روی سرور شما نیست. و بخشی که بیشترین خوشحالی ما را دارد، اکثر قابلیت‌هایی که هر روز از آن‌ها استفاده می‌کنید اکنون رایگان هستند. ترمینال SSH، مدیر فایل، فورواردینگ پورت، مانیتورینگ زنده، بکاپ‌ها، لاگ‌ها و موارد دیگر. بازخورد صادقانه شما را دوست داریم. کدام وظیفه سرور را آرزو دارید که ساده‌تر باشد؟ به ما بگویید و بررسی می‌کنیم. ممنون که نگاهی انداختید. برای ما بسیار ارزشمند است. 💚 از ctrlops.io به صورت رایگان شروع کنید. استقرارهای شاد! 🚀"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "تبریک بابت راه‌اندازی! قابلیت‌های رایگان یک قلاب عالی برای جذب کاربر هستند!"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "تبریک تیم!!"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "هشدار مورد علاقه من برای زمانی است که یک کانتینر در حلقه ریستارت گیر کرده باشد در حالی که خود سرور سالم است. آیا می‌توانم این هشدار را از CtrlOps با اپلیکیشن دسکتاپ بسته دریافت کنم، یا هشدارها فقط برای آفلاین شدن هاست است؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "Docker بدون تایپ دستورات یک رؤیاست، من هفته‌ای ۵ بار همان دستور docker را در گوگل جستجو می‌کنم lol"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "جمله «نیازی به نصب آژنت نیست» برای من کار زیادی انجام می‌دهد — هر ابزار سروری که امتحان می‌کنم می‌خواهد یک دیمن دیگر روی باکسی نصب کند که از لمس کردنش هم عصبی هستم. دیدن و کنترل تمام کانتینرهای Docker من از یک صفحه، به علاوه هشدارهای Slack/Telegram وقتی چیزی خراب می‌شود، دقیقاً همان لایه خسته‌کننده اما حیاتی است که مدام در حال نیمه‌کاره ساختن آن هستم. بخش هوش مصنوعی که اسکریپت می‌نویسد را می‌خواهم قبل از اجرا با چشم خودم ببینم، بنابراین خوشحالم که پچ «از AI بخواهید اسکریپت‌های شما را بنویسد» است و نه اینکه خودش چیزهایی را اجرا کند. آیا پیش‌نمایشی از اسکریپت تولید شده قبل از اجرا نشان می‌دهد و آیا می‌توانم آن‌هایی که کار می‌کنند را برای دفعات بعد ذخیره کنم؟"
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "اپلیکیشن‌های من روی vercel و railway اجرا می‌شوند. چقدر باید لینوکس بدانم تا یکی از آن‌ها را با این ابزار به یک VPS منتقل کنم؟"
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "آیا ترمینال AI فقط دستور را پیشنهاد می‌دهد یا می‌تواند آن را اجرا کند؟ روی یک سرور زنده می‌خواهم دستور دقیق را ببینم و هر بار آن را تأیید کنم، نه فقط اولین بار."
+        }
+      ],
+      "aiReview": "مسئله اصلی این است که مدیریت سرورهای لینوکس و Docker برای بسیاری از توسعه‌دهندگان غیرمتخصص پیچیده و خطاپذیر است. راه‌حل CtrlOps ۲.۰ یک رابط کاربری بصری (GUI) است که دستورات ترمینال را به کلیک‌های ساده تبدیل می‌کند و با استفاده از AI، بار ذهنی نوشتن اسکریپت‌ها را کاهش می‌دهد. از نظر معماری، این محصول احتمالاً از یک وب‌اپلیکیشن React/Next.js استفاده می‌کند که از طریق WebSocket یا REST API با سرورهای کاربر (با استفاده از SSH یا Docker API) ارتباط برقرار می‌کند؛ نکته کلیدی «عدم نیاز به نصب آژنت» است که نشان‌دهنده استفاده از پروتکل‌های استاندارد و امن مانند SSH است. مدل درآمدی بر پایه فریمیوم استوار است که با رایگان کردن قابلیت‌های روزمره، اعتماد کاربر را جلب می‌کند و سپس برای قابلیت‌های پیشرفته‌تر (مانند AI پیشرفته یا مانیتورینگ تیمی) درآمدزایی می‌کند. نقاط قوت شامل تجربه کاربری ساده، حذف اصطکاک در مدیریت Docker، و قابلیت‌های رایگان جذاب است. نقاط ضعف می‌تواند شامل نگرانی‌های امنیتی در مورد اجرای اسکریپت‌های AI و وابستگی به پایداری اتصال SSH باشد. نکته طلایی برای ایران: با توجه به محدودیت‌های دسترسی به ابزارهای خارجی و هزینه بالای VPSهای خارجی، ارائه یک نسخه بومی با پشتیبانی از سرورهای داخلی و پرداخت ریالی، می‌تواند مزیت رقابتی قوی‌ای ایجاد کند. همچنین، تمرکز بر «ایمنی» و «پیش‌نمایش اسکریپت‌ها» برای جلب اعتماد کاربران ایرانی که نسبت به ابزارهای جدید حساس هستند، حیاتی است.",
+      "iranEquivalent": {
+        "productName": "مدیریت‌گر",
+        "description": "مدیریت‌گر یک پلتفرم وب‌محور برای مدیریت ساده‌سازی‌شده سرورهای لینوکس و کانتینرهای Docker است. این ابزار با حذف نیاز به تایپ دستورات ترمینال، امکان کنترل بصری و یکپارچه‌سازی هشدارها را فراهم می‌کند. همچنین از هوش مصنوعی برای تولید اسکریپت‌های خودکار استفاده می‌کند.",
+        "marketOpportunity": "بازار ایران با وجود رشد استارتاپ‌ها و نیاز به زیرساخت‌های ابری، کمبود ابزارهای مدیریتی ساده و بصری برای سرورهای VPS را دارد. رقابت با ابزارهای خارجی به دلیل تحریم‌ها و مشکلات پرداخت، فرصت بزرگی برای یک محصول بومی ایجاد می‌کند.",
+        "estimatedBudget": "۳ تا ۵ میلیارد تومان",
+        "targetAudience": "برنامه‌نویسان فرانت‌اند و بک‌اند، تیم‌های DevOps کوچک، و استارتاپ‌هایی که زیرساخت خود را روی VPS مدیریت می‌کنند.",
+        "challenges": [
+          "اعتمادسازی کاربران نسبت به اجرای اسکریپت‌های تولید شده توسط هوش مصنوعی روی سرورهای زنده",
+          "رقابت با ابزارهای رایگان و متن‌باز مانند Portainer یا Docker Desktop"
+        ],
+        "monetization": [
+          "مدل فریمیوم با قابلیت‌های پایه رایگان و پلن‌های حرفه‌ای برای تیم‌ها",
+          "فروش اشتراک ماهانه برای دسترسی به هوش مصنوعی پیشرفته و مانیتورینگ گسترده"
+        ],
+        "techStack": [
+          "Next.js",
+          "PostgreSQL",
+          "WebSocket",
+          "Docker API"
+        ],
+        "confidence": 80
+      }
     },
     {
       "id": "ph-yesterday-6",
@@ -71206,6 +71505,52 @@
       }
     },
     {
+      "id": "ph-today-2",
+      "date": "2026-12-25",
+      "rank": 2,
+      "name": "Bun 1.5",
+      "slug": "bun-1-5",
+      "tagline": "Compile TypeScript and JavaScript to native executables",
+      "description": "Bun 1.5 compiles TypeScript and JavaScript to machine code ahead of time, npm packages included. Bun reports that Claude Code uses 40% less memory and CPU since it switched to the new compiler. A type checker, a linter and a formatter are now built in, and bun test runs files written for Vitest. Free, open source and MIT licensed.",
+      "category": "Open Source • Software Engineering • Developer Tools • GitHub",
+      "categoryFa": "متن‌باز • Software Engineering • ابزار توسعه‌دهندگان • گیت‌هاب",
+      "url": "https://www.producthunt.com/products/bun-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/40fd73b3-1868-4f9a-b5b1-4aee3e251ecd.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/launch-image-uploads/18f8abd3-2091-4d71-915e-81eddfd7d89a/08db880b7f6d6eb3ea24242ce115d2fe3c41b002f007a94421e7d82716fd7a6a.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/1ebf24ed-3898-48db-9c6d-ccef06183c4f/9a4ebf18cb595afea4dd0fff2b76de80074cb5b373e24220608205d5c781bde7.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/8aae7670-eb7f-44a1-95de-2a3625273b50/d31f9cc4842bd81869c606af9999105c23de98b0a74743e9a9bb9d6307c627da.png?auto=format",
+        "https://ph-files.imgix.net/7455ea94-e0b2-44bf-8f1f-779e5d1609fa.png?auto=format"
+      ],
+      "maker": "",
+      "makerTitle": "",
+      "featuredAt": "2026-12-25T08:01:00Z",
+      "votes": 173,
+      "websiteUrl": "https://www.producthunt.com/r/Z4FEIDLOGHYLUO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hey Product Hunt! 👋Your JavaScript is too slow? Rewrite it in Go or Rust. That has been the standard advice for years. Bun 1.5 has a different answer: compile it.bun compile turns your TypeScript or JavaScript into a native executable, npm packages included. According to Bun, Claude Code uses 40% less memory and 40% less CPU since it switched. Bun belongs to Anthropic, so that's their own number, but it's also a tool many of us have running all day.There's a type checker, a linter and a formatter in there now, too. Three fewer things to install.Before you upgrade: 1.5 has breaking changes, so do read the release notes first.What would you compile first?I'm the hunter, not on the team."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Compiling to a native executable with npm packages included is the headline, but the built-in type checker, linter and formatter might be what actually changes my day-to-day — that's three configs I currently keep in sync across projects. Do bun check / lint / fmt read existing tsconfig and lint/format configs, or is it a fresh config to migrate to? And does bun test running Vitest files cover the mocking APIs too, or just the test syntax?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Compiling CLI tools to a single native binary is great for Linux users, since it skips the Node version dance entirely. Does bun compile support cross-compiling for linux-arm64 from an x86_64 machine, and can the built-in type checker run alongside an existing tsc setup in CI or is it meant to replace it?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Compiling TypeScript with its npm packages into one native executable, plus a built-in type checker, linter and formatter, means fewer tools to install for a small CLI. The 40% less memory number for Claude Code is from Bun itself since Anthropic owns it, so I would want to measure on my own project; does bun compile handle native addons like sharp or better-sqlite3, or only pure JS packages?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "40% less memory and CPU is impressive but it's do larger typescript projects see similar gains?"
+        }
+      ]
+    },
+    {
       "id": "ph-today-7",
       "date": "2026-08-13",
       "rank": 7,
@@ -71580,52 +71925,6 @@
         ],
         "confidence": 80
       }
-    },
-    {
-      "id": "ph-today-2",
-      "date": "2026-12-25",
-      "rank": 2,
-      "name": "Bun 1.5",
-      "slug": "bun-1-5",
-      "tagline": "Compile TypeScript and JavaScript to native executables",
-      "description": "Bun 1.5 compiles TypeScript and JavaScript to machine code ahead of time, npm packages included. Bun reports that Claude Code uses 40% less memory and CPU since it switched to the new compiler. A type checker, a linter and a formatter are now built in, and bun test runs files written for Vitest. Free, open source and MIT licensed.",
-      "category": "Open Source • Software Engineering • Developer Tools • GitHub",
-      "categoryFa": "متن‌باز • Software Engineering • ابزار توسعه‌دهندگان • گیت‌هاب",
-      "url": "https://www.producthunt.com/products/bun-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/40fd73b3-1868-4f9a-b5b1-4aee3e251ecd.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/launch-image-uploads/18f8abd3-2091-4d71-915e-81eddfd7d89a/08db880b7f6d6eb3ea24242ce115d2fe3c41b002f007a94421e7d82716fd7a6a.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/1ebf24ed-3898-48db-9c6d-ccef06183c4f/9a4ebf18cb595afea4dd0fff2b76de80074cb5b373e24220608205d5c781bde7.png?auto=format",
-        "https://ph-files.imgix.net/launch-image-uploads/8aae7670-eb7f-44a1-95de-2a3625273b50/d31f9cc4842bd81869c606af9999105c23de98b0a74743e9a9bb9d6307c627da.png?auto=format",
-        "https://ph-files.imgix.net/7455ea94-e0b2-44bf-8f1f-779e5d1609fa.png?auto=format"
-      ],
-      "maker": "",
-      "makerTitle": "",
-      "featuredAt": "2026-12-25T08:01:00Z",
-      "votes": 171,
-      "websiteUrl": "https://www.producthunt.com/r/Z4FEIDLOGHYLUO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hey Product Hunt! 👋Your JavaScript is too slow? Rewrite it in Go or Rust. That has been the standard advice for years. Bun 1.5 has a different answer: compile it.bun compile turns your TypeScript or JavaScript into a native executable, npm packages included. According to Bun, Claude Code uses 40% less memory and 40% less CPU since it switched. Bun belongs to Anthropic, so that's their own number, but it's also a tool many of us have running all day.There's a type checker, a linter and a formatter in there now, too. Three fewer things to install.Before you upgrade: 1.5 has breaking changes, so do read the release notes first.What would you compile first?I'm the hunter, not on the team."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Compiling to a native executable with npm packages included is the headline, but the built-in type checker, linter and formatter might be what actually changes my day-to-day — that's three configs I currently keep in sync across projects. Do bun check / lint / fmt read existing tsconfig and lint/format configs, or is it a fresh config to migrate to? And does bun test running Vitest files cover the mocking APIs too, or just the test syntax?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Compiling CLI tools to a single native binary is great for Linux users, since it skips the Node version dance entirely. Does bun compile support cross-compiling for linux-arm64 from an x86_64 machine, and can the built-in type checker run alongside an existing tsc setup in CI or is it meant to replace it?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Compiling TypeScript with its npm packages into one native executable, plus a built-in type checker, linter and formatter, means fewer tools to install for a small CLI. The 40% less memory number for Claude Code is from Bun itself since Anthropic owns it, so I would want to measure on my own project; does bun compile handle native addons like sharp or better-sqlite3, or only pure JS packages?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "40% less memory and CPU is impressive but it's do larger typescript projects see similar gains?"
-        }
-      ]
     },
     {
       "id": "ph-yesterday-7",
@@ -74076,7 +74375,58 @@
           "user": "[REDACTED]",
           "text": "This is really cool. I saw this on the homepage and thought it was going to be another startup killed by Claude. Turns out it's actually shipped by Anthropic."
         }
-      ]
+      ],
+      "faDescription": "کلود اکنون می‌تواند ویجت‌های شخصی‌سازی‌شده برای صفحه اصلی گوشی هوشمند شما بسازد. کافی است آنچه را که می‌خواهید ببینید توصیف کنید، مانند یادداشت‌های جلسه بعدی یا تابلوی امتیازات بازی، تا کلود آن را برای شما طراحی کرده و بسازد. این ویجت‌ها می‌توانند اطلاعات را از یک برنامه متصل دریافت کنند و حتی در صورت بسته بودن برنامه کلود، اطلاعات خود را به‌روز نگه دارند. همچنین می‌توانید در هر زمان از کلود بخواهید تغییرات دلخواهتان را روی آن‌ها اعمال کند. این قابلیت در حال حاضر در فاز بتا روی آیفون، آی‌پد و اندروید برای کاربران طرح‌های پرو، مکس و اولترا در دسترس است.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام به همکاران پروداکت هانت 👋 از معرفی ویجت‌های کلود در امروز بسیار هیجان‌زده هستیم. کلود اکنون می‌تواند ویجت‌های شخصی‌سازی‌شده برای صفحه اصلی گوشی شما بسازد. کافی است آنچه می‌خواهید ببینید را توصیف کنید تا کلود آن را بسازد و حتی در صورت بسته بودن برنامه، به‌روزرسانی آن ادامه می‌یابد. کلود پیش‌نمایش کوتاهی از آن را در X به اشتراک گذاشته است. چند نمونه از جامعه کاربران: ویجتی که هر روز صبح داده‌های تازه سرچ کنسول و آنالیتیکس را از طریق MCP دریافت می‌کند، یا ویجت عکاسی که پیش‌بینی‌های هواشناسی را مقایسه کرده و روزهای با بهترین نور را مشخص می‌کند. توصیف با زبان ساده همان بخشی است که عاشقش هستم، زیرا فقط کافی است از کلود بخواهید هر چیزی را که اشتباه است تغییر دهد. برنامه‌های متصل اجازه می‌دهند هر ویجت از یک برنامه داده بکشد، مانند ویجت آماده‌سازی جلسه با دکمه پیوستن به تماس بعدی. می‌توانید همین حالا آن را در آیفون، آی‌پد یا اندروید امتحان کنید."
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "این قابلیت در ترکیب با MCPها می‌تواند فوق‌العاده باشد. آیا امکان به اشتراک‌گذاری این ویجت‌ها با چندین نفر وجود دارد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "به عنوان کسی که با زمان‌بندی‌های WidgetKit دست‌وپنجه نرم کرده است، بخش 'ادامه به‌روزرسانی حتی هنگام بسته بودن برنامه' جالب‌ترین قسمت برای من است؛ این ویجت‌های متصل چقدر می‌توانند به‌روز بمانند و آیا زمان آخرین به‌روزرسانی داده‌ها را نشان می‌دهند؟ حلقه ویرایش با زبان ساده نیز برای ویجت‌ها بسیار مناسب است، زیرا اکثر تغییرات فقط چیدمان و تصمیم‌گیری در مورد نمایش سریع داده‌ها است."
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "محدودیت یک برنامه متصل به ازای هر ویجت منطقی است. آیا ویجت می‌تواند مستقیماً برنامه‌ای که از آن داده می‌گیرد را باز کند یا فقط ارقام را نشان می‌دهد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "آیا می‌توانم ویجتی را که ساخته‌ام با دوستم به اشتراک بگذارم یا آن‌ها باید آن را از صفر بسازند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "این واقعاً جالب است. من این را در صفحه اصلی دیدم و فکر کردم استارتاپ دیگری است که توسط کلود نابود شده است، اما مشخص شد که در واقع توسط خود انتروپیک عرضه شده است."
+        }
+      ],
+      "aiReview": "مسئله و راه‌حل: ساخت ویجت‌های موبایل معمولاً نیازمند دانش کدنویسی (مانند Swift/WidgetKit یا Android Jetpack) است. Claude Widgets این مانع را با استفاده از پردازش زبان طبیعی حذف کرده و به کاربران امکان می‌دهد صرفاً با توصیف متنی، ویجت دلخواه خود را ایجاد کنند.\n\nمعماری و تکنولوژی: این ابزار از مدل‌های زبانی انتروپیک برای تولید UI پویای ویجت و کدهای مربوطه استفاده می‌کند. همچنین با بهره‌گیری از پروتکل MCP (Model Context Protocol)، ویجت‌ها می‌توانند بدون باز بودن برنامه کلود، داده‌ها را در پس‌زمینه از سرویس‌های ثالث دریافت و به‌روزرسانی کنند.\n\nمدل درآمدی: این ویژگی به عنوان یک مزیت رقابتی ارزشمند برای ارتقای کاربران به پلن‌های پولی (Pro, Max, Ultra) استفاده می‌شود تا ارزش پیشنهادی اشتراک‌های انتروپیک را افزایش دهد.\n\nنقاط قوت:\n۱. سهولت فوق‌العاده در ویرایش و تغییر چیدمان تنها با دستور متنی.\n۲. به‌روزرسانی پس‌زمینه حتی هنگام بسته بودن اپلیکیشن.\n۳. قابلیت یکپارچه‌سازی با ابزارهای مختلف از طریق MCP.\n\nنقاط ضعف:\n۱. محدودیت فعلی به اتصال تنها یک برنامه به ازای هر ویجت.\n۲. محدودیت‌های سیستم‌عامل‌ها در فرکانس به‌روزرسانی و مصرف باتری.\n\nنکته طلایی برای ایران: توسعه نمونه بومی این ابزار با قابلیت اتصال به APIهای سرویس‌های ایرانی (مانند تقویم شمسی، صرافی‌های رمزارز، و نرم‌افزارهای حسابداری شخصی) می‌تواند به سرعت سهم بازار بالایی میان کاربران حرفه‌ای فارسی‌زبان کسب کند.",
+      "iranEquivalent": {
+        "productName": "ویجتینو (ویجت‌ساز هوشمند فارسی)",
+        "description": "این محصول یک ابزار هوشمند بومی است که به کاربران ایرانی امکان می‌دهد با وارد کردن دستورات متنی ساده، ویجت‌های سفارشی برای گوشی خود بسازند. این ویجت‌ها قابلیت اتصال به سرویس‌ها و ابزارهای بومی مانند تقویم شمسی، برنامه‌های مدیریت مالی ایرانی و اخبار را دارند. کاربران بدون نیاز به دانش برنامه‌نویسی می‌توانند ظاهر و محتوای ویجت را در لحظه تغییر دهند.",
+        "marketOpportunity": "با توجه به علاقه زیاد کاربران ایرانی به شخصی‌سازی تلفن همراه و نیاز به دسترسی سریع به اطلاعات بومی مانند تقویم شمسی و قیمت ارز، پتانسیل بالایی در این بازار وجود دارد. نبود یک ویجت‌ساز مبتنی بر هوش مصنوعی که با سرویس‌های ایرانی همگام باشد، فرصت مناسبی برای ورود به بازار ایجاد می‌کند.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "کاربران حرفه‌ای موبایل، مدیران محصول، فری‌لنسرها و علاقه‌مندان به ابزارهای افزایش بهره‌وری",
+        "challenges": [
+          "محدودیت‌های فنی سیستم‌عامل‌های iOS و اندروید در به‌روزرسانی‌های پس‌زمینه و مدیریت شارژ باتری",
+          "عدم وجود APIهای استاندارد و باز در اکثر اپلیکیشن‌های بومی ایرانی برای اتصال به ویجت"
+        ],
+        "monetization": [
+          "مدل اشتراک ماهانه برای دسترسی به ویژگی‌های پیشرفته و به‌روزرسانی‌های آنی",
+          "فروش قالب‌ها و ویجت‌های آماده در یک مارکت‌پلیس اختصاصی"
+        ],
+        "techStack": [
+          "Next.js",
+          "PostgreSQL",
+          "React Native",
+          "FastAPI",
+          "Python"
+        ],
+        "confidence": 80
+      }
     },
     {
       "id": "ph-yesterday-8",
@@ -74139,7 +74489,66 @@
           "user": "[REDACTED]",
           "text": "To your question: in Korea it's still insurance and loan paperwork for small companies. Clients print, sign, scan, then send a phone photo that is half cut off. \"Identify once, sign many\" is the part that would save the most back-and-forth. Does the QES identity carry over if the same person signs for two different organisations on notarity?"
         }
-      ]
+      ],
+      "faDescription": "با استفاده از نوتاریتی می‌توانید اسناد خود را بدون نیاز به چاپ، ارسال پستی یا مراجعه حضوری، امضا و ثبت رسمی (دفترخانه‌ای) کنید. این سامانه امکان امضای اسناد با امضای الکترونیکی معتبر و قانونی (QES) را فراهم می‌سازد؛ کافی است سند خود را بارگذاری کرده و امضاکنندگان را از طریق ایمیل دعوت نمایید. کاربران تنها یک‌بار احراز هویت می‌شوند و پس از آن می‌توانند هر تعداد سندی را که نیاز دارند امضا کنند. در صورت نیاز به سردفتر، می‌توانید به صورت آنلاین با سردفتران همکار از هر کشوری ارتباط برقرار کنید که شامل خدمات آپوستیل نیز می‌شود. همچنین اگر صرفاً برای استفاده شخصی امضا می‌کنید، ماهانه ۱۰ امضای الکترونیکی معمولی (SES) به صورت رایگان در اختیار خواهید داشت.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام به سازندگان و فعالان، من پیت هستم از تیم نوتاریتی. امروز ما قابلیت امضای الکترونیکی (eSignatures) را رونمایی می‌کنیم. این امضاها از نوع امضای الکترونیکی معتبر (QES) هستند، بنابراین از نظر قانونی دقیقاً برابری می‌کنند با امضای دستی شما در تمامی ۲۷ کشور عضو اتحادیه اروپا. چرا آن را ساختیم: بیش از ۱۵۰۰ شرکت در حال حاضر از نوتاریتی برای ثبت رسمی آنلاین اسناد استفاده می‌کنند و امضای الکترونیکی بیشترین درخواستی بود که از ما داشتند. این کار کاملاً منطقی است؛ مشتریان آن‌ها قبلاً برای وقت ملاقات دفترخانه احراز هویت شده‌اند، پس چرا آن‌ها را برای امضای قرارداد بعدی به جای دیگری بفرستیم؟ آنچه دریافت می‌کنید: یک‌بار احراز هویت کنید و به هر تعداد که نیاز دارید امضا کنید. بدون قیمت‌گذاری به ازای هر کاربر: از ۴۹ یورو در ماه برای کل سازمان شما، یا ۱۰ یورو برای هر امضا اگر فقط شخص خودتان هستید. در نهایت به دفتر اسناد رسمی نیاز دارید؟ سردفتران همکار ما در همان حساب کاربری خدمات ثبت آنلاین را انجام می‌دهند که شامل آپوستیل نیز می‌شود. خب، یک سوال صادقانه برای بخش نظرات: هنوز در سال ۲۰۲۶ کدام اسناد را چاپ، امضا، اسکن و پست می‌کنید؟"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "مدت زمان اعتبار احراز هویت یک‌باره چقدر است؟ در فرآیندهای شناخت مشتری (KYC) معمولاً وقتی مدرک شناسایی افراد منقضی می‌شود، از آن‌ها می‌خواهیم دوباره احراز هویت کنند. آیا اینجا هم همین اتفاق می‌افتد یا گواهی QES تاریخ انقضای مستقل خود را دارد؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "دریافت آنلاین آپوستیل بدون نیاز به مراجعه حضوری به اداره، یک قابلیت فوق‌العاده برای کارهای فرامرزی در اتحادیه اروپاست 🙌 کشورهای بعدی کدامند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "چرا باید از امضای الکترونیکی گوگل داکس به این سرویس مهاجرت کنم؟ آیا اعتبار قانونی QES تفاوت اصلی برای قراردادهاست؟"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "اجاره‌نامه‌ها و تأییدیه‌های ویزا هنوز برای من از مواردی هستند که باید چاپ، امضا و اسکن شوند. آیا آپوستیل‌های انجام‌شده توسط سردفتران همکار شما برای اسناد صادرشده در خارج از اتحادیه اروپا و سوئیس هم معتبر است یا فقط شامل اسناد صادرشده در آن مناطق می‌شود؟"
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "عدم قیمت‌گذاری بر اساس تعداد کاربر واقعاً بهترین بخش آن است، هزینه صندلی‌های سرویس داکوساین خیلی سریع بالا می‌رود."
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "تبریک برای انتشار این محصول! 🎉 آیا ارائه امضای الکترونیکی جدید هم از ZertES سوئیس و هم از eIDAS پشتیبانی می‌کند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "در پاسخ به سوال شما: در کره هنوز مدارک بیمه و وام برای شرکت‌های کوچک به همین روش سنتی است. مشتریان چاپ، امضا و اسکن می‌کنند و سپس عکس موبایلی می‌فرستند که نصف آن قطع شده است. بخش «یک‌بار احراز هویت کن، بارها امضا کن» قسمتی است که بیشترین رفت و آمد کاری را کاهش می‌دهد. آیا هویت QES در صورتی که همان شخص برای دو سازمان مختلف در نوتاریتی امضا کند، منتقل می‌شود؟"
+        }
+      ],
+      "aiReview": "مسئله و راه‌حل: نوتاریتی (notarity) مشکل اتلاف وقت، هزینه‌های پستی و فرآیندهای پیچیده کاغذبازی در امضا و ثبت رسمی اسناد بین‌المللی را حل کرده است. راه‌حل آن، ارائه‌ی یک بستر امن برای احراز هویت یک‌باره، امضای الکترونیکی با اعتبار قانونی حقوقی (QES) و اتصال آنلاین به سردفتران برای اخذ گواهی و آپوستیل است.\n\nمعماری و تکنولوژی: این پلتفرم از استانداردهای پیشرفته رمزنگاری، گواهی‌های eIDAS و ZertES، و زیرساخت تماس تصویری امن برای احراز هویت و جلسات سردفتری استفاده می‌کند. لایه فرانت‌اند مدرن و دیتابیس‌های قدرتمند برای نگهداری امن هش اسناد طراحی شده‌اند.\n\nمدل درآمدی: مدل اقتصادی شامل پلن‌های اشتراک سازمانی (از ۴۹ یورو در ماه) بدون محدودیت کاربر، مدل پرداخت به ازای هر امضا (۱۰ یورو) و هزینه‌های مربوط به خدمات رسمی سردفتری و آپوستیل است. ارائه ۱۰ امضای مجانی ماهانه نیز به عنوان قلاب جذب کاربر (Freemium) عمل می‌کند.\n\nنقاط قوت: عدم قیمت‌گذاری بر اساس تعداد کاربر (مشکل بزرگ داکوساین)، احراز هویت یک‌باره برای امضاهای متعدد، و پشتیبانی یکپارچه از آپوستیل بین‌المللی.\n\nنقاط ضعف: وابستگی شدید به قوانین حقوقی کشورهای مختلف و چالش‌های احراز هویت مدارک شناسایی خارج از اتحادیه اروپا.\n\nنکته طلایی برای ایران: در بازار ایران، بزرگ‌ترین ارزش پیشنهادی چنین محصولی می‌تواند اتصال به سامانه «ثنا» و «شاهکار» برای حذف نیاز به حضور در دفاتر اسناد رسمی جهت گواهی امضا و وکالت‌نامه‌های ساده باشد؛ به‌ویژه تمرکز روی تسهیل امور حقوقی ایرانیان خارج از کشور که مراجعات کنسولی پیچیده‌ای دارند.",
+      "iranEquivalent": {
+        "productName": "ثبتی‌نو (امضای دیجیتال و دفترخانه آنلاین)",
+        "description": "پلتفرم جامع امضای دیجیتال معتبر و ثبت رسمی اسناد به صورت آنلاین و غیرحضوری در ایران. این سامانه با احراز هویت یک‌باره از طریق ثنا و شاهکار، امکان امضای حقوقی قراردادها را فراهم می‌کند. همچنین امکان ثبت رسمی اسناد تجاری و ملکی با همکاری دفاتر اسناد رسمی بدون نیاز به حضور فیزیکی میسر می‌شود.",
+        "marketOpportunity": "با الزامی شدن استفاده از امضای دیجیتال در سامانه ثبت من و روند دیجیتالی‌شدن خدمات قوه قضاییه، بازار تشنه ابزار یکپارچه‌ساز است. همچنین نیاز ایرانیان خارج از کشور به تاییدات رسمی و وکالت‌نامه‌ها بدون مراجعه به سفارت‌خانه‌ها ظرفیت بسیار بالایی ایجاد کرده است.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "شرکت‌های حقوقی و تجاری، استارتاپ‌ها، دفاتر اسناد رسمی، مشاورین املاک و ایرانیان خارج از کشور",
+        "challenges": [
+          "موانع رگولاتوری و انحصار سازمان ثبت اسناد و املاک در احراز هویت حضوری",
+          "چالش پذیرش حقوقی امضای الکترونیکی در دادگاه‌ها و محاکم سنتی"
+        ],
+        "monetization": [
+          "فروش اشتراک سازمانی بدون محدودیت تعداد کاربر",
+          "دریافت کارمزد به ازای هر گواهی امضا یا سند رسمی صادر شده"
+        ],
+        "techStack": [
+          "Next.js",
+          "PostgreSQL",
+          "Node.js",
+          "Docker",
+          "WebRTC"
+        ],
+        "confidence": 75
+      }
     },
     {
       "id": "ph-yesterday-4",
@@ -76378,6 +76787,64 @@
         ],
         "confidence": 65
       }
+    },
+    {
+      "id": "ph-today-3",
+      "date": "2026-12-25",
+      "rank": 3,
+      "name": "Hunted Space 3",
+      "slug": "hunted-space-3",
+      "tagline": "Your Product Hunt HQ: early stats, insights and dashboards",
+      "description": "The best way to monitor your launch day on Product Hunt. Hunted Space is the ultimate companion for Product Hunt makers and hunters. Use powerful analytics, real-time launch statistics, early performance indicators, hunter leaderboards, and beautifully designed dashboards to get the most out of your launch. Discover trending products, uncover valuable insights, track launch momentum, and understand what makes successful launches stand out!",
+      "category": "Analytics • Data & Analytics",
+      "categoryFa": "تحلیل داده • Data & Analytics",
+      "url": "https://www.producthunt.com/products/hunted-space?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/0337dc18-3bdf-45ca-a62d-f49b485c5086.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/e1fad190-141c-4c43-a02b-149484dae672.png?auto=format",
+        "https://ph-files.imgix.net/1109c202-2a2e-47dd-93f4-d8cdef6c4090.png?auto=format",
+        "https://ph-files.imgix.net/31963876-1124-4b3e-aa17-039365619a44.png?auto=format",
+        "https://ph-files.imgix.net/cc0bc7b2-392d-4677-b3b8-b47097b6abbf.jpeg?auto=format"
+      ],
+      "maker": "Dan Mindru",
+      "makerTitle": "Web developer",
+      "featuredAt": "2026-12-25T08:01:00Z",
+      "votes": 160,
+      "websiteUrl": "https://www.producthunt.com/r/XZ3HS2UCPHZCBG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hey Product Hunt 👋Dan here. I made Hunted Space with Alex and Sandra so you have the best possible place to track your next launch, discover hunters and understand how to have a great launch day!This is v3, and it lands on Christmas Day, so thanks for stopping by between the presents 🎄Hunted Space is a free launch-day dashboard for Product Hunt. No login, no extension.What's new in v3See the ranking in the first 4 hours. From midnight to 4 AM PT, PH hides upvotes and shuffles the homepage. We show the real order the whole time, with estimated upvotes and a likely range. Typical error is about 5%, and 9 in 10 real counts fall inside the range. Estimates show as dashed lines that turn solid at 4 AM.Guides for the hidden-vote hours: how many upvotes it takes to reach #1, top 3 and top 10, by weekday and hour; a launch-day timeline with a timezone converter and a 4 AM reminder for your calendar; and a \"why can't I see my rank?\" checker.Redesigned upcoming launches, launch history and stats pages.Live dashboard for any launch. Track upvotes, comments and upvote speed against the next 3 products, plus your live daily rank. It refreshes every 5 minutes.Today's top 10 charted by upvotes, comments and speed. There's a full-screen cinematic mode for launch-day watch parties.Time travel to any past day, and launch history back to 2014.Top Hunters leaderboard and hunter profiles, with #1 finishes, featured rate and topics.Launch calendar, where you can submit your upcoming launch for free.Product Hunt Pulse: featured vs. unfeatured launches over time.Top products by week, month, year and category.We'd love your feedback. What stat do you wish you had on launch day?Either way, thanks for stopping by and checking out Hunted.Space! 🙏"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "The hidden-vote-hours view is the part I'd actually keep open on launch day — not knowing if you're 3rd or 13th until 4 AM PT makes it hard to know whether to change anything or just wait. The guides for how many upvotes top 3 / top 10 usually take by weekday sound especially useful for that.One stat I'd love alongside the live speed: how my comment + upvote velocity compares to the median launch that day in the same category, not just the next 3 products. Rank tells you where you are, but a category baseline would tell you if a slow morning is you or just the day. Congrats on v3, and on shipping it on Christmas."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Ooooh nice!! Way better than refreshing a launch page every ten seconds haha. Congrats on v3 @dan_mindru"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "I use huntedspace for all my launches for many years, thx for making this Dan and good luck"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "upvote speed against the next 3 products is the number i'd actually watch, plain totals hide a lot early in the day. does the estimated order handle launches that get featured late?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Hunted space is a great platform to check the competition in the first 4 hours. Congrats @dan_mindru & team for the launch 🙌🏻"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "does it show which launches got featured later in the day and what they had in common before that"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Hey @dan_mindru and team, launching on Christmas day is bold 😄 Seeing the real order in the first 4 hours when PH hides upvotes is super useful for makers. Congrats on v3, best wishes ahead!"
+        }
+      ]
     },
     {
       "id": "ph-today-10",
@@ -79351,7 +79818,54 @@
           "user": "[REDACTED]",
           "text": "Such a great demo live stream!! I've bene using HeyClicky for a while and unfortunately, this is gonna kill it..."
         }
-      ]
+      ],
+      "faDescription": "اسکای‌دایو (Skydive) روشی کاملاً جدید برای تعامل و استفاده از رایانه است. شما می‌توانید تنها با صحبت کردن یا تایپ متن، خواسته خود را به چت‌جی‌پتی بگویید تا صفحه نمایش شما را ببیند و هم‌زمان با مشاهده شما، بر روی برنامه‌ها کلیک کرده، تایپ کند و میان آن‌ها جابه‌جا شود. طبق اعلام اوپن‌ای‌آی، این قابلیت بیش از ۱۰ برابر سریع‌تر از نسخه‌های قبلی کنترل رایانه توسط چت‌جی‌پتی است، زیرا استریم زنده ویدیو و صدا به آن اجازه می‌دهد حتی قبل از پایان درخواست شما، مرحله اول کاری را آغاز کند. شما می‌توانید در هر لحظه وارد عمل شده، مسیر انجام کار را هدایت کنید یا آن را متوقف سازید. این ویژگی در حال حاضر در نسخه دسکتاپ چت‌جی‌پتی برای سیستم‌عامل مک و برای کاربران اشتراک‌های Pro و Business Premium در حال انتشار است.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "درود به جامعه پروداکت هانت 👋 امروز از معرفی Skydive در چت‌جی‌پتی بسیار هیجان‌زده‌ام. آیا درباره Clicky اثر Farza شنیده‌اید؟ خب، اوپن‌ای‌آی تصمیم گرفته نسخه اختصاصی خودش را بسازد. اوپن‌ای‌آی به‌تازگی Skydive را معرفی کرده که در آن شما با گفتار یا نوشتار دستور می‌دهید و مدیریت لحظه‌ای مک خود را مشاهده می‌کنید. می‌توانید پست انتشار آن‌ها را در X ببینید. جهش بزرگ اصلی، استریم زنده ویدیو و صدا است. این قابلیت دسکتاپ و صدای شما را مستقیماً به مدل ارسال می‌کند تا حتی قبل از تمام شدن حرفتان کار را شروع کند؛ اوپن‌ای‌آی می‌گوید کاری که ۱۱ دقیقه طول می‌کشید حالا حدود ۲ دقیقه زمان می‌برد. حالت راهنمایی روی صفحه اولین چیزی است که من تست خواهم کرد، چرا که می‌تواند دقیقاً دور محل کلیک دایره بکشد و هم‌زمان به شما آموزش دهد. همین حالا می‌توانید آن را در برنامه مک چت‌جی‌پتی امتحان کنید: https://openai.com/index/meet-skydive. آن را تست کنید و به تیم بگوید چه چیزهایی با آن ساخته‌اید 🚀"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "حالت راهنمایی همان چیزی است که برای من جذابیت دارد؛ اینکه به جای گرفتن کامل کنترل، دور محل کلیک دایره بکشد و آموزش دهد. وقتی روی خود مک اقدام می‌کند، آیا قبل از کارهای غیرقابل بازگشت (مثل ارسال، حذف یا ثبت فرم) مکث کرده و تایید می‌گیرد یا اینکه هدایت و متوقف کردن وسط کار تنها راه کنترلی است؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "واقعاً عالی است! من تمام روز از قابلیت‌های استفاده از رایانه و مرورگر چت‌جی‌پتی استفاده می‌کنم، بنابراین این نسخه بسیار بهتر خواهد بود. اما هنوز در اتحادیه اروپا در دسترس نیست، امیدوارم به زودی فعال شود!"
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "چه دموی زنده فوق‌العاده‌ای!! من مدتی است از HeyClicky استفاده می‌کنم و متاسفانه این قابلیت جدید قرار است آن را نابود کند..."
+        }
+      ],
+      "aiReview": "مسئله و راه‌حل:\nانجام کارهای تکراری و چند مرحله‌ای در نرم‌افزارهای کامپیوتر، بخش زیادی از زمان کاربران را هدر می‌دهد. Skydive با ترکیب استریم زنده تصویری و صوتی، کنترل مرورگر و نرم‌افزارها را بر عهده می‌گیرد و با انجام ۱۰ برابری سریع‌تر کارهایی نظیر کلیک، تایپ و ناوبری، تجربه کاربری جدیدی خلق می‌کند.\n\nمعماری و تکنولوژی:\nاین محصول بر پایه مدل‌های مولتی‌مودال زنده (Live Streaming Video & Audio) توسعه یافته است. پردازش هم‌زمان ورودی تصویری صفحه نمایش و صدای کاربر، تاخیر پاسخ‌دهی را به حداقل رسانده و به مدل اجازه می‌دهد حتی پیش از اتمام جمله کاربر، اقدام را آغاز کند.\n\nمدل درآمدی:\nارائه در قالب اشتراک‌های پرپولی (Pro و Business Premium) در دسکتاپ مک، ارزش افزوده بالایی برای حفظ کاربران (Retention) و ارتقای پلن‌های درآمدی OpenAI ایجاد کرده است.\n\nنقاط قوت:\n- افزایش ۱۰ برابری سرعت به دلیل پردازش زنده و هم‌زمان داده‌ها.\n- حالت آموزشی و راهنمایی (Guidance Mode) با رسم دایره روی صفحه به جای کنترل کامل.\n- امکان مداخله و هدایت لحظه‌ای کاربر در طول انجام کار.\n\nنقاط ضعف:\n- ریسک‌های بالای حریم خصوصی و امنیت اطلاعات حساس روی صفحه نمایش.\n- احتمال خطای ابزار در انجام اکشن‌های حساس و غیرقابل بازگشت (مثل حذف یا ارسال داده).\n- عدم دسترسی در برخی جغرافیاها مانند اتحادیه اروپا به دلیل قوانین سخت‌گیرانه داده.\n\nنکته طلایی برای ایران:\nتوسعه یک ابزار بومی خودکارسازی مبتنی بر بینایی ماشین که بتواند کارهای تکراری در سامانه‌های ایرانی (مانند سامانه مودیان، ثبت اسناد، و نرم‌افزارهای حسابداری مثل سپیدار) را بدون نیاز به API رسمی انجام دهد، بازار B۲B فوق‌العاده جذابی در ایران خواهد داشت.",
+      "iranEquivalent": {
+        "productName": "دستیار هوشمند دسکتاپ (دسکتاپ‌یار)",
+        "description": "این محصول یک دستیار هوشمند مبتنی بر هوش مصنوعی برای کاربران ایرانی است که با پردازش تصویر صفحه نمایش و دریافت دستورات صوتی فارسی، امور اداری و دستی رایانه را به صورت خودکار انجام می‌دهد. سیستم با بررسی لحظه‌ای نمایشگر، روی برنامه‌های مختلف کلیک کرده و فرم‌ها را پر می‌کند تا سرعت کارهای تکراری کاربران افزایش یابد. همچنین کاربر می‌تواند در هر لحظه روند انجام کار را هدایت کرده یا آموزش‌های تعاملی دریافت کند.",
+        "marketOpportunity": "با توجه به حجم بالای کارهای دفتری تکراری مانند ثبت فاکتور در سامانه مودیان و نرم‌افزارهای حسابداری، نیازی جدی به اتوماسیون هوشمند تصویری در ایران وجود دارد. ارائه یک ابزار بومی با پشتیبانی کامل از زبان فارسی و سازگار با سیستم‌عامل‌های مختلف می‌تواند سهم بازار بالایی میان کسب‌وکارها و فریلنسرها کسب کند.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "حسابداران، فریلنسرها، مدیران IT، کارشناسان اداری و تمامی کاربرانی که با فرآیندهای تکراری نرم‌افزاری سر‌ و کار دارند.",
+        "challenges": [
+          "تأخیر شبکه (Latency) در استریم زنده ویدیو و چالش‌های پهنای باند",
+          "نگرانی‌های امنیتی و حریم خصوصی کاربران هنگام دسترسی سیستم به صفحه نمایش",
+          "پیچیدگی تشخیص عناصر رابط کاربری در نرم‌افزارهای قدیمی بومی"
+        ],
+        "monetization": [
+          "فروش اشتراک ماهانه و سالانه (SaaS)",
+          "ارائه پلن‌های سازمانی با امنیت بالا و نصب روی سرور داخلی",
+          "ارائه لایسنس به شرکت‌های نرم‌افزاری اتوماسیون اداری"
+        ],
+        "techStack": [
+          "Python",
+          "FastAPI",
+          "Electron",
+          "React",
+          "WebRTC",
+          "PostgreSQL",
+          "OpenAI Vision API"
+        ],
+        "confidence": 85
+      }
     },
     {
       "id": "ph-yesterday-7",
@@ -79924,64 +80438,6 @@
         ],
         "confidence": 80
       }
-    },
-    {
-      "id": "ph-today-3",
-      "date": "2026-12-25",
-      "rank": 3,
-      "name": "Hunted Space 3",
-      "slug": "hunted-space-3",
-      "tagline": "Your Product Hunt HQ: early stats, insights and dashboards",
-      "description": "The best way to monitor your launch day on Product Hunt. Hunted Space is the ultimate companion for Product Hunt makers and hunters. Use powerful analytics, real-time launch statistics, early performance indicators, hunter leaderboards, and beautifully designed dashboards to get the most out of your launch. Discover trending products, uncover valuable insights, track launch momentum, and understand what makes successful launches stand out!",
-      "category": "Analytics • Data & Analytics",
-      "categoryFa": "تحلیل داده • Data & Analytics",
-      "url": "https://www.producthunt.com/products/hunted-space?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/0337dc18-3bdf-45ca-a62d-f49b485c5086.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/e1fad190-141c-4c43-a02b-149484dae672.png?auto=format",
-        "https://ph-files.imgix.net/1109c202-2a2e-47dd-93f4-d8cdef6c4090.png?auto=format",
-        "https://ph-files.imgix.net/31963876-1124-4b3e-aa17-039365619a44.png?auto=format",
-        "https://ph-files.imgix.net/cc0bc7b2-392d-4677-b3b8-b47097b6abbf.jpeg?auto=format"
-      ],
-      "maker": "Dan Mindru",
-      "makerTitle": "Web developer",
-      "featuredAt": "2026-12-25T08:01:00Z",
-      "votes": 154,
-      "websiteUrl": "https://www.producthunt.com/r/XZ3HS2UCPHZCBG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hey Product Hunt 👋Dan here. I made Hunted Space with Alex and Sandra so you have the best possible place to track your next launch, discover hunters and understand how to have a great launch day!This is v3, and it lands on Christmas Day, so thanks for stopping by between the presents 🎄Hunted Space is a free launch-day dashboard for Product Hunt. No login, no extension.What's new in v3See the ranking in the first 4 hours. From midnight to 4 AM PT, PH hides upvotes and shuffles the homepage. We show the real order the whole time, with estimated upvotes and a likely range. Typical error is about 5%, and 9 in 10 real counts fall inside the range. Estimates show as dashed lines that turn solid at 4 AM.Guides for the hidden-vote hours: how many upvotes it takes to reach #1, top 3 and top 10, by weekday and hour; a launch-day timeline with a timezone converter and a 4 AM reminder for your calendar; and a \"why can't I see my rank?\" checker.Redesigned upcoming launches, launch history and stats pages.Live dashboard for any launch. Track upvotes, comments and upvote speed against the next 3 products, plus your live daily rank. It refreshes every 5 minutes.Today's top 10 charted by upvotes, comments and speed. There's a full-screen cinematic mode for launch-day watch parties.Time travel to any past day, and launch history back to 2014.Top Hunters leaderboard and hunter profiles, with #1 finishes, featured rate and topics.Launch calendar, where you can submit your upcoming launch for free.Product Hunt Pulse: featured vs. unfeatured launches over time.Top products by week, month, year and category.We'd love your feedback. What stat do you wish you had on launch day?Either way, thanks for stopping by and checking out Hunted.Space! 🙏"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Ooooh nice!! Way better than refreshing a launch page every ten seconds haha. Congrats on v3 @dan_mindru"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "I use huntedspace for all my launches for many years, thx for making this Dan and good luck"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "upvote speed against the next 3 products is the number i'd actually watch, plain totals hide a lot early in the day. does the estimated order handle launches that get featured late?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Hunted space is a great platform to check the competition in the first 4 hours. Congrats @dan_mindru & team for the launch 🙌🏻"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "does it show which launches got featured later in the day and what they had in common before that"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Hey @dan_mindru and team, launching on Christmas day is bold 😄 Seeing the real order in the first 4 hours when PH hides upvotes is super useful for makers. Congrats on v3, best wishes ahead!"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Can i get real time alerts when my launch ranking changes?"
-        }
-      ]
     },
     {
       "id": "ph-yesterday-5",
@@ -89660,6 +90116,49 @@
       }
     },
     {
+      "id": "ph-today-4",
+      "date": "2026-12-25",
+      "rank": 4,
+      "name": "Neutrino-2",
+      "slug": "neutrino-2-3",
+      "tagline": "Frontier 26B reasoning in 4.8GB",
+      "description": "Neutrino-2 compresses Inkling-2-Mini (26.4B) down to 4.8GB, pairing custom Metal 4 and CUDA kernels with Fermion-KV to fit 131K context in 6.3GB RAM. Ships via pip with a local UI, OpenAI-compatible API, and an Apache 2.0 agent CLI.",
+      "category": "Open Source • Artificial Intelligence",
+      "categoryFa": "متن‌باز • هوش مصنوعی",
+      "url": "https://www.producthunt.com/products/neutrino-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/9f5e2e16-7232-431e-9f9c-18e560243271.svg?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/605917d0-ef33-41cf-b233-cd527a250cdb.jpeg?auto=format",
+        "https://ph-files.imgix.net/5bd6bdca-9ea1-487e-ac6f-776c673a435a.svg?auto=format",
+        "https://ph-files.imgix.net/8c440254-0d74-4661-9177-fa7b99d633f8.svg?auto=format",
+        "https://ph-files.imgix.net/3ae48c54-3b41-4d34-b064-39b6fa3a7255.svg?auto=format",
+        "https://ph-files.imgix.net/1f0fe102-fe0e-4bd9-a62d-3032c065a5f3.svg?auto=format",
+        "https://ph-files.imgix.net/871daef5-5957-4d2e-b6b6-89cae2df2a49.svg?auto=format",
+        "https://ph-files.imgix.net/5059d91d-7feb-4a67-bd5d-914b039eca5d.svg?auto=format",
+        "https://ph-files.imgix.net/85c1bbf0-9407-4eec-8d5d-f4f993447aec.svg?auto=format",
+        "https://ph-files.imgix.net/80ac6d9c-a38a-4bbc-8b43-fc8cecba21b7.svg?auto=format"
+      ],
+      "maker": "Fermion Research",
+      "makerTitle": "Intelligence in a milliwatt",
+      "featuredAt": "2026-12-25T08:01:00Z",
+      "votes": 139,
+      "websiteUrl": "https://www.producthunt.com/r/JZMU44JVADZK3X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hi everyone!When I hunted Inkling 2 Mini here last month, @relli7 asked how much context it could handle on a 32GB Mac.Well, Fermion Research just got 131K tokens running on a 16GB MacBook Air :)They brought the weights down from 19.5GB to 4.8GB and compressed the KV cache too. Even with the context window full, the whole thing took up 6.3GB of RAM in their tests.You can also run it locally on Windows and Linux with an NVIDIA GPU."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Running a solid reasoning model right on a regular MacBook Air is kinda wild 🚀 Nice work @fermionresearch"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "131K tokens on a 16GB Air is the part that got me — compressing the KV cache alongside the weights is what makes that usable rather than just a demo. Curious how much quality drops off as you approach that full window versus staying around 32K, especially for code where the early context really matters."
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-8",
       "date": "2026-11-23",
       "rank": 8,
@@ -89853,49 +90352,6 @@
         ],
         "confidence": 80
       }
-    },
-    {
-      "id": "ph-today-4",
-      "date": "2026-12-25",
-      "rank": 4,
-      "name": "Neutrino-2",
-      "slug": "neutrino-2-3",
-      "tagline": "Frontier 26B reasoning in 4.8GB",
-      "description": "Neutrino-2 compresses Inkling-2-Mini (26.4B) down to 4.8GB, pairing custom Metal 4 and CUDA kernels with Fermion-KV to fit 131K context in 6.3GB RAM. Ships via pip with a local UI, OpenAI-compatible API, and an Apache 2.0 agent CLI.",
-      "category": "Open Source • Artificial Intelligence",
-      "categoryFa": "متن‌باز • هوش مصنوعی",
-      "url": "https://www.producthunt.com/products/neutrino-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/9f5e2e16-7232-431e-9f9c-18e560243271.svg?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/605917d0-ef33-41cf-b233-cd527a250cdb.jpeg?auto=format",
-        "https://ph-files.imgix.net/5bd6bdca-9ea1-487e-ac6f-776c673a435a.svg?auto=format",
-        "https://ph-files.imgix.net/8c440254-0d74-4661-9177-fa7b99d633f8.svg?auto=format",
-        "https://ph-files.imgix.net/3ae48c54-3b41-4d34-b064-39b6fa3a7255.svg?auto=format",
-        "https://ph-files.imgix.net/1f0fe102-fe0e-4bd9-a62d-3032c065a5f3.svg?auto=format",
-        "https://ph-files.imgix.net/871daef5-5957-4d2e-b6b6-89cae2df2a49.svg?auto=format",
-        "https://ph-files.imgix.net/5059d91d-7feb-4a67-bd5d-914b039eca5d.svg?auto=format",
-        "https://ph-files.imgix.net/85c1bbf0-9407-4eec-8d5d-f4f993447aec.svg?auto=format",
-        "https://ph-files.imgix.net/80ac6d9c-a38a-4bbc-8b43-fc8cecba21b7.svg?auto=format"
-      ],
-      "maker": "Fermion Research",
-      "makerTitle": "Intelligence in a milliwatt",
-      "featuredAt": "2026-12-25T08:01:00Z",
-      "votes": 138,
-      "websiteUrl": "https://www.producthunt.com/r/JZMU44JVADZK3X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hi everyone!When I hunted Inkling 2 Mini here last month, @relli7 asked how much context it could handle on a 32GB Mac.Well, Fermion Research just got 131K tokens running on a 16GB MacBook Air :)They brought the weights down from 19.5GB to 4.8GB and compressed the KV cache too. Even with the context window full, the whole thing took up 6.3GB of RAM in their tests.You can also run it locally on Windows and Linux with an NVIDIA GPU."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Running a solid reasoning model right on a regular MacBook Air is kinda wild 🚀 Nice work @fermionresearch"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "131K tokens on a 16GB Air is the part that got me — compressing the KV cache alongside the weights is what makes that usable rather than just a demo. Curious how much quality drops off as you approach that full window versus staying around 32K, especially for code where the early context really matters."
-        }
-      ]
     },
     {
       "id": "ph-yesterday-6",
@@ -104445,6 +104901,68 @@
       }
     },
     {
+      "id": "ph-yesterday-5",
+      "date": "2026-12-24",
+      "rank": 5,
+      "name": "Fastdive",
+      "slug": "fastdive",
+      "tagline": "Talk to your Mac: it sees your screen and does the work",
+      "description": "Fastdive is a small pointer with a face that lives on your Mac. It listens, sees your screen when you ask, clicks and types for you, draws on your apps and talks back. It asks before it sends, pays or deletes. Host Fastdive on iMessage and FaceTime at chert.dev, and reach it over a phone line from anywhere. It runs on the Claude Code you already have, or on your own Claude, Google or OpenAI key. Free and open source, for macOS 26 on Apple silicon.",
+      "category": "Mac • Open Source • Artificial Intelligence",
+      "categoryFa": "مک • متن‌باز • هوش مصنوعی",
+      "url": "https://www.producthunt.com/products/fastdive?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/1e3843dd-2648-4d7f-a68b-d640b0da9204.gif?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/b8f1bb48-219e-45cc-9b9e-6e343b082872.png?auto=format",
+        "https://ph-files.imgix.net/a4b2a19c-da15-4757-b583-2006af6e67b5.png?auto=format",
+        "https://ph-files.imgix.net/f55306db-1196-4e3f-ab49-929efe52d141.png?auto=format",
+        "https://ph-files.imgix.net/5ea97de6-43a2-4401-8a9a-2376c5b2574d.png?auto=format",
+        "https://ph-files.imgix.net/414bcbe4-c0df-46d2-9cda-253d584c6ab1.png?auto=format",
+        "https://ph-files.imgix.net/0b29f292-7e06-4023-aa59-2c363437d9b2.png?auto=format",
+        "https://ph-files.imgix.net/9809bdec-a2cb-482a-9114-b3fcc1c3f8a9.png?auto=format",
+        "https://ph-files.imgix.net/d2f554a6-152b-4aca-a8d2-309988480465.jpeg?auto=format"
+      ],
+      "maker": "Anish Kr Singh",
+      "makerTitle": "maker of Fastdive, fast and with taste!",
+      "featuredAt": "2026-12-24T08:01:00Z",
+      "votes": 121,
+      "websiteUrl": "https://www.producthunt.com/r/I4HHLUJXCJW7O4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hey Product Hunt, I'm Anish, and I made Fastdive at Velofy.I wanted to talk to my Mac and watch it do the thing, like OpenAI's Skydive, but on the Claude Code I already pay for, and with source anyone can read. So that's Fastdive: a little orange pointer that is always listening. You say \"set the name to Mila Joshi, choose the large plan and save it\", and it goes and does that, in the app you're looking at.It asks first. Sending, paying and deleting wait for your yes, by click or by voice, and Escape stops it at once.It explains by drawing. Ask how a chart works and it circles, sketches and writes right on top of it.It talks back like a person. It has one natural voice for 31 languages, which runs on the Mac itself, free and without a key.At your Mac, your voice stays there. It becomes text on the Mac. The model you chose gets that text and a picture of your screen, when you ask for something.It's free. You bring Claude Code, or a Claude, Google or OpenAI key.You can also host Fastdive on iMessage and FaceTime at chert.dev. That puts it on a phone line, so you can text or FaceTime your Mac while you're out: \"send Paul the San Francisco quotes\", and it texts you back for a yes before it sends. Chert is a separate paid service, and I work there as a founding engineer.What to know before you try it: it needs macOS 26 on Apple silicon, and Apple hasn't notarised it yet. That's why you install it with one line in Terminal or with Homebrew. The script is short and you can read it first.I'd love to hear what you asked it to do, and where it got things wrong. That helps me most."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "such a nice product, do u have plans for a Windows version?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Can I keep the drawings? A chart explained with circles on top of it makes sense today, and in a month I'll have forgotten half."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Congrats Anish. Letting fixed rules overrule the model, as you described to Taha, seems like the right call. What about afterwards: can I see a list of what it clicked and typed? When something goes wrong that's the first thing I'd look for, especially if I'd asked from my phone and wasn't watching."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Love that the voice side stays on the Mac. I'm curious about the screen side of that boundary: when it \"sees\" your screen, what exactly gets sent to the model you chose — a full screenshot, a crop around the active window, something lower-res? And is any of that retained after the task, or is it gone once the step is done? Also, do you redact things like password fields or a notification that pops up mid-task before the image goes out?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Hey @anishfyi congrats on launch :) That little orange pointer with a face is such a cute touch. And loved that it asks before sending, paying or deleting, that's exactly the part that makes me trust these agents. Would def try it with my Claude Code setup. Best wishes ahead 🙌"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "does it see all my monitors or just the one im on? and if a click lands on the wrong thing does it notice and fix it or stop and ask me"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "how does it not trigger when someone talks on a call or a video is playing out loud"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-9",
       "date": "2026-12-02",
       "rank": 9,
@@ -105649,68 +106167,6 @@
         ],
         "confidence": 75
       }
-    },
-    {
-      "id": "ph-yesterday-5",
-      "date": "2026-12-24",
-      "rank": 5,
-      "name": "Fastdive",
-      "slug": "fastdive",
-      "tagline": "Talk to your Mac: it sees your screen and does the work",
-      "description": "Fastdive is a small pointer with a face that lives on your Mac. It listens, sees your screen when you ask, clicks and types for you, draws on your apps and talks back. It asks before it sends, pays or deletes. Host Fastdive on iMessage and FaceTime at chert.dev, and reach it over a phone line from anywhere. It runs on the Claude Code you already have, or on your own Claude, Google or OpenAI key. Free and open source, for macOS 26 on Apple silicon.",
-      "category": "Mac • Open Source • Artificial Intelligence",
-      "categoryFa": "مک • متن‌باز • هوش مصنوعی",
-      "url": "https://www.producthunt.com/products/fastdive?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/1e3843dd-2648-4d7f-a68b-d640b0da9204.gif?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/b8f1bb48-219e-45cc-9b9e-6e343b082872.png?auto=format",
-        "https://ph-files.imgix.net/a4b2a19c-da15-4757-b583-2006af6e67b5.png?auto=format",
-        "https://ph-files.imgix.net/f55306db-1196-4e3f-ab49-929efe52d141.png?auto=format",
-        "https://ph-files.imgix.net/5ea97de6-43a2-4401-8a9a-2376c5b2574d.png?auto=format",
-        "https://ph-files.imgix.net/414bcbe4-c0df-46d2-9cda-253d584c6ab1.png?auto=format",
-        "https://ph-files.imgix.net/0b29f292-7e06-4023-aa59-2c363437d9b2.png?auto=format",
-        "https://ph-files.imgix.net/9809bdec-a2cb-482a-9114-b3fcc1c3f8a9.png?auto=format",
-        "https://ph-files.imgix.net/d2f554a6-152b-4aca-a8d2-309988480465.jpeg?auto=format"
-      ],
-      "maker": "Anish Kr Singh",
-      "makerTitle": "maker of Fastdive, fast and with taste!",
-      "featuredAt": "2026-12-24T08:01:00Z",
-      "votes": 120,
-      "websiteUrl": "https://www.producthunt.com/r/I4HHLUJXCJW7O4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hey Product Hunt, I'm Anish, and I made Fastdive at Velofy.I wanted to talk to my Mac and watch it do the thing, like OpenAI's Skydive, but on the Claude Code I already pay for, and with source anyone can read. So that's Fastdive: a little orange pointer that is always listening. You say \"set the name to Mila Joshi, choose the large plan and save it\", and it goes and does that, in the app you're looking at.It asks first. Sending, paying and deleting wait for your yes, by click or by voice, and Escape stops it at once.It explains by drawing. Ask how a chart works and it circles, sketches and writes right on top of it.It talks back like a person. It has one natural voice for 31 languages, which runs on the Mac itself, free and without a key.At your Mac, your voice stays there. It becomes text on the Mac. The model you chose gets that text and a picture of your screen, when you ask for something.It's free. You bring Claude Code, or a Claude, Google or OpenAI key.You can also host Fastdive on iMessage and FaceTime at chert.dev. That puts it on a phone line, so you can text or FaceTime your Mac while you're out: \"send Paul the San Francisco quotes\", and it texts you back for a yes before it sends. Chert is a separate paid service, and I work there as a founding engineer.What to know before you try it: it needs macOS 26 on Apple silicon, and Apple hasn't notarised it yet. That's why you install it with one line in Terminal or with Homebrew. The script is short and you can read it first.I'd love to hear what you asked it to do, and where it got things wrong. That helps me most."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "such a nice product, do u have plans for a Windows version?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Can I keep the drawings? A chart explained with circles on top of it makes sense today, and in a month I'll have forgotten half."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Congrats Anish. Letting fixed rules overrule the model, as you described to Taha, seems like the right call. What about afterwards: can I see a list of what it clicked and typed? When something goes wrong that's the first thing I'd look for, especially if I'd asked from my phone and wasn't watching."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Love that the voice side stays on the Mac. I'm curious about the screen side of that boundary: when it \"sees\" your screen, what exactly gets sent to the model you chose — a full screenshot, a crop around the active window, something lower-res? And is any of that retained after the task, or is it gone once the step is done? Also, do you redact things like password fields or a notification that pops up mid-task before the image goes out?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Hey @anishfyi congrats on launch :) That little orange pointer with a face is such a cute touch. And loved that it asks before sending, paying or deleting, that's exactly the part that makes me trust these agents. Would def try it with my Claude Code setup. Best wishes ahead 🙌"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "does it see all my monitors or just the one im on? and if a click lands on the wrong thing does it notice and fix it or stop and ask me"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "how does it not trigger when someone talks on a call or a video is playing out loud"
-        }
-      ]
     },
     {
       "id": "ph-yesterday-8",
@@ -109970,6 +110426,42 @@
       }
     },
     {
+      "id": "ph-today-5",
+      "date": "2026-12-25",
+      "rank": 5,
+      "name": "LangChain raven-1",
+      "slug": "langchain-raven-1",
+      "tagline": "Evaluate agent trajectories with answers tied to evidence",
+      "description": "raven-1 is LangChain Labs' model for evaluating agent trajectories, the records of messages, tool calls and subagents. Per LangChain, it handles trajectories of millions of tokens, answers several questions in one pass, and points to the exact text behind each answer. Use it in LangSmith Online Evaluators, OpenRouter or Vercel AI Gateway. $0.00075 per request plus $0.0025 per million input tokens.",
+      "category": "Artificial Intelligence",
+      "categoryFa": "هوش مصنوعی",
+      "url": "https://www.producthunt.com/products/langchain?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/c683639c-6b0d-4153-9e40-3efc82c44412.jpeg?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/52e302d6-e8f6-4c56-b50f-1ef3eb808461.png?auto=format",
+        "https://ph-files.imgix.net/40f8b29b-51a2-42a0-950f-0579ba69dfc2.png?auto=format",
+        "https://ph-files.imgix.net/f4813fae-0a2b-4eb1-b333-748522e8b50e.png?auto=format",
+        "https://ph-files.imgix.net/7059362e-cb37-4f1d-9969-615043d716f7.png?auto=format",
+        "https://ph-files.imgix.net/08b1c81e-79a7-42a5-bfc1-977d97d8fe11.png?auto=format",
+        "https://ph-files.imgix.net/cd992494-ee22-4497-b16b-fdab7c7c613d.jpeg?auto=format"
+      ],
+      "maker": "",
+      "makerTitle": "",
+      "featuredAt": "2026-12-25T08:01:00Z",
+      "votes": 115,
+      "websiteUrl": "https://www.producthunt.com/r/ITMQD2K2LRKF2Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "LangChain Labs just introduced raven-1. It's a model for one specific job: judging how an AI agent behaved.When an agent runs, it leaves a record of its messages, tool calls and subagents. LangChain calls that a trajectory. Reading these by hand doesn't scale, and feeding them to a general model as flat text can cut off the parts that matter. raven-1 is built to evaluate them directly.What it does:Long runs: evaluates trajectories of millions of tokensMany questions at once: answers several evaluation questions in one pass, like \"Was the user frustrated?\" or \"Did the agent get stuck in a loop?\"Evidence spans: points to the exact text in messages and tool calls that supports each answer, so you can check the reasoningFormats: takes LangSmith messages, OpenAI Chat Completions, OpenAI Responses, Anthropic Messages and ATIFWhere to use it:LangSmith Online Evaluators: attach it to a project, pick raven-1 and write your questions, with no judge prompt neededOpenRouter and Vercel AI Gateway: as langchain/raven-1, with or without LangSmithPricing, per LangChain: $0.00075 per request plus $0.0025 per million input tokens, and tokens beyond 200K are billed at 20% of the standard rate. It's free until December 31, 2026, in LangSmith Online Evaluators.Good fit if you run agents in production and want to find problems like loops or frustrated users without reading every trace. It's less of a fit if you need a model you can host yourself, or if you're outside the US.How do you check your agents today: reading traces, a judge prompt, or something else?P.S. I hunt the latest and greatest launches in tech, SaaS and AI, follow to be notified → @rohanrecommends"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Evidence spans are the part I'd actually trust here. A judge score on its own is hard to act on, but being pointed to the exact tool call where an agent started looping makes the verdict checkable instead of another black box. Curious how it behaves on the messy middle cases — when a trajectory is mostly fine but one subagent went off the rails, does the evidence stay scoped to that subagent, or does the whole run get flagged?"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-8",
       "date": "2026-12-21",
       "rank": 8,
@@ -111323,42 +111815,6 @@
         ],
         "confidence": 80
       }
-    },
-    {
-      "id": "ph-today-5",
-      "date": "2026-12-25",
-      "rank": 5,
-      "name": "LangChain raven-1",
-      "slug": "langchain-raven-1",
-      "tagline": "Evaluate agent trajectories with answers tied to evidence",
-      "description": "raven-1 is LangChain Labs' model for evaluating agent trajectories, the records of messages, tool calls and subagents. Per LangChain, it handles trajectories of millions of tokens, answers several questions in one pass, and points to the exact text behind each answer. Use it in LangSmith Online Evaluators, OpenRouter or Vercel AI Gateway. $0.00075 per request plus $0.0025 per million input tokens.",
-      "category": "Artificial Intelligence",
-      "categoryFa": "هوش مصنوعی",
-      "url": "https://www.producthunt.com/products/langchain?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/c683639c-6b0d-4153-9e40-3efc82c44412.jpeg?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/52e302d6-e8f6-4c56-b50f-1ef3eb808461.png?auto=format",
-        "https://ph-files.imgix.net/40f8b29b-51a2-42a0-950f-0579ba69dfc2.png?auto=format",
-        "https://ph-files.imgix.net/f4813fae-0a2b-4eb1-b333-748522e8b50e.png?auto=format",
-        "https://ph-files.imgix.net/7059362e-cb37-4f1d-9969-615043d716f7.png?auto=format",
-        "https://ph-files.imgix.net/08b1c81e-79a7-42a5-bfc1-977d97d8fe11.png?auto=format",
-        "https://ph-files.imgix.net/cd992494-ee22-4497-b16b-fdab7c7c613d.jpeg?auto=format"
-      ],
-      "maker": "",
-      "makerTitle": "",
-      "featuredAt": "2026-12-25T08:01:00Z",
-      "votes": 114,
-      "websiteUrl": "https://www.producthunt.com/r/ITMQD2K2LRKF2Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "LangChain Labs just introduced raven-1. It's a model for one specific job: judging how an AI agent behaved.When an agent runs, it leaves a record of its messages, tool calls and subagents. LangChain calls that a trajectory. Reading these by hand doesn't scale, and feeding them to a general model as flat text can cut off the parts that matter. raven-1 is built to evaluate them directly.What it does:Long runs: evaluates trajectories of millions of tokensMany questions at once: answers several evaluation questions in one pass, like \"Was the user frustrated?\" or \"Did the agent get stuck in a loop?\"Evidence spans: points to the exact text in messages and tool calls that supports each answer, so you can check the reasoningFormats: takes LangSmith messages, OpenAI Chat Completions, OpenAI Responses, Anthropic Messages and ATIFWhere to use it:LangSmith Online Evaluators: attach it to a project, pick raven-1 and write your questions, with no judge prompt neededOpenRouter and Vercel AI Gateway: as langchain/raven-1, with or without LangSmithPricing, per LangChain: $0.00075 per request plus $0.0025 per million input tokens, and tokens beyond 200K are billed at 20% of the standard rate. It's free until December 31, 2026, in LangSmith Online Evaluators.Good fit if you run agents in production and want to find problems like loops or frustrated users without reading every trace. It's less of a fit if you need a model you can host yourself, or if you're outside the US.How do you check your agents today: reading traces, a judge prompt, or something else?P.S. I hunt the latest and greatest launches in tech, SaaS and AI, follow to be notified → @rohanrecommends"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Evidence spans are the part I'd actually trust here. A judge score on its own is hard to act on, but being pointed to the exact tool call where an agent started looping makes the verdict checkable instead of another black box. Curious how it behaves on the messy middle cases — when a trajectory is mostly fine but one subagent went off the rails, does the evidence stay scoped to that subagent, or does the whole run get flagged?"
-        }
-      ]
     },
     {
       "id": "ph-yesterday-9",
@@ -119339,7 +119795,66 @@
           "user": "[REDACTED]",
           "text": "Hey Marc! I follow you on X, and I love your product.Super interesting, the possibility to connect your AI agent so they can at least prepare the lists and templates for you, that's something that will save people a lot of time!I'm curious: with a competitive price advantage, why did you decide to make it open source?"
         }
-      ]
+      ],
+      "faDescription": "میل‌چیپ (MailCheap) یک برنامه مدیریت خبرنامه است که در آن فقط هزینه ایمیل‌های ارسال‌شده را می‌پردازید، نه مشترکان غیرفعال و خاموش. این سرویس در تعداد ۴,۰۰۰ مشترک، ۸۳ درصد ارزان‌تر از beehiiv و ۷۵ درصد ارزان‌تر از میل‌چیپ بوده و قیمت آن از ۱۹ دلار در ماه با دسترسی به تمامی امکانات در همه پلن‌ها آغاز می‌شود. شما می‌توانید شماره‌های خبرنامه را بنویسید، زمان‌بندی و ارسال کنید، آن‌ها را روی وب منتشر نمایید و مخاطبان خود را از beehiiv، ساب‌استک یا میل‌چیپ وارد کنید. هوش‌های مصنوعی مثل ChatGPT، Claude، Cursor و Codex می‌توانند از طریق سرور MCP و API اختصاصی، تمامی امور را مدیریت کنند. همچنین این پروژه تحت مجوز AGPL-۳.۰ به صورت متن‌باز عرضه شده است.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "سلام پروداکت هانت، مارک هستم! اکثر برنامه‌های خبرنامه بر اساس تعداد اعضای لیست هزینه دریافت می‌کنند، حتی آنهایی که مدت‌هاست ایمیلی باز نکرده‌اند. میل‌چیپ فقط هزینه ایمیل‌های ارسالی را می‌گیرد و در ۴,۰۰۰ مشترک، ۸۳ درصد ارزان‌تر از beehiiv است. همچنین با عامل‌های هوش مصنوعی کار می‌کند؛ می‌توانید ChatGPT، Claude، Cursor یا Codex را به سرور MCP آن متصل کنید تا متن‌ها را بنویسند، زمان‌بندی و ارسال کنند، مخاطبان را وارد کرده و آمار را بخوانند. اگر ترجیح می‌دهید خودتان آن را هاست کنید، متن‌باز (AGPL-۳.۰) است. مشتاقانه منتظر نظرات شما هستم!"
+        },
+        {
+          "user": "کاربر ProductHunt 2",
+          "text": "پرداخت به ازای ارسال به جای پرداخت به ازای هر مشترک، برای لیست‌های کوچک فصلی بسیار منطقی است. لیست من در دسامبر شلوغ و در بقیه سال خلوت است. آیا ابزار انتقال از ساب‌استک، تفکیک اعضای پولی و رایگان را حفظ می‌کند؟"
+        },
+        {
+          "user": "کاربر ProductHunt 3",
+          "text": "من یک خبرنامه کوچک تخصصی دارم که فقط دو بار در ماه ارسال می‌شود، بنابراین دریافت هزینه بر اساس تعداد ارسال‌ها به جای کل اعضا واقعاً برایم منطقی است."
+        },
+        {
+          "user": "کاربر ProductHunt 4",
+          "text": "عالی به نظر می‌رسد، عاشق متن‌باز بودنش هستم. در مسیر انتشار موفق باشید!"
+        },
+        {
+          "user": "کاربر ProductHunt 5",
+          "text": "تبریک می‌گویم!! پرداخت هزینه برای افرادی که هرگز ایمیلی را باز نمی‌کنند همیشه احمقانه به نظر می‌رسید، بنابراین این مدل قیمت‌گذاری کاملاً منطقی است."
+        },
+        {
+          "user": "کاربر ProductHunt 6",
+          "text": "پرداخت برای مشترکانی که حتی به آن‌ها ایمیل هم نمی‌زنید هرگز منطقی نبود.. نرخ تحویل ایمیل‌ها (Deliverability) در مقایسه با Beehiiv چگونه است و زمانی که فهمیدید ساخت پلتفرم خبرنامه اختصاصی ارزان‌تر درمی‌آید چند مشترک داشتید؟ :D"
+        },
+        {
+          "user": "کاربر ProductHunt 7",
+          "text": "قیمت‌گذاری بر اساس ارسال برای خبرنامه‌هایی که انتشار متناوب دارند بسیار مناسب است. این مدل به نویسنده هزینه‌ای را نشان می‌دهد که می‌تواند آن را مستقیم به تقویم انتشار خود مرتبط کند، حتی اگر لیست بزرگی را از جای دیگری منتقل کند."
+        },
+        {
+          "user": "کاربر ProductHunt 8",
+          "text": "سلام مارک! من تو را در ایکس دنبال می‌کنم و عاشق محصولت هستم. امکان اتصال عامل هوش مصنوعی برای آماده‌سازی لیست‌ها و قالب‌ها بسیار جذاب است و زمان زیادی را صرفه‌جویی می‌کند! یک سوال: با وجود داشتن مزیت رقابتی در قیمت، چرا تصمیم گرفتی آن را متن‌باز کنی؟"
+        }
+      ],
+      "aiReview": "پلتفرم MailCheap دست روی یکی از بزرگ‌ترین نقاط درد (Pain Points) سرویس‌های خبرنامه‌ای مانند Mailchimp و Beehiiv گذاشته است: هزینه پرداختی به ازای اعضای خاموش. راه‌حل آن، مدل قیمت‌گذاری Pay-per-send است که شفافیت مالی بی‌نظیری ایجاد می‌کند. از منظر معماری، ارائه پلتفرم به صورت open-source (AGPL-۳.۰) همراه با یک MCP Server که به عامل‌های هوش مصنوعی (AI Agents) اجازه می‌دهد تمامی فرآیندهای نگارش، زمان‌بندی و تحلیل را خودکار کنند، یک نوآوری لبه تکنولوژی محسوب می‌شود. نقطه قوت اصلی آن کاهش شدید هزینه و ادغام مدرن با AI است، اما نقطه ضعف آن وابستگی شدید کیفیت تحویل (Deliverability) به زیرساخت زیرین و احتمال سواستفاده اسپمرها در مدل‌های ارزان قیمت است. نکته طلایی برای بازار ایران: ایجاد یک نسخه بومی با اتصال MCP به هوش مصنوعی‌های فارسی و ترکیب ایمیل‌مارکتینگ با پیام‌رسان‌های داخلی (ارسال همزمان ایمیل و پیامک یا پیام در بله/ایتا) می‌تواند جذابیت بسیار بالایی برای کسب‌وکارهای ایرانی ایجاد کند.",
+      "iranEquivalent": {
+        "productName": "خبرنامه‌چی",
+        "description": "خبرنامه‌چی یک پلتفرم بومی ارسال خبرنامه و ایمیل‌مارکتینگ است که هزینه را بر اساس تعداد ایمیل‌های ارسالی محاسبه می‌کند نه تعداد اعضای لیست. این سامانه به تولیدکنندگان محتوا و کسب‌وکارهای ایرانی اجازه می‌دهد بدون نگرانی از اعضای غیرفعال، هزینه‌های دیجیتال مارکتینگ خود را به شدت کاهش دهند. همچنین امکان اتصال به هوش مصنوعی و زیرساخت‌های پیام‌رسان داخلی برای مدیریت خودکار خبرنامه‌ها در آن پیش‌بینی شده است.",
+        "marketOpportunity": "با توجه به هزینه‌های بالای ابزارهای خارجی و تحریم‌ها، رسانه‌ها و استارتاپ‌های ایرانی نیاز مبرمی به یک سرویس اقتصادی ارسال ایمیل دارند. علاوه بر این، شیوع مدل‌های اشتراکی در محتوای تخصصی ایران، پتانسیل بالایی برای رشد پلتفرم‌های خبرنامه‌ای ایجاد کرده است.",
+        "estimatedBudget": "۲.۵ تا ۴ میلیارد تومان",
+        "targetAudience": "تولیدکنندگان محتوا، رسانه‌های تخصصی و خبری، استارتاپ‌های نوپا، فریلنسرها و کسب‌وکارهای فصلی یا کم‌تکرار",
+        "challenges": [
+          "چالش‌های مربوط به نرخ تحویل ایمیل (Deliverability) و اسپم نشدن در سرویس‌دهندگان ایرانی و خارجی",
+          "رقابت با ابزارهای بازاریابی ایمیلی سنتیک و قدیمی بومی و تثبیت مدل قیمت‌گذاری جدید"
+        ],
+        "monetization": [
+          "مدل پرداخت به ازای حجم ارسال (Pay-per-send) یا بسته‌های اعتباری ایمیل",
+          "ارائه سرویس‌های پرمیوم هاستینگ اختصاصی و پشتیبانی فنی برای سازمان‌ها"
+        ],
+        "techStack": [
+          "Next.js",
+          "Node.js",
+          "PostgreSQL",
+          "Redis",
+          "Docker"
+        ],
+        "confidence": 85
+      }
     },
     {
       "id": "ph-yesterday-10",
@@ -123077,6 +123592,61 @@
       }
     },
     {
+      "id": "ph-today-7",
+      "date": "2026-12-25",
+      "rank": 7,
+      "name": "Comilla",
+      "slug": "comilla",
+      "tagline": "Type on your Mac by moving your lips, no microphone",
+      "description": "Dictate without making a sound. Press a shortcut, mouth a sentence, and Comilla reads your lips and types it right at your cursor: prompts, messages, notes, even the terminal. Your microphone stays off and your video never leaves your Mac. Set it up once and it works with the Wi-Fi off. No account, no subscription, completely free, with open source app code. Made for the open office, the train, the library and 2 a.m. prompting. English, for Apple silicon Macs on macOS 26.2+.",
+      "category": "Mac • Productivity • Open Source",
+      "categoryFa": "مک • بهره‌وری • متن‌باز",
+      "url": "https://www.producthunt.com/products/comilla?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/d4afd937-690d-4403-b51a-8ebbf13fd236.svg?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/06cad2a3-5ae0-433e-bf72-0332d6660260.png?auto=format",
+        "https://ph-files.imgix.net/2e6596d6-c567-42a0-8e8a-a8b4774c067d.png?auto=format",
+        "https://ph-files.imgix.net/c68c37ae-a12e-4c05-8b0d-7186eb729280.png?auto=format",
+        "https://ph-files.imgix.net/64402d78-070e-45a9-a29f-2668fe4c20e1.jpeg?auto=format",
+        "https://ph-files.imgix.net/96822215-b292-4f6b-a8fc-3623cfa00d00.png?auto=format"
+      ],
+      "maker": "Ignacio",
+      "makerTitle": "Founding engineer",
+      "featuredAt": "2026-12-25T08:01:00Z",
+      "votes": 102,
+      "websiteUrl": "https://www.producthunt.com/r/DQNS542XHR23VC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hey Product Hunt! 👋 I'm Igna, and I never stop talking to my computer.I dictate almost all my prompts. Talking gets me longer, richer prompts than typing ever did. There was just one tiny problem: my coworkers. They kept asking me to shut up. Honestly? Fair. I'd hate to sit next to me too.So I thought: what if my Mac could just read my lips? 👄That's Comilla. Press Ctrl P or ⌘P, mouth your sentence, press it again, and the words are sitting at your cursor. In your editor, your chat, your notes, your terminal. No microphone. Nobody hears a thing.The part I love most: it all happens on your Mac. Apple Vision finds your lips, and a lip-reading model runs locally with MLX. Download the model once, turn off the Wi-Fi, and it still works. No account, no subscription, and no video saved.A few things to try first:👉 Open Notes, press Ctrl P and mouth \"See you tomorrow\"👉 Add the prompts you repeat all day to Saved phrases, then fire them off with your lips👉 Do it in a silent room and watch people's facesAnd the name? \"Comilla\" is Spanish for a quotation mark, the one you put around what somebody said. That's why the logo is a pair of smiling quotes.It's free and the app code is open source (MIT). I built it with Claude, and I'd love for you to build on it too: https://github.com/IgnacioNavarr...Now tell me: where would you use this? The office? The train? In bed next to someone sleeping? And what's the first thing you made it type? I'll be here all day, and yes, I'll be yapping. Silently. 🤫"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "lip reading with no audio makes me think of tonal languages. Vietnamese has 6 tones and they're nearly invisible on the lips, we lean on sound to teach them to kids haha. is the one language limit about training data, or does the way mouth shapes map to words make a second language hard? imo that's the interesting part"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Mouthing prompts at my laptop so my coworkers don't hate me is honestly genius haha. Love this @ikk1"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Saved phrases is the feature that makes this practical for me — most of my dictated prompts start the same handful of ways, so mouthing a short trigger instead of the whole thing sounds much more reliable than free-form lip reading. How does matching work there: do I mouth the exact saved phrase, or can a shorter cue expand into a longer prompt? And does it still run fully on-device with Apple Vision for that path too?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Mouthing a prompt at my cursor with the microphone off and video never leaving the Mac is a clever fit for an open office where I do not want to talk out loud, and working with Wi-Fi off is a nice bonus. How close to normal do my lip movements need to be for it to read a technical word like a library name, or do I have to exaggerate the sounds?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "ok mouthing prompts on the train is genius. hows it do w code stuff in the terminal like file names or camelCase, and does it need decent light or does it work at night w just the screen glow on my face"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Hey @ikk1, haha the coworkers asking you to shut up is the best origin story 😄 Typing by moving your lips with no mic is crazy. Congrats on launch & best wishes ahead!"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-7",
       "date": "2026-12-20",
       "rank": 7,
@@ -124867,57 +125437,6 @@
       }
     },
     {
-      "id": "ph-today-7",
-      "date": "2026-12-25",
-      "rank": 7,
-      "name": "Comilla",
-      "slug": "comilla",
-      "tagline": "Type on your Mac by moving your lips, no microphone",
-      "description": "Dictate without making a sound. Press a shortcut, mouth a sentence, and Comilla reads your lips and types it right at your cursor: prompts, messages, notes, even the terminal. Your microphone stays off and your video never leaves your Mac. Set it up once and it works with the Wi-Fi off. No account, no subscription, completely free, with open source app code. Made for the open office, the train, the library and 2 a.m. prompting. English, for Apple silicon Macs on macOS 26.2+.",
-      "category": "Mac • Productivity • Open Source",
-      "categoryFa": "مک • بهره‌وری • متن‌باز",
-      "url": "https://www.producthunt.com/products/comilla?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/d4afd937-690d-4403-b51a-8ebbf13fd236.svg?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/06cad2a3-5ae0-433e-bf72-0332d6660260.png?auto=format",
-        "https://ph-files.imgix.net/2e6596d6-c567-42a0-8e8a-a8b4774c067d.png?auto=format",
-        "https://ph-files.imgix.net/c68c37ae-a12e-4c05-8b0d-7186eb729280.png?auto=format",
-        "https://ph-files.imgix.net/64402d78-070e-45a9-a29f-2668fe4c20e1.jpeg?auto=format",
-        "https://ph-files.imgix.net/96822215-b292-4f6b-a8fc-3623cfa00d00.png?auto=format"
-      ],
-      "maker": "Ignacio",
-      "makerTitle": "Founding engineer",
-      "featuredAt": "2026-12-25T08:01:00Z",
-      "votes": 100,
-      "websiteUrl": "https://www.producthunt.com/r/DQNS542XHR23VC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hey Product Hunt! 👋 I'm Igna, and I never stop talking to my computer.I dictate almost all my prompts. Talking gets me longer, richer prompts than typing ever did. There was just one tiny problem: my coworkers. They kept asking me to shut up. Honestly? Fair. I'd hate to sit next to me too.So I thought: what if my Mac could just read my lips? 👄That's Comilla. Press Ctrl P or ⌘P, mouth your sentence, press it again, and the words are sitting at your cursor. In your editor, your chat, your notes, your terminal. No microphone. Nobody hears a thing.The part I love most: it all happens on your Mac. Apple Vision finds your lips, and a lip-reading model runs locally with MLX. Download the model once, turn off the Wi-Fi, and it still works. No account, no subscription, and no video saved.A few things to try first:👉 Open Notes, press Ctrl P and mouth \"See you tomorrow\"👉 Add the prompts you repeat all day to Saved phrases, then fire them off with your lips👉 Do it in a silent room and watch people's facesAnd the name? \"Comilla\" is Spanish for a quotation mark, the one you put around what somebody said. That's why the logo is a pair of smiling quotes.It's free and the app code is open source (MIT). I built it with Claude, and I'd love for you to build on it too: https://github.com/IgnacioNavarr...Now tell me: where would you use this? The office? The train? In bed next to someone sleeping? And what's the first thing you made it type? I'll be here all day, and yes, I'll be yapping. Silently. 🤫"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Mouthing prompts at my laptop so my coworkers don't hate me is honestly genius haha. Love this @ikk1"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Saved phrases is the feature that makes this practical for me — most of my dictated prompts start the same handful of ways, so mouthing a short trigger instead of the whole thing sounds much more reliable than free-form lip reading. How does matching work there: do I mouth the exact saved phrase, or can a shorter cue expand into a longer prompt? And does it still run fully on-device with Apple Vision for that path too?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Mouthing a prompt at my cursor with the microphone off and video never leaving the Mac is a clever fit for an open office where I do not want to talk out loud, and working with Wi-Fi off is a nice bonus. How close to normal do my lip movements need to be for it to read a technical word like a library name, or do I have to exaggerate the sounds?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "ok mouthing prompts on the train is genius. hows it do w code stuff in the terminal like file names or camelCase, and does it need decent light or does it work at night w just the screen glow on my face"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Hey @ikk1, haha the coworkers asking you to shut up is the best origin story 😄 Typing by moving your lips with no mic is crazy. Congrats on launch & best wishes ahead!"
-        }
-      ]
-    },
-    {
       "id": "ph-yesterday-10",
       "date": "2026-12-22",
       "rank": 10,
@@ -124997,7 +125516,40 @@
           "user": "[REDACTED]",
           "text": "I’ve been playing around with open weights for my agents. what do you suggest for aiworkforce.md. how can this model be implemented for the right task."
         }
-      ]
+      ],
+      "faDescription": "کلودفلر از نسل دوم مدل‌های تصمیم‌گیری وزن‌باز خود با نام Clef ۲ رونمایی کرد که اکنون روی پلتفرم Workers AI در دسترس قرار گرفته است. این مدل در بنچمارک‌های دسته‌بندی، استدلال و فراخوانی ابزارها نسبت به نسخه قبلی دقت بسیار بالاتری ارائه می‌دهد. مدل Clef ۲ توانایی پردازش متون، داده‌های ساختاریافته JSON و تا ۳۲ تصویر را در هر درخواست به طور همزمان دارد. علاوه بر این، این مدل در تقریباً تمامی ارزیابی‌ها سریع‌تر عمل کرده و در ورودی‌های طولانی تا ۲.۷ برابر سرعت بیشتری ارائه می‌دهد، در حالی که هزینه استفاده از آن دقیقاً هم‌قیمت نسخه قبلی باقی مانده است.",
+      "faComments": [
+        {
+          "user": "کاربر ProductHunt 1",
+          "text": "چند وقتی هست که دارم با مدل‌های وزن‌باز برای ایجنت‌های خودم کار می‌کنم. پیشنهاد شما برای aiworkforce.md چیست؟ چگونه می‌توان این مدل را برای وظیفه مناسب پیاده‌سازی کرد؟"
+        }
+      ],
+      "aiReview": "■ مسئله و راه‌حل:\nتوسعه‌دهندگان عامل‌های هوشمند (AI Agents) همواره با چالش سرعت، هزینه بالا و عدم دقت مدل‌ها در فراخوانی ابزارها (Tool Calling) مواجه هستند. Clef ۲ با ارتقای سرعت تا ۲.۷ برابر، پشتیبانی از ورودی‌های چندرسانه‌ای (متن و تصویر) و حفظ قیمت قبلی، راه‌حلی مقرون‌به‌صرفه و بسیار سریع برای اجرای تصمیم‌گیری‌های پیچیده ارائه می‌دهد.\n\n■ معماری و تکنولوژی:\nاین محصول بر پایه مدل‌های open-weight (وزن‌باز) ساخته شده و روی لبه شبکه (Edge) در پلتفرم Cloudflare Workers AI مستقر است. معماری آن به گونه‌ای بهینه‌سازی شده که توانایی درک عمیق ساختارهای JSON، استدلال منطقی و تحلیل همزمان تا ۳۲ تصویر را داراست.\n\n■ مدل درآمدی:\nمدل کسب‌وکار آن بر پایه پرداخت به میزان مصرف (Pay-as-you-go) است که به دلیل حفظ قیمت نسل قبل و افزایش کارایی، نرخ بازگشت سرمایه (ROI) فوق‌العاده‌ای برای توسعه‌دهندگان ایجاد می‌کند.\n\n■ نقاط قوت:\n- افزایش سرعت تا ۲.۷ برابر در پردازش متون و ورودی‌های طولانی\n- پشتیبانی چندرسانه‌ای از متن، JSON و تصویر\n- قیمت بسیار رقابتی و یکسان با نسل قبلی\n- عملکرد عالی در بنچمارک‌های فراخوانی ابزار (Tool-Calling)\n\n■ نقاط ضعف:\n- وابستگی شدید کاربر به اکوسیستم ابری کلودفلر برای بهره‌برداری کامل\n- محدودیت‌های ذاتی مدل‌های کوچک‌تر در مقایسه با مدل‌های غول‌پیکر تجاری در استدلال‌های فوق‌العاده پیچیده\n\n■ نکته طلایی برای بازار ایران:\nدر بازار ایران، استارتاپ‌ها می‌توانند با الگوبرداری از این معماری، مدل‌های وزن‌بازِ سبک (مانند Llama ۳ یا Qwen) را روی سرویس‌های ابری داخلی (با ابزارهایی مثل vLLM) مستقر کرده و سرویس تخصصی «موتور تصمیم‌گیری ایجنت‌ها» را به شرکت‌های ایرانی فروخته و چالش تحریم و تاخیر شبکه را حل کنند.",
+      "iranEquivalent": {
+        "productName": "موتور تصمیم‌گیری ایجنت‌های هوشمند (دسیژن‌پرو)",
+        "description": "این محصول یک پلتفرم بومی برای میزبانی و اجرای مدل‌های سبک، سریع و چندرسانه‌ای تصمیم‌گیری روی زیرساخت‌های ابری داخلی است. این سیستم با پشتیبانی همزمان از متون، فایل‌های JSON و تصاویر، امکان اتوماسیون فرایندهای پیچیده و ساخت عامل‌های هوشمند را فراهم می‌سازد. همچنین با بهینه‌سازی پردازش در ورودی‌های طولانی، هزینه‌های زیرساختی هوش مصنوعی را برای شرکت‌های ایرانی به شدت کاهش می‌دهد.",
+        "marketOpportunity": "نیازمندی شدید استارتاپ‌ها و سازمان‌های ایرانی به مدل‌های هوش مصنوعی سریع و بدون وابستگی به APIهای گران و تحریم‌شده خارجی، پتانسیل بالایی خلق کرده است. با رشد روزافزون سیستم‌های اتوماسیون، تقاضا برای مدل‌های تصمیم‌گیرنده خرد و ابزارمحور (Tool-calling) در بازار ایران به اوج خود رسیده است.",
+        "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+        "targetAudience": "توسعه‌دهندگان هوش مصنوعی، استارتاپ‌های حوزه اتوماسیون، شرکت‌های ارائه دهنده خدمات ابری و سازمان‌های نیازمند ایجنت‌های پشتیبانی و عملیاتی",
+        "challenges": [
+          "کمبود سخت‌افزار مناسب و کارت‌های گرافیکی گران‌قیمت در زیرساخت‌های ابری داخل کشور",
+          "چالش بهینه‌سازی مدل برای فهم دقیق زبان فارسی و پردازش داده‌های بومی"
+        ],
+        "monetization": [
+          "درآمد بر اساس میزان مصرف و تعداد فراخوانی‌های API (Pay-as-you-go)",
+          "فروش اشتراک‌های سازمانی و ارائه نسخه‌های اختصاصی نصب‌شده در محل (On-Premise)"
+        ],
+        "techStack": [
+          "Python",
+          "FastAPI",
+          "vLLM",
+          "PyTorch",
+          "Docker",
+          "Redis",
+          "Next.js"
+        ],
+        "confidence": 85
+      }
     },
     {
       "id": "ph-today-7",
@@ -128726,6 +129278,43 @@
       }
     },
     {
+      "id": "ph-yesterday-9",
+      "date": "2026-12-24",
+      "rank": 9,
+      "name": "Roblox Build",
+      "slug": "roblox-build",
+      "tagline": "Describe a game and Roblox builds it, right on your phone",
+      "description": "Describe a game and Roblox builds it, right on your phone. Type your idea in the Roblox app, refine it by chatting, then publish it with one tap. No coding needed. Build makes 2D and 2.5D games such as clickers, side-scrollers, arcade games and puzzles, and you can open any of them in Roblox Studio to take them further. You get free prompts every day. Rolling out to age-checked players 9 and up in the US, Canada, New Zealand, Singapore, Serbia and Thailand.",
+      "category": "Artificial Intelligence • Games • No-Code",
+      "categoryFa": "هوش مصنوعی • بازی • No-Code",
+      "url": "https://www.producthunt.com/products/roblox?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/05222dc2-c81f-4016-84b2-00d6df3b6c5a/7b1b915964932b0cdb2f0882ec2f1a61918ead0b35d51e6a755a06687e0fb97d.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/launch-image-uploads/12680908-c4e9-4be3-842d-b19d3483e739/8c4c7ecf4af70b7b908dd23ee557cd48171ff8b9e6bca3c5eac71691debb4512.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/6acf5b18-b8eb-4d28-92cd-8c4f8737a5a1/9bf5d3fbf136365e023440d71474e897f08e4bbd53f66612b481b3fcad6c9f1d.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/0e818f21-256e-4eb0-ac32-9a82f3b9e8ae/8faea4efbe6e7df1a1651a1030793c26c5c375c4b84c8e1fa100fb9aa5443f72.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/89cfa824-644a-4ca1-9116-4e9a38dd6664/7909bea5bc3a9698c3ddd6a2835a33b120a9d20e2c7ce1c5522b06c00168f420.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/8fc83e09-91dc-458e-9377-9dcf125e2179/2339659e3ed639031fa475bd89ada771a7fd88a2e79b8eecbaba317db29fd242.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/b551fea1-d26b-4890-b6f7-4d0a549c79e4/7f4724188887bf6fc37c9552c011f6d40679a3c69f8a916193592e62fe0d01e5.png?auto=format",
+        "https://ph-files.imgix.net/launch-image-uploads/22b05fb7-7364-4ff2-b564-4078f4ca8203/0aefd1124b83a41f675a12da3f72b995d859312c1c3a7540b0375927168e3a14.png?auto=format"
+      ],
+      "maker": "",
+      "makerTitle": "",
+      "featuredAt": "2026-12-24T08:01:00Z",
+      "votes": 95,
+      "websiteUrl": "https://www.producthunt.com/r/SBXAMMS4R5EHSI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Everyone's going ga-ga over the Astra and Opus 5.6 games people are vibe-hacking — but what about building this directly into one of the largest game platforms around? That's a kind of core demographic distribution neither OpenAI nor Anthropic have, and Roblox gets to win over the next generation, starting with players as young as 9!"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Love this! now my kids can build games in Roblox too. Super cool"
+        }
+      ]
+    },
+    {
       "id": "ph-yesterday-8",
       "date": "2026-12-20",
       "rank": 8,
@@ -130288,6 +130877,50 @@
         {
           "user": "[REDACTED]",
           "text": "Hey @sourcecontrolstudio congrats on launch :) Lovely product. Keeping requests as plain .http files in the repo is such a simple idea, they just get reviewed like any other code. And $29 one time instead of one more subscription, loved that. Best wishes ahead 😄"
+        }
+      ]
+    },
+    {
+      "id": "ph-yesterday-10",
+      "date": "2026-12-24",
+      "rank": 10,
+      "name": "Prismfold",
+      "slug": "prismfold",
+      "tagline": "A kaleidoscope camera you play by folding your iPhone",
+      "description": "Prismfold turns your camera, a photo or a built-in texture into a live kaleidoscope. On iPhone Duo the hinge is the instrument: close it a little and the mirrors multiply, open it and the pattern relaxes into a star. On any other iPhone with iOS 27.1, turn two fingers or tilt. 18 styles, 13 palettes, 2 to 24 mirrors, a bell for each one. Save photos, videos, loops and Live Photos. No account, no ads, no tracking. Free, with a one-time Pro unlock.",
+      "category": "iOS • Art • Photography",
+      "categoryFa": "آی‌او‌اس • Art • عکاسی",
+      "url": "https://www.producthunt.com/products/prismfold?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/f2c7cf62-bd6d-4f21-8858-2164885a0c4a.jpeg?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/c6247bbd-9fb0-4f4c-bdf4-5b14534c6179.jpeg?auto=format",
+        "https://ph-files.imgix.net/16fb2f83-cabf-4936-a77e-9f12f5aa101d.jpeg?auto=format",
+        "https://ph-files.imgix.net/55ebe0e4-8c55-4613-accf-e1e3201c0fd3.jpeg?auto=format",
+        "https://ph-files.imgix.net/35a04fe9-ab17-416b-8978-ffb7300a36b0.jpeg?auto=format",
+        "https://ph-files.imgix.net/b32e455c-b543-464c-939f-b0f1736652b4.jpeg?auto=format",
+        "https://ph-files.imgix.net/715165f6-bb15-49d5-8f41-e4b1fb9dbfc0.jpeg?auto=format"
+      ],
+      "maker": "Kenan Atmaca",
+      "makerTitle": "iOS Developer 👨🏻‍💻",
+      "featuredAt": "2026-12-24T08:01:00Z",
+      "votes": 93,
+      "websiteUrl": "https://www.producthunt.com/r/QWRDYDCXYCUPMT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Hi Product Hunt! I'm Kenan, the maker of Prismfold.A kaleidoscope is two mirrors at an angle. A foldable phone is two halves at an angle. Prismfold puts the two together: the hinge of your iPhone Duo sets the angle between the mirrors. At 120 degrees you get a calm 3-fold star. Close it further and the pattern grows denser, up to 24 mirrors. Each whole number lands with a soft click and a bell.No foldable? It plays on any iPhone with iOS 27.1. Turn two fingers on the screen, or tilt the phone.Point it at a lamp, a plant or a street, pick a photo, or start with one of the 8 built-in textures. Every texture and every sound is generated in code. The camera picture never leaves your iPhone, and there is no account, no ads and no tracking.The hinge, three styles (Classic, Crystal and Mono), photos and 15 second videos are free. Pro is a one-time purchase, not a subscription. It adds the other 15 styles and 12 palettes, 60 second and 4K videos, loops, Live Photos and no watermark.I'd love your feedback on two things: how does the fold feel as an instrument, and which style should come next? I'll be here all day to answer."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Do the clicks and bells get recorded in the video, or is it only the picture?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "every texture and sound generated in code, with the camera picture never leaving the phone, is a rare combo for a camera app. good to see it play on a regular iPhone too, Faraday's iPhone app is on the App Store as well so Duo-only tools always make me wince a little. the bell on each whole fold sounds like the kind of detail people will fiddle with for ages."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "The whole-number detents with a soft click and bell are a lovely touch — that's the difference between a filter and an instrument. On a regular iPhone, I'm curious how the two-finger twist compares: does it snap to those same whole-number folds, or is it continuous until you lift? And for your style question, Mono feels like the one I'd reach for with street scenes, since the color in a busy frame can get noisy fast once you're up near 24 mirrors."
         }
       ]
     },
@@ -132388,38 +133021,36 @@
       }
     },
     {
-      "id": "ph-today-9",
-      "date": "2026-12-24",
-      "rank": 9,
-      "name": "Prismfold",
-      "slug": "prismfold",
-      "tagline": "A kaleidoscope camera you play by folding your iPhone",
-      "description": "Prismfold turns your camera, a photo or a built-in texture into a live kaleidoscope. On iPhone Duo the hinge is the instrument: close it a little and the mirrors multiply, open it and the pattern relaxes into a star. On any other iPhone with iOS 27.1, turn two fingers or tilt. 18 styles, 13 palettes, 2 to 24 mirrors, a bell for each one. Save photos, videos, loops and Live Photos. No account, no ads, no tracking. Free, with a one-time Pro unlock.",
-      "category": "iOS • Art • Photography",
-      "categoryFa": "آی‌او‌اس • Art • عکاسی",
-      "url": "https://www.producthunt.com/products/prismfold?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/f2c7cf62-bd6d-4f21-8858-2164885a0c4a.jpeg?auto=format",
+      "id": "ph-today-8",
+      "date": "2026-12-25",
+      "rank": 8,
+      "name": "Vercel Drives",
+      "slug": "vercel-drives",
+      "tagline": "Persistent file storage for AI agents without a sandbox",
+      "description": "Vercel Drives provides persistent file storage for AI agents and developer workflows. The latest update lets you read, write, upload and download files without starting a sandbox. Access your files through JavaScript and Python SDKs, REST APIs or the Vercel CLI, and preserve agent workspaces across executions.",
+      "category": "API • Developer Tools • Artificial Intelligence",
+      "categoryFa": "API • ابزار توسعه‌دهندگان • هوش مصنوعی",
+      "url": "https://www.producthunt.com/products/vercel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/3660b96b-c5ba-46d2-9d1c-79d5d569b3f6.svg?auto=format",
       "screenshots": [
-        "https://ph-files.imgix.net/c6247bbd-9fb0-4f4c-bdf4-5b14534c6179.jpeg?auto=format",
-        "https://ph-files.imgix.net/16fb2f83-cabf-4936-a77e-9f12f5aa101d.jpeg?auto=format",
-        "https://ph-files.imgix.net/55ebe0e4-8c55-4613-accf-e1e3201c0fd3.jpeg?auto=format",
-        "https://ph-files.imgix.net/35a04fe9-ab17-416b-8978-ffb7300a36b0.jpeg?auto=format",
-        "https://ph-files.imgix.net/b32e455c-b543-464c-939f-b0f1736652b4.jpeg?auto=format",
-        "https://ph-files.imgix.net/715165f6-bb15-49d5-8f41-e4b1fb9dbfc0.jpeg?auto=format"
+        "https://ph-files.imgix.net/b3151c4e-ce05-49e7-8aaf-971723bbb4e6.png?auto=format",
+        "https://ph-files.imgix.net/68b6a43a-5813-41c6-8c48-50d371a6cebf.jpeg?auto=format",
+        "https://ph-files.imgix.net/f1111004-72fa-4188-bdad-f0e8fa155d9f.jpeg?auto=format",
+        "https://ph-files.imgix.net/e547327a-8622-42e8-8edc-0705a51085be.jpeg?auto=format"
       ],
-      "maker": "Kenan Atmaca",
-      "makerTitle": "iOS Developer 👨🏻‍💻",
-      "featuredAt": "2026-12-24T08:01:00Z",
+      "maker": "Tom Lienard",
+      "makerTitle": "Developer",
+      "featuredAt": "2026-12-25T08:01:00Z",
       "votes": 89,
-      "websiteUrl": "https://www.producthunt.com/r/QWRDYDCXYCUPMT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "websiteUrl": "https://www.producthunt.com/r/7DLNOZWQXETZCZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
       "comments": [
         {
           "user": "[REDACTED]",
-          "text": "Hi Product Hunt! I'm Kenan, the maker of Prismfold.A kaleidoscope is two mirrors at an angle. A foldable phone is two halves at an angle. Prismfold puts the two together: the hinge of your iPhone Duo sets the angle between the mirrors. At 120 degrees you get a calm 3-fold star. Close it further and the pattern grows denser, up to 24 mirrors. Each whole number lands with a soft click and a bell.No foldable? It plays on any iPhone with iOS 27.1. Turn two fingers on the screen, or tilt the phone.Point it at a lamp, a plant or a street, pick a photo, or start with one of the 8 built-in textures. Every texture and every sound is generated in code. The camera picture never leaves your iPhone, and there is no account, no ads and no tracking.The hinge, three styles (Classic, Crystal and Mono), photos and 15 second videos are free. Pro is a one-time purchase, not a subscription. It adds the other 15 styles and 12 palettes, 60 second and 4K videos, loops, Live Photos and no watermark.I'd love your feedback on two things: how does the fold feel as an instrument, and which style should come next? I'll be here all day to answer."
+          "text": "Hey Product Hunt 👋Excited to hunt the latest Vercel Drives update!Developers can now access persistent files without starting a sandbox, making it easier to prepare agent workspaces, retrieve results and manage files across executions.The update supports JavaScript, Python, REST APIs and the Vercel CLI.Huge credit to Kishore Devireddy, Tom Lienard and the entire Vercel team!Would love to hear how developers are using persistent storage in their AI agent workflows."
         },
         {
           "user": "[REDACTED]",
-          "text": "The whole-number detents with a soft click and bell are a lovely touch — that's the difference between a filter and an instrument. On a regular iPhone, I'm curious how the two-finger twist compares: does it snap to those same whole-number folds, or is it continuous until you lift? And for your style question, Mono feels like the one I'd reach for with street scenes, since the color in a busy frame can get noisy fast once you're up near 24 mirrors."
+          "text": "Accessing persistent files without spinning up a sandbox is the bit that clicks for me — seeding a workspace before an agent run and pulling results out after shouldn't need a whole environment just to move files around. How does it handle two runs touching the same drive at once: is it last-write-wins per file, or is there any locking/versioning so an agent can't quietly clobber another run's output?"
         }
       ]
     },
@@ -133109,40 +133740,6 @@
         ],
         "confidence": 65
       }
-    },
-    {
-      "id": "ph-today-8",
-      "date": "2026-12-25",
-      "rank": 8,
-      "name": "Vercel Drives",
-      "slug": "vercel-drives",
-      "tagline": "Persistent file storage for AI agents without a sandbox",
-      "description": "Vercel Drives provides persistent file storage for AI agents and developer workflows. The latest update lets you read, write, upload and download files without starting a sandbox. Access your files through JavaScript and Python SDKs, REST APIs or the Vercel CLI, and preserve agent workspaces across executions.",
-      "category": "API • Developer Tools • Artificial Intelligence",
-      "categoryFa": "API • ابزار توسعه‌دهندگان • هوش مصنوعی",
-      "url": "https://www.producthunt.com/products/vercel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/3660b96b-c5ba-46d2-9d1c-79d5d569b3f6.svg?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/b3151c4e-ce05-49e7-8aaf-971723bbb4e6.png?auto=format",
-        "https://ph-files.imgix.net/68b6a43a-5813-41c6-8c48-50d371a6cebf.jpeg?auto=format",
-        "https://ph-files.imgix.net/f1111004-72fa-4188-bdad-f0e8fa155d9f.jpeg?auto=format",
-        "https://ph-files.imgix.net/e547327a-8622-42e8-8edc-0705a51085be.jpeg?auto=format"
-      ],
-      "maker": "Tom Lienard",
-      "makerTitle": "Developer",
-      "featuredAt": "2026-12-25T08:01:00Z",
-      "votes": 88,
-      "websiteUrl": "https://www.producthunt.com/r/7DLNOZWQXETZCZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hey Product Hunt 👋Excited to hunt the latest Vercel Drives update!Developers can now access persistent files without starting a sandbox, making it easier to prepare agent workspaces, retrieve results and manage files across executions.The update supports JavaScript, Python, REST APIs and the Vercel CLI.Huge credit to Kishore Devireddy, Tom Lienard and the entire Vercel team!Would love to hear how developers are using persistent storage in their AI agent workflows."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Accessing persistent files without spinning up a sandbox is the bit that clicks for me — seeding a workspace before an agent run and pulling results out after shouldn't need a whole environment just to move files around. How does it handle two runs touching the same drive at once: is it last-write-wins per file, or is there any locking/versioning so an agent can't quietly clobber another run's output?"
-        }
-      ]
     },
     {
       "id": "ph-today-10",
@@ -133858,6 +134455,55 @@
       }
     },
     {
+      "id": "ph-today-9",
+      "date": "2026-12-25",
+      "rank": 9,
+      "name": "Airgen",
+      "slug": "airgen",
+      "tagline": "Self-improving AI agent teams in your own cloud",
+      "description": "The enterprise agents platform. Agents that do real work across your business, learn from every run, and take on more as they prove themselves. In your cloud, under your rules.",
+      "category": "Productivity • Tech",
+      "categoryFa": "بهره‌وری • Tech",
+      "url": "https://www.producthunt.com/products/airgen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/187273c4-444d-4cca-97ce-980efa87dca7.png?auto=format",
+      "screenshots": [
+        "https://ph-files.imgix.net/2044e4c7-c784-4ef4-b8db-766a4435ec79.jpeg?auto=format",
+        "https://ph-files.imgix.net/fe2bc8d8-9878-4a38-93b4-27a51a757297.png?auto=format",
+        "https://ph-files.imgix.net/0eaa1b18-1895-4911-ae49-c6b8fd4233e4.png?auto=format",
+        "https://ph-files.imgix.net/82780b68-25e7-4cbe-b137-9045d6592ab0.png?auto=format",
+        "https://ph-files.imgix.net/c38a6fdd-9b31-47dc-9705-4dbf7fe01816.png?auto=format",
+        "https://ph-files.imgix.net/88793df0-b9c6-4b3d-9f1f-5f42c2ea96e7.png?auto=format",
+        "https://ph-files.imgix.net/73d6a4c0-6ead-49eb-bd86-fafb9ad21587.png?auto=format"
+      ],
+      "maker": "Aakash Bhadana",
+      "makerTitle": "Co-founder Airgen.ai",
+      "featuredAt": "2026-12-25T08:01:00Z",
+      "votes": 87,
+      "websiteUrl": "https://www.producthunt.com/r/HM2VM6BU3YJ7HM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "comments": [
+        {
+          "user": "[REDACTED]",
+          "text": "Airgen is a platform for enterprises to build and run teams of AI agents in their own private cloud or data centre.You write the team's scope of work (SOW) in plain language, and Airgen enforces it across prompts, skills, evals and tests.Agents run in isolated sandboxes on Kubernetes, with scoped credentials, budgets, guard models and approvals.They propose their own improvements from feedback and metrics. Changes are tested, and nothing ships until an owner approves.I'd love your feedback: which workflow would you hand to an agent first, and what control would you need before letting it run on its own?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Writing the SOW in plain language is appealing, but the enforcement layer is what would make or break this for me — prompts, skills, evals, sandboxes, scoped credentials and budgets all staying aligned is a lot of moving parts. When an agent tries to do something outside that SOW, what does the owner actually see: a blocked action in the audit trail, a request for approval, or a suggested change to the SOW itself? That feedback loop seems key to trusting it in your own cloud."
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Kinda building something in the same space, I wanna understand how this is different from similar agentic systems like grok bot and others which may also do the same tasks. I face similar questions, would love to see how you defend this. Also, where can we connect?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Hey @aakashbhadana and team, congrats on launch! 'Nothing ships until an owner approves' is the right call for enterprises. Curious, what's the workflow most teams hand over first? Best wishes ahead 🙌"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "agents proposing their own improvements but nothing shipping untill an owner approves is the bit i'd need before trusting any of thiswhen an agent hits its budget in the middle of a run, does it stop cold or finish the step and ask for more??? support ticket triage feels like the obvious first workflow to hand over"
+        }
+      ]
+    },
+    {
       "id": "ph-today-10",
       "date": "2026-11-14",
       "rank": 10,
@@ -134229,51 +134875,64 @@
       }
     },
     {
-      "id": "ph-today-9",
+      "id": "ph-today-10",
       "date": "2026-12-25",
-      "rank": 9,
-      "name": "Airgen",
-      "slug": "airgen",
-      "tagline": "Self-improving AI agent teams in your own cloud",
-      "description": "The enterprise agents platform. Agents that do real work across your business, learn from every run, and take on more as they prove themselves. In your cloud, under your rules.",
-      "category": "Productivity • Tech",
-      "categoryFa": "بهره‌وری • Tech",
-      "url": "https://www.producthunt.com/products/airgen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/187273c4-444d-4cca-97ce-980efa87dca7.png?auto=format",
+      "rank": 10,
+      "name": "HeyMint",
+      "slug": "heymint",
+      "tagline": "Open-source voice assistant that lives in your Mac's notch",
+      "description": "Say “Hey Mint” and it does things on your Mac: clicks through websites, finds files, replies to messages, and talks back. Hold a key to dictate. Get meeting notes with no bot in the call. Keep music, calendar and files in the notch, and approve Claude Code from there. Text your Mac from your phone. Add window previews, layouts and widgets if you want them. Free and open source (GPL-3.0), on your own free Gemini key. Needs Apple silicon and macOS 14.2 or later.",
+      "category": "Mac • Open Source • Artificial Intelligence",
+      "categoryFa": "مک • متن‌باز • هوش مصنوعی",
+      "url": "https://www.producthunt.com/products/hey-mint?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "thumbnail": "https://ph-files.imgix.net/16d0a4cd-98bd-4c54-82ce-8887b1826da5.png?auto=format",
       "screenshots": [
-        "https://ph-files.imgix.net/2044e4c7-c784-4ef4-b8db-766a4435ec79.jpeg?auto=format",
-        "https://ph-files.imgix.net/fe2bc8d8-9878-4a38-93b4-27a51a757297.png?auto=format",
-        "https://ph-files.imgix.net/0eaa1b18-1895-4911-ae49-c6b8fd4233e4.png?auto=format",
-        "https://ph-files.imgix.net/82780b68-25e7-4cbe-b137-9045d6592ab0.png?auto=format",
-        "https://ph-files.imgix.net/c38a6fdd-9b31-47dc-9705-4dbf7fe01816.png?auto=format",
-        "https://ph-files.imgix.net/88793df0-b9c6-4b3d-9f1f-5f42c2ea96e7.png?auto=format",
-        "https://ph-files.imgix.net/73d6a4c0-6ead-49eb-bd86-fafb9ad21587.png?auto=format"
+        "https://ph-files.imgix.net/9afce1f6-22ed-413e-a1ba-53ac181e5f05.png?auto=format",
+        "https://ph-files.imgix.net/6760ba92-3d72-41e6-b349-be72a57cf22c.png?auto=format",
+        "https://ph-files.imgix.net/4c5143b0-26c2-48da-8673-1401be50f4e6.png?auto=format",
+        "https://ph-files.imgix.net/f84371c1-792b-439a-a80e-4e0f2543fd98.png?auto=format",
+        "https://ph-files.imgix.net/a702ce5d-dec9-4ede-99dc-87ea528cdb5b.png?auto=format",
+        "https://ph-files.imgix.net/35211e25-f15f-4c6c-8606-2bf25eec5d00.png?auto=format",
+        "https://ph-files.imgix.net/ffdcef55-7df8-4604-a0b0-2162acacf2e4.png?auto=format",
+        "https://ph-files.imgix.net/ce72e848-9245-4e18-909f-f4ba6eb3f9e0.jpeg?auto=format"
       ],
-      "maker": "Aakash Bhadana",
-      "makerTitle": "Co-founder Airgen.ai",
+      "maker": "Shiv Awasthi",
+      "makerTitle": "Deleted most of my Mac apps. Built one.",
       "featuredAt": "2026-12-25T08:01:00Z",
       "votes": 86,
-      "websiteUrl": "https://www.producthunt.com/r/HM2VM6BU3YJ7HM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+      "websiteUrl": "https://www.producthunt.com/r/HAQGEQ6TNGWEKR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
       "comments": [
         {
           "user": "[REDACTED]",
-          "text": "Airgen is a platform for enterprises to build and run teams of AI agents in their own private cloud or data centre.You write the team's scope of work (SOW) in plain language, and Airgen enforces it across prompts, skills, evals and tests.Agents run in isolated sandboxes on Kubernetes, with scoped credentials, budgets, guard models and approvals.They propose their own improvements from feedback and metrics. Changes are tested, and nothing ships until an owner approves.I'd love your feedback: which workflow would you hand to an agent first, and what control would you need before letting it run on its own?"
+          "text": "Hi, I'm Shiv.My Mac had slowly filled up with small apps. One to dictate, one for switches, a few more for this and that. They were good apps. I just didn't want ten of them. So I made Hey Mint, and then I deleted most of the others.It sits in the notch. Say “Hey Mint, find one-way flights from Zurich to London on November 20” and it goes and does it while you watch. If you want somewhere to start:Hold fn and talk. Your words land at the cursor, without the ums.Join a call and press the red dot. You get notes and action items, and nobody has to let a bot in.Leave the house, then text your Mac on Telegram: “send me yesterday's sales report”.If you use Claude Code or Codex, press Allow in the notch instead of hunting for the terminal.Before you download: it needs an Apple silicon Mac and your own Gemini key, which is free. What you say to it goes to Google. Dictation can stay on your Mac if you choose that in Settings. macOS will warn you the first time, because the app isn't notarized yet. And it still gets things wrong sometimes, so it asks before anything risky.The code is all here, GPL-3.0: https://github.com/shivatmax/hey...One thing I'd love to know: which small app on your Mac would you delete first, if you could? If Mint can't replace it yet, that's probably what I'll work on next."
         },
         {
           "user": "[REDACTED]",
-          "text": "Writing the SOW in plain language is appealing, but the enforcement layer is what would make or break this for me — prompts, skills, evals, sandboxes, scoped credentials and budgets all staying aligned is a lot of moving parts. When an agent tries to do something outside that SOW, what does the owner actually see: a blocked action in the audit trail, a request for approval, or a suggested change to the SOW itself? That feedback loop seems key to trusting it in your own cloud."
+          "text": "local speech model so dictation costs nothing per use is a smart call, 0.4 sec for half a minute of talking is nuts imo. we're a tiny team in Hanoi and half our messages are Vietnamese with tech words dropped in mid sentence. do the local models cope with that or do you gotta pick one language in settings?"
         },
         {
           "user": "[REDACTED]",
-          "text": "Kinda building something in the same space, I wanna understand how this is different from similar agentic systems like grok bot and others which may also do the same tasks. I face similar questions, would love to see how you defend this. Also, where can we connect?"
+          "text": "The Claude Code / Codex Allow button in the notch is the detail I'd actually use daily — hunting for the right terminal just to approve something breaks flow more than the waiting does. Does it queue cleanly if two agents ask for approval at once, or does one overwrite the other?"
         },
         {
           "user": "[REDACTED]",
-          "text": "Hey @aakashbhadana and team, congrats on launch! 'Nothing ships until an owner approves' is the right call for enterprises. Curious, what's the workflow most teams hand over first? Best wishes ahead 🙌"
+          "text": "The dictation part looks the most useful to me. Does it also work well when I speak with an accent, or with some noise in the room?"
         },
         {
           "user": "[REDACTED]",
-          "text": "agents proposing their own improvements but nothing shipping untill an owner approves is the bit i'd need before trusting any of thiswhen an agent hits its budget in the middle of a run, does it stop cold or finish the step and ask for more??? support ticket triage feels like the obvious first workflow to hand over"
+          "text": "To download latest version on your mac -> curl -fsSL https://raw.githubusercontent.com/shivatmax/heymint/main/packaging/install.sh | bash"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "the dictation one, easy. i have like 3 half used apps for that and still type like this lol. the notch bit is cute too, first time i've not hated it"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "hey Shiv, if I text it from telegram and it hits something risky, does it ask me in the chat or wait on the mac?"
+        },
+        {
+          "user": "[REDACTED]",
+          "text": "Hey @shiv_awasthi, congrats on launch! Replacing ten small Mac apps with one thing in the notch is such a relatable reason to build. The call notes without a bot joining is my fav part. Best wishes ahead 🙌"
         }
       ]
     },
@@ -134489,64 +135148,6 @@
         ],
         "confidence": 85
       }
-    },
-    {
-      "id": "ph-today-10",
-      "date": "2026-12-25",
-      "rank": 10,
-      "name": "HeyMint",
-      "slug": "heymint",
-      "tagline": "Open-source voice assistant that lives in your Mac's notch",
-      "description": "Say “Hey Mint” and it does things on your Mac: clicks through websites, finds files, replies to messages, and talks back. Hold a key to dictate. Get meeting notes with no bot in the call. Keep music, calendar and files in the notch, and approve Claude Code from there. Text your Mac from your phone. Add window previews, layouts and widgets if you want them. Free and open source (GPL-3.0), on your own free Gemini key. Needs Apple silicon and macOS 14.2 or later.",
-      "category": "Mac • Open Source • Artificial Intelligence",
-      "categoryFa": "مک • متن‌باز • هوش مصنوعی",
-      "url": "https://www.producthunt.com/products/hey-mint?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "thumbnail": "https://ph-files.imgix.net/16d0a4cd-98bd-4c54-82ce-8887b1826da5.png?auto=format",
-      "screenshots": [
-        "https://ph-files.imgix.net/9afce1f6-22ed-413e-a1ba-53ac181e5f05.png?auto=format",
-        "https://ph-files.imgix.net/6760ba92-3d72-41e6-b349-be72a57cf22c.png?auto=format",
-        "https://ph-files.imgix.net/4c5143b0-26c2-48da-8673-1401be50f4e6.png?auto=format",
-        "https://ph-files.imgix.net/f84371c1-792b-439a-a80e-4e0f2543fd98.png?auto=format",
-        "https://ph-files.imgix.net/a702ce5d-dec9-4ede-99dc-87ea528cdb5b.png?auto=format",
-        "https://ph-files.imgix.net/35211e25-f15f-4c6c-8606-2bf25eec5d00.png?auto=format",
-        "https://ph-files.imgix.net/ffdcef55-7df8-4604-a0b0-2162acacf2e4.png?auto=format",
-        "https://ph-files.imgix.net/ce72e848-9245-4e18-909f-f4ba6eb3f9e0.jpeg?auto=format"
-      ],
-      "maker": "Shiv Awasthi",
-      "makerTitle": "Deleted most of my Mac apps. Built one.",
-      "featuredAt": "2026-12-25T08:01:00Z",
-      "votes": 85,
-      "websiteUrl": "https://www.producthunt.com/r/HAQGEQ6TNGWEKR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-      "comments": [
-        {
-          "user": "[REDACTED]",
-          "text": "Hi, I'm Shiv.My Mac had slowly filled up with small apps. One to dictate, one for switches, a few more for this and that. They were good apps. I just didn't want ten of them. So I made Hey Mint, and then I deleted most of the others.It sits in the notch. Say “Hey Mint, find one-way flights from Zurich to London on November 20” and it goes and does it while you watch. If you want somewhere to start:Hold fn and talk. Your words land at the cursor, without the ums.Join a call and press the red dot. You get notes and action items, and nobody has to let a bot in.Leave the house, then text your Mac on Telegram: “send me yesterday's sales report”.If you use Claude Code or Codex, press Allow in the notch instead of hunting for the terminal.Before you download: it needs an Apple silicon Mac and your own Gemini key, which is free. What you say to it goes to Google. Dictation can stay on your Mac if you choose that in Settings. macOS will warn you the first time, because the app isn't notarized yet. And it still gets things wrong sometimes, so it asks before anything risky.The code is all here, GPL-3.0: https://github.com/shivatmax/hey...One thing I'd love to know: which small app on your Mac would you delete first, if you could? If Mint can't replace it yet, that's probably what I'll work on next."
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "The Claude Code / Codex Allow button in the notch is the detail I'd actually use daily — hunting for the right terminal just to approve something breaks flow more than the waiting does. Does it queue cleanly if two agents ask for approval at once, or does one overwrite the other?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "The dictation part looks the most useful to me. Does it also work well when I speak with an accent, or with some noise in the room?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "To download latest version on your mac -> curl -fsSL https://raw.githubusercontent.com/shivatmax/heymint/main/packaging/install.sh | bash"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "the dictation one, easy. i have like 3 half used apps for that and still type like this lol. the notch bit is cute too, first time i've not hated it"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "hey Shiv, if I text it from telegram and it hits something risky, does it ask me in the chat or wait on the mac?"
-        },
-        {
-          "user": "[REDACTED]",
-          "text": "Hey @shiv_awasthi, congrats on launch! Replacing ten small Mac apps with one thing in the notch is such a relatable reason to build. The call notes without a bot joining is my fav part. Best wishes ahead 🙌"
-        }
-      ]
     },
     {
       "id": "ph-today-9",
@@ -135986,12 +136587,12 @@
     }
   ],
   "audit": {
-    "products": 1342,
-    "withRealComments": 1342,
-    "withPersianComments": 1228,
-    "withPersianDescription": 1228,
-    "withAiReview": 1159,
-    "withIranEquivalent": 1228,
-    "totalRealComments": 8510
+    "products": 1343,
+    "withRealComments": 1343,
+    "withPersianComments": 1238,
+    "withPersianDescription": 1238,
+    "withAiReview": 1169,
+    "withIranEquivalent": 1238,
+    "totalRealComments": 8516
   }
 }
