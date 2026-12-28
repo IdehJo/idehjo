@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "scrapedAt": "2026-12-28T00:09:38.740Z",
+  "scrapedAt": "2026-12-28T02:18:01.815Z",
   "periods": {
     "today": [
       {
@@ -24,7 +24,7 @@
         "maker": "Alex Cloudstar",
         "makerTitle": "Building cool stuff.",
         "featuredAt": "2026-12-27T08:00:00Z",
-        "votes": 200,
+        "votes": 211,
         "websiteUrl": "https://www.producthunt.com/r/RBRLMPFY7NCUV7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -78,7 +78,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-27T08:01:00Z",
-        "votes": 189,
+        "votes": 196,
         "websiteUrl": "https://www.producthunt.com/r/BW6VSP3I3T7YZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -138,12 +138,16 @@
         "maker": "Yahia Bakour",
         "makerTitle": "",
         "featuredAt": "2026-12-27T08:01:00Z",
-        "votes": 148,
+        "votes": 162,
         "websiteUrl": "https://www.producthunt.com/r/SORMKMIBLP37HL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey Product Hunt 👋 Yahia here from Context.dev.How many more pages could our crawler handle on the same hardware if we built our own browser?We ended up writing the whole thing in Blood, a systems programming language. That includes the JavaScript engine, CSS layout and the code that paints each pixel. It fits in one 26 MB file.On a 933-page crawl, Blood Browser used 29 MB of memory. The same script used 1,011 MB in headless Chromium. The gap shrinks on heavier sites, and Chrome still wins on some.Try it on a public page with Node 20 or later.npx -y @context-dot-dev/blood-browser markdown example.comIt’s early. Some layouts differ from Chrome and the TLS code hasn’t been audited, so please keep secrets out of it.What’s the first page that breaks for you? A public URL and what you expected to see would help us decide what to fix next.Watch the launch film with sound on X · Get the source on GitHub"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Being honest that the TLS code isn't audited yet is useful, that tells me to keep it on public pages for now. Does Playwright mostly work as is, or are there APIs it doesn't cover yet?"
           },
           {
             "user": "[REDACTED]",
@@ -189,7 +193,7 @@
         "maker": "Rounak Datta",
         "makerTitle": "",
         "featuredAt": "2026-12-27T08:01:00Z",
-        "votes": 133,
+        "votes": 140,
         "websiteUrl": "https://www.producthunt.com/r/SI54LLQYJG2FOM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -247,7 +251,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-27T08:01:00Z",
-        "votes": 108,
+        "votes": 111,
         "websiteUrl": "https://www.producthunt.com/r/QDJFKM7SDECVJ7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -303,7 +307,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-27T08:01:00Z",
-        "votes": 106,
+        "votes": 108,
         "websiteUrl": "https://www.producthunt.com/r/GEVTL52NNR32FN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -342,12 +346,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-27T08:01:00Z",
-        "votes": 97,
+        "votes": 98,
         "websiteUrl": "https://www.producthunt.com/r/WX75XGT7PG7A7D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey Product Hunt! 👋I'm excited to hunt ElevenLabs Voice Design v4 today.As a content creator, one thing I find particularly challenging is finding the right voice for a project.Sometimes you have a very specific voice in mind. You know how it should sound, the kind of personality it should have and even the way certain words should be delivered.But finding that exact combination in an existing voice library can take quite a bit of time.That's what caught my attention about Voice Design v4.You can describe the voice you're imagining in natural language and generate an original voice based on that description.A few improvements I found particularly interesting:• More precise regional accents• Greater control over personality and vocal character• Subtle details like whispers and gravelly textures• Better voice consistency across multiple lines• API access for developers building voice-powered applicationsThe consistency aspect interests me the most, especially for creators working on storytelling, recurring characters, audiobooks or long-form videos.I'd recommend checking out the official demo above with headphones on. The accent and vocal detail examples are particularly interesting.Just to clarify, I'm the hunter, not a maker or a member of ElevenLabs. All credit goes to the team behind Voice Design v4.I'm curious to hear from other creators here.Would you rather spend time browsing an existing voice library or design a completely original voice for each project?Would love to hear your thoughts"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "consistency is the bit that matters for us too, we ship a kids app with one fixed voice per language so a 4 yr old hears the same narrator everywhere, and a voice swap mid lesson confuses them fast tbh. does a designed voice keep the same pitch when it reads really short stuff like one word or one letter? that's where ours drifts most"
           },
           {
             "user": "[REDACTED]",
@@ -381,7 +389,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-27T08:01:00Z",
-        "votes": 91,
+        "votes": 92,
         "websiteUrl": "https://www.producthunt.com/r/U5AM7JUGCRXBIT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -429,7 +437,7 @@
         "maker": "nicholas",
         "makerTitle": "",
         "featuredAt": "2026-12-27T08:01:00Z",
-        "votes": 88,
+        "votes": 90,
         "websiteUrl": "https://www.producthunt.com/r/E5SHKV5UBDJMZ4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -469,7 +477,7 @@
         "maker": "Nguyen Anh Duc",
         "makerTitle": "Nothing",
         "featuredAt": "2026-12-27T08:01:00Z",
-        "votes": 85,
+        "votes": 87,
         "websiteUrl": "https://www.producthunt.com/r/M2H7HNZPVUL2A5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -616,7 +624,7 @@
         "maker": "Alex Cloudstar",
         "makerTitle": "Building cool stuff.",
         "featuredAt": "2026-12-27T08:00:00Z",
-        "votes": 200,
+        "votes": 211,
         "websiteUrl": "https://www.producthunt.com/r/RBRLMPFY7NCUV7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -990,6 +998,10 @@
           },
           {
             "user": "[REDACTED]",
+            "text": "If this can eventually bring down the false star rating systems people and ai tap into currently, i am in. I said for years there needs to be a better way for trust - you cant trust something that looks after paying customers and debunks the non paying - it has to be an even playing field, and i hope you guys acheive that."
+          },
+          {
+            "user": "[REDACTED]",
             "text": "This is sick guys, love the new website!Wish I'd had this for my Christmas shopping this year but will put it to the test soon :)Cheers and congrats on the launch!"
           },
           {
@@ -1011,10 +1023,6 @@
           {
             "user": "[REDACTED]",
             "text": "That seems great. Filtering out fake reviews and figuring out people's experience with the product and services is a good thing to have while shopping online."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "If you can filter the affiliates, ai generated ones and paid ads, it's definitely great. I spend so much time watching youtube reviews and reading comments, and reading reddit before buying things, both hardware or software. Did you consider travel and leisure industry? People rely less and less on tripadvisor and more on tiktok/IG content."
           }
         ]
       },
@@ -1965,9 +1973,9 @@
           "https://ph-files.imgix.net/b3590ae6-77ad-4573-bb60-9787bbf59be7.jpeg?auto=format"
         ],
         "maker": "[REDACTED]",
-        "makerTitle": "",
+        "makerTitle": "Co-founder & CTO at Revolte",
         "featuredAt": "2026-12-18T08:01:00Z",
-        "votes": 450,
+        "votes": 451,
         "websiteUrl": "https://www.producthunt.com/r/JRWSE26L5I6KEJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -2002,7 +2010,67 @@
             "user": "[REDACTED]",
             "text": "The deterministic nodes are the part that sells this for me. Half the steps in a real workflow should not be an LLM guessing, they should just run the tests and check coverage the same way every time. How granular can the approval points get? Like, can I gate just the merge step while letting everything upstream run unattended?"
           }
-        ]
+        ],
+        "faDescription": "ریولت ۲.۰ کارخانه نرم‌افزاری همواره فعال شماست که کارهای مهندسی به‌تعویق‌افتاده را به عهده می‌گیرد. شما می‌توانید وظایفی که مدام به اسپرینت بعدی منتقل می‌شوند، مانند ارتقای فریم‌ورک‌ها، رفع باگ‌های امنیتی، تست‌های ناپایدار و استوری‌های منتظر پول‌ریکوئست را به آن بسپارید. ایجنت‌های هوشمند هر کار را بر اساس کدها و استانداردهای اختصاصی شما اجرا کرده و دقیقاً در نقطه‌ای که تعیین می‌کنید برای تایید نهایی متوقف می‌شوند. شما می‌توانید کار خود را از یک جریان کاری آماده شروع کرده، آن را بدون نیاز به کدنویسی تغییر دهید و مدل هوش مصنوعی دلخواه را برای هر مرحله انتخاب کنید؛ همچنین امکان استفاده از طرح رایگان بدون نیاز به کارت اعتباری یا اتصال اولیه ریپازیتوری وجود دارد.",
+        "faComments": [
+          {
+            "user": "کاربر ProductHunt 1",
+            "text": "شروع از یک جریان کاری آماده و تغییر آن بدون کدنویسی واقعاً بهترین بخش این ابزار است؛ این ویژگی باعث می‌شود واگذاری کارهای خسته‌کننده بک‌لوگ بسیار سریع‌تر انجام شود و نیازی به صرف نصف روز برای راه‌اندازی اولیه نباشد."
+          },
+          {
+            "user": "کاربر ProductHunt 2",
+            "text": "به نظر می‌رسد این محصول برای تیم‌های کوچکی طراحی شده که بدون داشتن نیروی اختصاصی امنیت، سریع خروجی می‌دهند. ارائه یک مقایسه کوتاه با نحوه مدیریت فعلی این مسائل توسط تیم‌ها، ارزش ابزار را جذاب‌تر می‌کرد."
+          },
+          {
+            "user": "کاربر ProductHunt 3",
+            "text": "به‌راحتی می‌توان تصور کرد تیم‌های کوچکی که سرعت بالایی دارند و متخصص امنیت اختصاصی ندارند، هر هفته از این ابزار استفاده کنند. چنین چالش‌هایی آن‌قدر تکرار می‌شوند که داشتن یک ابزار اختصاصی برای آن‌ها کاملاً منطقی است."
+          },
+          {
+            "user": "کاربر ProductHunt 4",
+            "text": "بخش استودیوی کانتکست که تصمیمات گذشته را ذخیره می‌کند، جایی است که به آن نقد دارم. وقتی تصمیمی در اواسط هفته تغییر می‌کند، آیا اجراهای در حال پیشرفت تصمیم جدید را اعمال می‌کنند یا با همان قدیمی تمام می‌شوند؟ انتقال تصمیمات قدیمی بزرگ‌ترین مشکلی بوده که من با ایجنت‌ها داشته‌ام."
+          },
+          {
+            "user": "کاربر ProductHunt 5",
+            "text": "قیمت‌گذاری بر اساس هر ریپازیتوری برای کسانی که کدهای خود را به ریپازیتوری‌های کوچک متعدد تقسیم می‌کنند سنگین است. داشتن ۳۰ ریپازیتوری در پلن استارتر، حتی قبل از ثبت یک پول‌ریکوئست، ۶۰۰ دلار در ماه هزینه دارد."
+          },
+          {
+            "user": "کاربر ProductHunt 6",
+            "text": "من معمولاً از هر محصول جدیدی حمایت نمی‌کنم، اما ریولت ابزاری بود که می‌خواستم پشتیبانی کنم. واگذاری ارتقای فریم‌ورک و تست‌های ناپایدار به ایجنت‌ها همراه با درگاه‌های تایید کاملاً منطقی است. تبریک به تیم!"
+          },
+          {
+            "user": "کاربر ProductHunt 7",
+            "text": "تبریک برای نسخه ۲.۰. جمله «شما آنچه انتشار می‌یابد را تایید می‌کنید» بهترین شعار این صفحه است و باید در اولویت نمایش قرار گیرد. سوال واقعی: اگر ایجنت به نقطه تایید برسد و شخص تاییدکننده در ناهار باشد، چگونه مطلع می‌شود و اجرای برنامه در زمان انتظار چه می‌کند؟"
+          },
+          {
+            "user": "کاربر ProductHunt 8",
+            "text": "نودهای قطعی (Deterministic) بخشی هستند که من را جذب کردند. نصف مراحل در یک جریان کاری واقعی نباید حدس و گمان مدل هوش مصنوعی باشد، بلکه باید تست‌ها را اجرا کرده و پوشش کد را مثل همیشه بررسی کنند. نقاط تایید چقدر می‌توانند دقیق باشند؟ مثلاً آیا می‌توانم فقط مرحله مرژ را مشروط به تایید کنم و بگذارم مراحل قبلی خودکار اجرا شوند؟"
+          }
+        ],
+        "aiReview": "پلتفرم Revolte ۲.۰ با هدف حل مشکل «بدهی‌های فنی به‌تعویق‌افتاده» طراحی شده است و کاربری خود را روی خودکارسازی کارهای تکراری مانند ارتقای فریم‌ورک و تست‌های ناپایدار متمرکز می‌کند. از نظر معماری، ترکیب «نودهای قطعی» برای کارهایی مثل اجرای تست با «نودهای هوش مصنوعی» برای تولید کد، پایداری بالا و کاهش خطا را به همراه دارد. مدل درآمدی آن مبتنی بر SaaS و قیمت‌گذاری بر اساس تعداد ریپازیتوری است. مهم‌ترین نقطه قوت این محصول، حفظ کنترل انسان (Human-in-the-loop) از طریق درگاه‌های تایید و عدم نیاز به کدنویسی برای تعریف جریان‌های کاری است. نقطه ضعف اصلی آن، مدل قیمت‌گذاری نامناسب برای معماری‌های میکرو-ریپازیتوری و چالش‌های مدیریت کانتکست در صورت تغییر تصمیمات است. **نکته طلایی برای بازار ایران:** ارائه نسخه سلف‌هوست (On-Premise) که قابلیت اتصال به گیت‌لب داخلی شرکت‌ها و استفاده از مدل‌های هوش مصنوعی محلی یا متن‌باز را داشته باشد، می‌تواند دغدغه امنیت سورس‌کد را در شرکت‌ها و بانک‌های ایرانی برطرف کرده و بازار بسیار بزرگی ایجاد کند.",
+        "iranEquivalent": {
+          "productName": "کارخانه کد پارت",
+          "description": "این پلتفرم یک دستیار خودکار برای تیم‌های توسعه نرم‌افزار است که کارهای تکراری و بدهی‌های فنی بک‌لوگ را مدیریت می‌کند. سیستم با اتصال به ریپازیتوری‌های شرکت، کارهایی مانند رفع باگ‌های امنیتی، به‌روزرسانی کتابخانه‌ها و اجرای تست‌ها را بر اساس استانداردهای مشخص‌شده انجام می‌دهد. در نهایت، تغییرات ایجادشده تنها با تایید مستقیم مدیر فنی یا راهبر تیم به شاخه اصلی کد اضافه می‌شوند.",
+          "marketOpportunity": "با توجه به کمبود نیروی متخصص ارشد و هزینه بالای وقت‌گذاری تیم‌های فنی روی بدهی‌های نرم‌افزاری، نیاز شدیدی به اتوماسیون کارهای بک‌لوگ در ایران وجود دارد. شرکت‌های نرم‌افزاری و کسب‌وکارهای در حال رشد می‌توانند با این ابزار تمرکز اصلی نیروهای خود را روی توسعه ویژگی‌های کلیدی محصول معطوف کنند.",
+          "estimatedBudget": "۲.۵ تا ۴ میلیارد تومان",
+          "targetAudience": "تیم‌های توسعه نرم‌افزار، شرکت‌های نیازمند اتوماسیون CI/CD، مدیران فنی (CTO) و تیم‌های چابک بدون نیروی اختصاصی امنیت",
+          "challenges": [
+            "نگرانی‌های امنیتی شرکت‌های ایرانی درباره دسترسی هوش مصنوعی به سورس‌کدها",
+            "محدودیت دسترسی و هزینه بالای APIهای بین‌المللی مدل‌های زبانی هوش مصنوعی"
+          ],
+          "monetization": [
+            "فروش اشتراک ماهانه بر اساس تعداد اعضای تیم یا ریپازیتوری‌های فعال",
+            "ارائه نسخه سازمانی قابل نصب در زیرساخت اختصاصی شرکت‌ها (On-Premise)"
+          ],
+          "techStack": [
+            "Next.js",
+            "Node.js",
+            "Python",
+            "PostgreSQL",
+            "Redis",
+            "Docker"
+          ],
+          "confidence": 85
+        }
       },
       {
         "id": "ph-month-9",
@@ -2091,7 +2159,7 @@
           "https://ph-files.imgix.net/da09686f-4940-41a0-81e1-dc63e90b9c48.png?auto=format"
         ],
         "maker": "[REDACTED]",
-        "makerTitle": "",
+        "makerTitle": "Just Ski It.",
         "featuredAt": "2026-12-18T08:01:00Z",
         "votes": 436,
         "websiteUrl": "https://www.producthunt.com/r/W36JT3JUS2R5LE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
@@ -2128,7 +2196,69 @@
             "user": "[REDACTED]",
             "text": "Congratulations on the launch! For important calls, can the bot join instantly instead of starting up?"
           }
-        ]
+        ],
+        "faDescription": "سرویس ایجنت‌کال (Agentcall) به هر ایجنت هوش مصنوعی اجازه می‌دهد تا به عنوان یک شرکت‌کننده واقعی وارد جلسات گوگل میت، زوم و مایکروسافت تیمز شود. این ابزار به صورت هم‌زمان به بیش از ۹۰ زبان مختلف گوش می‌دهد و پاسخ می‌دهد، صفحه نمایش خود را به اشتراک می‌گذارد، ارائه می‌دهد و چت می‌کند؛ آن هم با تمام زمینه‌ای (Context) که ایجنت شما از قبل در اختیار داشته است. شما می‌توانید آن را به عنوان یک مهارت (Skill) در کلاود کد، کدکس، کسر یا جمینای نصب کنید یا آن را در محصول خود برای تماس‌های فروش، دموهای محصول، پشتیبانی مشتریان و مصاحبه‌ها یکپارچه‌سازی نمایید. این سرویس تعامل ایجنت‌های هوش مصنوعی را در محیط‌های ویدیویی تعاملی به شکلی بی‌سابقه تسهیل می‌کند.",
+        "faComments": [
+          {
+            "user": "کاربر ProductHunt 1",
+            "text": "سلام به پروداکت هانت، آناند هستم یکی از سازندگان ایجنت‌کال 👋 ایجنت‌های هوش مصنوعی اکنون می‌توانند کارهای واقعی انجام دهند، اما هنوز در جلساتی که درباره کارها تصمیم‌گیری می‌شود حضور ندارند. وارد کردن قابل اعتماد یک ایجنت به آن جلسات کار سختی بوده است. بنابراین ما ایجنت‌کال را ساختیم؛ زیرساخت جلسات برای ایجنت‌ها. این مهارتی است که ایجنت شما نصب می‌کند تا مثل یک همکار وارد تماس شود. ایجنت شما می‌تواند وارد گوگل میت، زوم و تیمز شود و درخواست ورود دهد، با کلاود، کدکس، جمینای، کسر یا هر ایجنت اختصاصی کار کند، به ۹۰ زبان گوش دهد و پاسخ دهد، اسکرین به اشتراک بگذارد و دمو بدهد، از بافت و ابزارهای موجودش برای جستجو و تغییر کد هنگام صحبت استفاده کند، و همزمان در چند جلسه شرکت کند. تصور کنید از ایجنت برنامه‌نویسی خود بخواهید وارد استندآپ شود، آنچه ساخته را توضیح دهد، اسکرین بگذارد و بر اساس بازخورد تیم کد را اصلاح کند. این سرویس فراتر از کدنویسی است و برای فروش، پشتیبانی و مصاحبه به زبان مشتریان نیز کاربرد دارد. ما ماه‌ها روی پایداری و مقرون‌به‌صرفه بودن آن کار کرده‌ایم. برای امتحان، لینک گیت‌هاب را در ایجنت خود پیست کنید. خوشحال می‌شویم نظرات شما را بشنویم."
+          },
+          {
+            "user": "کاربر ProductHunt 2",
+            "text": "عالی است! این ابزار برای تمرین زبان فوق‌العاده خواهد بود. آیا می‌تواند یک آزمون شفاهی آزمایشی به زبان کره‌ای برگزار کند و سپس اشتباهات را به زبان روسی توضیح دهد؟ افرادی که کره‌ای یاد می‌گیرند دائماً این درخواست را از من دارند."
+          },
+          {
+            "user": "کاربر ProductHunt 3",
+            "text": "تبریک می‌گویم رفیق! آیا از تبدیل متن به گفتار (TTS) و گفتار به متن (STT) اختصاصی خودتان استفاده می‌کنید یا از APIهای دیگران؟"
+          },
+          {
+            "user": "کاربر ProductHunt 4",
+            "text": "بخش پشتیبانی از بیش از ۹۰ زبان چیزی است که من در وهله اول تست فشار روی آن انجام می‌دهم. طبق تجربه من، هیچ مدل تبدیل گفتار به متنی وجود ندارد که در تمام این زبان‌ها بهترین باشد و این شکاف در لهجه‌ها یا صدای نویزی جلسه بیشتر هم می‌شود. آیا شما سرویس‌دهنده STT و TTS را پشت صحنه برای هر زبان جداگانه انتخاب می‌کنید یا یک زیرساخت ثابت برای همه است؟ جهت اطلاع، من مدیریت Eden AI را بر عهده دارم که یک درگاه اروپایی با ارائه دهندگان صوتی متعدد است. اگر تمایل داشتید سرویس‌دهنده‌ها را مقایسه کنید یا سرویس پشتیبان اضافه کنید، خوشحال می‌شوم اعتباری برای تست در اختیارتان قرار دهم."
+          },
+          {
+            "user": "کاربر ProductHunt 5",
+            "text": "این‌که وب‌سایت از زبان و لحن خودِ سازنده استفاده می‌کند و شبیه قالب‌های آماده نیست خیلی دوست‌داشتنی است. تبریک به تیم سازنده! 🎉"
+          },
+          {
+            "user": "کاربر ProductHunt 6",
+            "text": "انتشار این محصول را تبریک می‌گویم! ایجنتی که واقعاً وارد تماس شده و به زبان کلاینت صحبت کند ایده‌ای بسیار کاربردی است، آن هم به صورت متن‌باز 🙂 مشتاقم بدانم چگونه تغییر زبان افراد در میان جلسه را مدیریت می‌کند؟"
+          },
+          {
+            "user": "کاربر ProductHunt 7",
+            "text": "آیا این ابزار بدون حضور من وارد تماس‌ها می‌شود و همه‌چیز را بدون راهنمایی مدیریت می‌کند یا به نظارت انسانی نیاز دارد؟"
+          },
+          {
+            "user": "کاربر ProductHunt 8",
+            "text": "تبریک برای انتشار! آیا برای تماس‌های مهم، ربات می‌تواند بلافاصله وارد شود به جای اینکه زمان صرف راه‌اندازی و استارت‌آپ شود؟"
+          }
+        ],
+        "aiReview": "### مسئله و راه‌حل\nامروزه ایجنت‌های هوش مصنوعی تعاملی در محیط‌های توسعه و متنی کارایی بالایی دارند، اما در جلسات تصمیم‌گیری انسانی غایب هستند. Agentcall با رویکردی نوآورانه، ایجنت را به عنوان یک شرکت‌کننده مستقل با قابلیت شنیدن، صحبت کردن و اشتراک‌گذاری تصویر وارد جلساتی نظیر Zoom، Google Meet و Teams می‌کند تا شکاف بین تصمیم‌گیری و اجرا را پر کند.\n\n### معماری و تکنولوژی\nاین محصول به صورت یک Skill یا پلاگین در ابزارهایی مانند Claude Code، Cursor و Gemini CLI نصب می‌شود. زیرساخت آن بر پایه ابزارهای اتوماسیون مرورگر و پروتکل‌های WebRTC برای ارسال و دریافت استریم‌های صوتی و تصویری بنا شده و پردازش زبان طبیعی، تبدیل گفتار به متن (STT) و متن به گفتار (TTS) را به صورت متوالی و با کمترین تاخیر (Real-time) ترکیب می‌کند.\n\n### مدل درآمدی\nمدل درآمدی پلتفرم ترکیبی از فری‌میوم برای توسعه‌دهندگان (از طریق پروژه متن‌باز) و مدل B۲B SaaS بر اساس میزان مصرف (دقیقه حضور در جلسه) یا اشتراک‌های سازمانی برای کسب‌وکارهایی است که قصد دارند از ایجنت‌ها در تماس‌های فروش، پشتیبانی و دمو استفاده کنند.\n\n### نقاط قوت\n۱. پشتیبانی گسترده از بیش از ۹۰ زبان.\n۲. قابلیت اشتراک‌گذاری صفحه و انجام تغییرات زنده (مانند اصلاح کد یا نمایش دمو) در حین جلسه.\n۳. یکپارچگی ساده با ایجنت‌های موجود از طریق سیستم Skill.\n۴. متن‌باز بودن زیرساخت اولیه که اعتماد توسعه‌دهندگان را جلب می‌کند.\n\n### نقاط ضعف و چالش‌ها\n۱. تاخیر (Latency) پنهان در چرخه STT -> LLM -> TTS که ممکن است مکالمه طبیعی را کمی مصنوعی کند.\n۲. چالش تشخیص گفتار در محیط‌های پر نویز یا مکالمات هم‌زمان افراد (Overlapping Speech).\n۳. چالش زمان راه‌اندازی (Cold Start) هنگام پیوستن ناگهانی ربات به جلسات.\n\n### نکته طلایی برای بازار ایران\nتوسعه نمونه بومی Agentcall با بومی‌سازی دقیق موتور تبدیل گفتار به متن فارسی (STT) و صدای فارسی طبیعی (TTS) می‌تواند انقلابی در اتوماسیون جلسات سازمانی ایران ایجاد کند. چنین ابزاری می‌تواند به سیستم‌های مدیریت وظایف (مانند تسکولو یا ترلو) متصل شده و در طول جلسات استندآپ یا پشتیبانی، کارهای ارجاع‌شده را مستقیماً وارد سیستم کند.",
+        "iranEquivalent": {
+          "productName": "میت‌ایجنت (MeetAgent)",
+          "description": "میت‌ایجنت یک دستیار و ایجنت هوش مصنوعی بومی برای پلتفرم‌های ویدیوکنفرانس مانند گوگل میت، اسکای‌پات و شوکا است. این ابزار به صورت هم‌زمان در جلسات آنلاین شرکت کرده، گفت‌وگوها را پردازش می‌کند و پاسخ‌های صوتی و تصویری فارسی ارائه می‌دهد. همچنین امکان اتصال به سامانه‌های سازمانی جهت استخراج اطلاعات و اعمال تغییرات زنده در حین جلسه را داراست.",
+          "marketOpportunity": "بازار جلسات آنلاین سازمانی و مراکز پشتیبانی مشتریان در ایران نیاز شدیدی به ابزارهای خودکارسازی صورت‌جلسات و پاسخگویی صوتی هوشمند دارد. توسعه این ابزار با تمرکز بر لهجه‌های فارسی و یکپارچگی با ابزارهای بومی، فرصت بکری برای ورود به سازمان‌های دولتی و خصوصی فراهم می‌سازد.",
+          "estimatedBudget": "۲.۵ تا ۴ میلیارد تومان",
+          "targetAudience": "تیم‌های توسعه نرم‌افزار، شرکت‌های بزرگ سازمانی، مراکز پشتیبانی مشتریان، تیم‌های فروش B۲B و آموزشگاه‌های زبان",
+          "challenges": [
+            "چالش تشخیص دقیق گفتار فارسی (STT) در محیط‌های پر نویز و با لهجه‌های مختلف",
+            "محدودیت‌های زیرساختی و تاخیر (Latency) شبکه در برقراری ارتباط صوتی و تصویری هم‌زمان",
+            "تحریم‌ها و محدودیت دسترسی پایدار به مدل‌های هوش مصنوعی بین‌المللی"
+          ],
+          "monetization": [
+            "فروش اشتراک ماهانه و سالانه به سازمان‌ها (SaaS)",
+            "دریافت هزینه بر اساس دقیقه حضور ایجنت در جلسه (Pay-per-minute)",
+            "ارائه نسخه‌های اختصاصی آن‌پرمیس (On-Premise) برای سازمان‌های امنیتی و بزرگ"
+          ],
+          "techStack": [
+            "Next.js",
+            "Python (FastAPI)",
+            "WebRTC",
+            "Whisper / Persian STT Engine",
+            "PostgreSQL",
+            "Redis"
+          ],
+          "confidence": 85
+        }
       }
     ],
     "year": [

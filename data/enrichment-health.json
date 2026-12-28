@@ -1,16 +1,21 @@
 {
-  "checkedAt": "2026-12-27T01:54:07.802Z",
-  "latestDataset": "2026-12-26.json",
+  "checkedAt": "2026-12-28T02:26:29.797Z",
+  "latestDataset": "2026-12-28.json",
   "batchLimit": 10,
   "attempted": 10,
-  "succeeded": 10,
-  "failed": 0,
-  "backlogBefore": 212,
-  "backlogAfter": 203,
-  "completedProducts": 1140,
-  "missingFaDescription": 97,
-  "missingFaComments": 135,
-  "missingAiReview": 167,
-  "missingIranEquivalent": 104,
-  "failures": []
+  "succeeded": 9,
+  "failed": 1,
+  "backlogBefore": 222,
+  "backlogAfter": 213,
+  "completedProducts": 1149,
+  "missingFaDescription": 107,
+  "missingFaComments": 145,
+  "missingAiReview": 177,
+  "missingIranEquivalent": 114,
+  "failures": [
+    {
+      "slug": "infino-for-opensearch",
+      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your pro"
+    }
+  ]
 }
