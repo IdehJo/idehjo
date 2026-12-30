@@ -1,16 +1,21 @@
 {
-  "checkedAt": "2026-12-29T04:27:57.673Z",
-  "latestDataset": "2026-12-29.json",
+  "checkedAt": "2026-12-30T03:02:49.502Z",
+  "latestDataset": "2026-12-30.json",
   "batchLimit": 10,
   "attempted": 10,
-  "succeeded": 10,
-  "failed": 0,
+  "succeeded": 9,
+  "failed": 1,
   "backlogBefore": 223,
-  "backlogAfter": 213,
-  "completedProducts": 1159,
-  "missingFaDescription": 107,
-  "missingFaComments": 145,
-  "missingAiReview": 177,
-  "missingIranEquivalent": 114,
-  "failures": []
+  "backlogAfter": 215,
+  "completedProducts": 1167,
+  "missingFaDescription": 108,
+  "missingFaComments": 146,
+  "missingAiReview": 179,
+  "missingIranEquivalent": 115,
+  "failures": [
+    {
+      "slug": "polystatus-dev",
+      "reason": "AI failed: gemini: Gemini gemini-3.6-flash: HTTP 503 | {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAI"
+    }
+  ]
 }

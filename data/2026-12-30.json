@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "scrapedAt": "2026-12-30T01:28:56.169Z",
+  "scrapedAt": "2026-12-30T02:55:27.483Z",
   "periods": {
     "today": [
       {
@@ -23,7 +23,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-29T08:01:00Z",
-        "votes": 236,
+        "votes": 242,
         "websiteUrl": "https://www.producthunt.com/r/IEGVHC2KGFNX4R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -84,7 +84,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-29T08:01:00Z",
-        "votes": 173,
+        "votes": 174,
         "websiteUrl": "https://www.producthunt.com/r/PU4OQRCZVZRWEC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -145,7 +145,7 @@
         "maker": "Rezaul Karim Arif",
         "makerTitle": "Rdesign Studio",
         "featuredAt": "2026-12-29T08:01:00Z",
-        "votes": 146,
+        "votes": 149,
         "websiteUrl": "https://www.producthunt.com/r/MHKOF4YUUOGI4J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -206,7 +206,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2026-12-29T08:01:00Z",
-        "votes": 139,
+        "votes": 144,
         "websiteUrl": "https://www.producthunt.com/r/MY5XFZEYNTXO2D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -245,12 +245,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-29T08:01:00Z",
-        "votes": 115,
+        "votes": 121,
         "websiteUrl": "https://www.producthunt.com/r/N5B3WDQDNB5OO2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Perplexity launched Guardian 1 Decider. It's a small model built for one job: making fast yes/no calls in security detection.In simple terms: you ask a question in plain text about an input, like \"Is this a prompt injection?\" or \"Is this session a key compromise?\", and it returns a probability in a single pass. Per Perplexity, you can ask several questions about the same input at once, and you change a policy by editing the prompt, not by retraining. It's aimed at threat detection in logs and agent traffic, like prompt injection, suspicious actions and phishing. It's built on Perplexity Decider v1.3.Numbers:On its internal SecDetect set (5,463 cases), Guardian scores 0.9229 AUPRC, against 0.8736 for Decider v1.3Recall at a 1% false-positive rate is 34.4%, against 18.5% for v1.3Its clearest gain is on agent runtime threats, 0.9410 against 0.8844On real coding-agent sessions it averages 0.6799, against 0.6225 for v1.3Speed: 4.5x as fast as Decider v1.3 on one H200, per PerplexityHow to use it: the Perplexity Decisions API, a new Batch API (JSONL files up to 50,000 requests, aiming to finish within 24 hours) and OpenRouter. The model ID is perplexity/guardian-1-decider. Price is $0.02 per million input tokens, the same as v1.3. Perplexity estimates about $272 for 30 days of screening in its test setup, and that excludes output tokens.Good fit if you run security detection on logs or agent activity and want cheap, fast, scored answers you can tune with a prompt. It's less of a fit if you want a ready-made product with a dashboard, since this is a model and API.What would you ask it first: prompt injection, a suspicious package install, or a cloud key compromise?P.S. I hunt the latest and greatest launches in tech, SaaS and AI, follow to be notified → @rohanrecommends"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The recall number at a 1% false-positive rate is what makes this interesting to me — 34.4% vs 18.5% is the difference between a detector you'd actually leave running on agent traffic and one you mute after a week. The plain-text yes/no question returning a probability is also a nice interface for this, since the policy stays readable instead of being baked into a classifier. Curious how you'd recommend picking a threshold for coding-agent sessions specifically, given that score (0.6799) is noticeably lower than the agent-runtime number — is that mostly noisier inputs, or longer context diluting the signal?"
           }
         ]
       },
@@ -277,12 +281,16 @@
         "maker": "Aaron O'Leary",
         "makerTitle": "Head of Content @ Product Hunt",
         "featuredAt": "2026-12-29T08:01:00Z",
-        "votes": 112,
+        "votes": 114,
         "websiteUrl": "https://www.producthunt.com/r/2V34M7BMXCDME2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey everyone!I work from cafés a lot, and I've never figured out what to do with my laptop when I need the toilet. Packing it all up feels ridiculous, and leaving it there feels stupid. So I made Wee Woo.You lock your Mac like normal, and a few seconds later it's being watched. Here's what happens if someone picks it up, opens or closes the lid, types on it, unplugs the charger or plugs in a USB:It takes their photo right away. If it's you, you have a few seconds to unlock it and nothing else happens.It talks to them. Your Mac says \"This laptop is protected. Your photo has been taken.\" You can change that to a car alarm, or keep it silent.It emails you the photo, the time and the address, with a link to the map.If it's been stolen: tap \"It's stolen\" in the email. Your Mac goes quiet and sends you a new photo and location every 5 minutes, for as long as it's locked and online. If you can't get to your email, it does this by itself after 10 minutes.The report: every alert goes on a private page with the photos, times, addresses and a map of where it was last seen. You can save it as a PDF for the police or your insurance.Your iPhone: while it's in your pocket, you can pick up your own laptop without setting anything off. Wee Woo can also lock your Mac when you walk away with your phone. There's nothing to install on the phone.You can also have it keep watching with the lid closed, and stay off on Wi-Fi you trust, like at home.It needs a MacBook with an M1 Pro, M2 or anything newer. The M1 Air and the basic 13-inch M1 MacBook Pro don't have the motion sensor, so it can't tell when they've been picked up.It's $4.99 and there's no subscription. If you try it, tell me what you'd change."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The iPhone-in-pocket disarm is the detail that sells this for me — no companion app, just RSSI with a median over the last few seconds and a proper gap between the \"near\" and \"gone\" thresholds so it doesn't flicker at your desk. That's exactly the kind of unglamorous smoothing that decides whether a Mac utility survives past day one. Also appreciate the trusted-Wi-Fi opt-out; anything I'd have to remember to toggle at home would end up disabled within a week. How did you settle on the few-seconds grace period before the spoken warning — was that tuned against false alarms from people bumping the table?"
           },
           {
             "user": "[REDACTED]",
@@ -329,7 +337,7 @@
         "maker": "Han Wang",
         "makerTitle": "Building Mintlify",
         "featuredAt": "2026-12-29T08:01:00Z",
-        "votes": 99,
+        "votes": 101,
         "websiteUrl": "https://www.producthunt.com/r/BIVGZJ4JM4BP3O?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -375,7 +383,7 @@
         "maker": "Julien Coulaud",
         "makerTitle": "Constantly building new ideas!",
         "featuredAt": "2026-12-29T08:01:00Z",
-        "votes": 91,
+        "votes": 93,
         "websiteUrl": "https://www.producthunt.com/r/FLYDUDK3HHY4HE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -435,7 +443,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-29T08:01:00Z",
-        "votes": 86,
+        "votes": 88,
         "websiteUrl": "https://www.producthunt.com/r/PBIR6APMBUT67L?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -491,6 +499,10 @@
           },
           {
             "user": "[REDACTED]",
+            "text": "tiny loops are perfect for kids screens, a 3 yr old taps anything that moves so we keep it to one animated thing at a time imo. can the skill keep a set looking consistent tho, like 30 icons with the same stroke and palette, or does each one come out a bit different?"
+          },
+          {
+            "user": "[REDACTED]",
             "text": "A small moving illustration can make a help page feel less heavy, especially on an empty page where there is nothing to show yet. Can we change the colour of one trinket to match our page colour, or do we need to ask for a new drawing each time?"
           },
           {
@@ -532,7 +544,7 @@
         "maker": "Rohit Ghumare",
         "makerTitle": "helping devtools",
         "featuredAt": "2026-12-28T08:01:00Z",
-        "votes": 254,
+        "votes": 255,
         "websiteUrl": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -593,7 +605,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-28T08:01:00Z",
-        "votes": 236,
+        "votes": 237,
         "websiteUrl": "https://www.producthunt.com/r/YGVPGCM4JXWMCF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -715,7 +727,7 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2026-12-28T08:01:00Z",
-        "votes": 197,
+        "votes": 198,
         "websiteUrl": "https://www.producthunt.com/r/YVVDMXHXQRLQD6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1252,8 +1264,68 @@
       },
       {
         "id": "ph-week-5",
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "rank": 5,
+        "name": "AI Engineering from Scratch",
+        "slug": "ai-engineering-from-scratch",
+        "tagline": "From neural nets to production AI in 542 free lessons",
+        "description": "Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.",
+        "category": "Open Source • Education • Artificial Intelligence • GitHub",
+        "categoryFa": "متن‌باز • آموزش • هوش مصنوعی • گیت‌هاب",
+        "url": "https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/912be8db-2166-4341-aeb0-530d54321242/08a0871e25c916757f1aae2cf4a90dabd9529de908314726d84ef572c451440c.png?auto=format",
+        "screenshots": [
+          "https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/b1781eb9-2411-46e0-a33c-ddd560ab63c3/b500ab45e774d391c110c06812b2d2b4365fa8049a7daaf69770ee0aebf533ba.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/c292019a-ddf4-4b38-9ed6-a5d4510eb367/27dc64611ced40c0b44376dee8fbeeb2a08bc2dc166997804e768deb9c955041.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/ae2e3e19-7a37-4bde-b3f7-1cec3eeba379/f4107fccfc6bd435d473cc7ad978a7cf6536350cc17b1c2bea0b1c52addb5a97.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/3875a2e7-a28b-44fb-9aa8-f6782452e94a/cfbbf2aaecd3cff54511c3f855f733f07f9117bcdd161c6ac50858b51c3263b7.png?auto=format",
+          "https://ph-files.imgix.net/launch-image-uploads/d82210fb-15ef-401e-be8c-aeaa9c74cf52/37345d3dcae18f7ffacc2d973615b5850d86eb4e58fa623844844b7198790107.png?auto=format"
+        ],
+        "maker": "Rohit Ghumare",
+        "makerTitle": "helping devtools",
+        "featuredAt": "2026-12-28T08:01:00Z",
+        "votes": 255,
+        "websiteUrl": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "Hey Product Hunt, Rohit here.I put an entire AI engineering curriculum on GitHub for free. It now has 83,000+ stars and 15,000+ forks.You can ship a chatbot in an afternoon. But what actually happens between hitting Enter and seeing the first token come back?I built AI Engineering from Scratch because the answer was scattered across papers, blog posts and framework docs. I wanted one place where you could build each piece yourself.Here’s one path through the 542 lessons:Write a tokenizer that turns your prompt into numbers.Train a small GPT to predict the next token.Step inside a GPU and see why memory bandwidth limits how fast the words appear.Already building with LLMs? Try the Tiny Coding Agent project. Your agent has to patch a bug and run the tests before it can claim it fixed anything.You can learn in your browser, use Claude Code, Codex or Cursor as a tutor, or download all six books as PDF or EPUB. It’s all free and MIT-licensed.What’s one part of your AI stack you use every day that you’d like to build from scratch?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The 'prove it, don't just say it' bit is what got me — building the neural net before PyTorch makes the later stuff feel earned. Congrats on the launch, Rohit!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The sequencing is what sells this for me — building a neural net in Python before PyTorch, then a tokenizer and a small GPT, is exactly the order that makes the later production stuff click instead of feeling like magic. Also love that the Tiny Coding Agent project makes the agent patch a bug and run the tests before it can claim success; that 'prove it, don't just say it' bar is the right instinct. Congrats on the launch!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "the only resource I would read and reply on if I had to make a career switch from any field into AI"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Hey @rohit_ghumare, 83k stars on a free curriculum is crazy 🔥 Starting from what happens between Enter and the first token is the right way to learn this. Congrats on launch :)"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Starting with neural networks before introducing PyTorch seems like a solid way to build an actual understanding of what happens behind the framework."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "sounds like Leetcode of the future, did I get that right? congrats on the launch!! 👏🏻"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "absolutely loved this I share this resource with almost every person that wants to get started with learning AI agents' inference. This is by far the most comprehensive AI resource that you can get."
+          }
+        ]
+      },
+      {
+        "id": "ph-week-6",
+        "date": "2026-12-27",
+        "rank": 6,
         "name": "Product Hunt Wrapped 2026",
         "slug": "product-hunt-wrapped-2026",
         "tagline": "Your year as a maker on Product Hunt, as a story",
@@ -1305,66 +1377,6 @@
           {
             "user": "[REDACTED]",
             "text": "any plans to add a wrapped for hunters too?"
-          }
-        ]
-      },
-      {
-        "id": "ph-week-6",
-        "date": "2026-12-28",
-        "rank": 6,
-        "name": "AI Engineering from Scratch",
-        "slug": "ai-engineering-from-scratch",
-        "tagline": "From neural nets to production AI in 542 free lessons",
-        "description": "Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.",
-        "category": "Open Source • Education • Artificial Intelligence • GitHub",
-        "categoryFa": "متن‌باز • آموزش • هوش مصنوعی • گیت‌هاب",
-        "url": "https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/912be8db-2166-4341-aeb0-530d54321242/08a0871e25c916757f1aae2cf4a90dabd9529de908314726d84ef572c451440c.png?auto=format",
-        "screenshots": [
-          "https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/b1781eb9-2411-46e0-a33c-ddd560ab63c3/b500ab45e774d391c110c06812b2d2b4365fa8049a7daaf69770ee0aebf533ba.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/c292019a-ddf4-4b38-9ed6-a5d4510eb367/27dc64611ced40c0b44376dee8fbeeb2a08bc2dc166997804e768deb9c955041.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/ae2e3e19-7a37-4bde-b3f7-1cec3eeba379/f4107fccfc6bd435d473cc7ad978a7cf6536350cc17b1c2bea0b1c52addb5a97.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/3875a2e7-a28b-44fb-9aa8-f6782452e94a/cfbbf2aaecd3cff54511c3f855f733f07f9117bcdd161c6ac50858b51c3263b7.png?auto=format",
-          "https://ph-files.imgix.net/launch-image-uploads/d82210fb-15ef-401e-be8c-aeaa9c74cf52/37345d3dcae18f7ffacc2d973615b5850d86eb4e58fa623844844b7198790107.png?auto=format"
-        ],
-        "maker": "Rohit Ghumare",
-        "makerTitle": "helping devtools",
-        "featuredAt": "2026-12-28T08:01:00Z",
-        "votes": 254,
-        "websiteUrl": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "comments": [
-          {
-            "user": "[REDACTED]",
-            "text": "Hey Product Hunt, Rohit here.I put an entire AI engineering curriculum on GitHub for free. It now has 83,000+ stars and 15,000+ forks.You can ship a chatbot in an afternoon. But what actually happens between hitting Enter and seeing the first token come back?I built AI Engineering from Scratch because the answer was scattered across papers, blog posts and framework docs. I wanted one place where you could build each piece yourself.Here’s one path through the 542 lessons:Write a tokenizer that turns your prompt into numbers.Train a small GPT to predict the next token.Step inside a GPU and see why memory bandwidth limits how fast the words appear.Already building with LLMs? Try the Tiny Coding Agent project. Your agent has to patch a bug and run the tests before it can claim it fixed anything.You can learn in your browser, use Claude Code, Codex or Cursor as a tutor, or download all six books as PDF or EPUB. It’s all free and MIT-licensed.What’s one part of your AI stack you use every day that you’d like to build from scratch?"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "The 'prove it, don't just say it' bit is what got me — building the neural net before PyTorch makes the later stuff feel earned. Congrats on the launch, Rohit!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "The sequencing is what sells this for me — building a neural net in Python before PyTorch, then a tokenizer and a small GPT, is exactly the order that makes the later production stuff click instead of feeling like magic. Also love that the Tiny Coding Agent project makes the agent patch a bug and run the tests before it can claim success; that 'prove it, don't just say it' bar is the right instinct. Congrats on the launch!"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "the only resource I would read and reply on if I had to make a career switch from any field into AI"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Hey @rohit_ghumare, 83k stars on a free curriculum is crazy 🔥 Starting from what happens between Enter and the first token is the right way to learn this. Congrats on launch :)"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "Starting with neural networks before introducing PyTorch seems like a solid way to build an actual understanding of what happens behind the framework."
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "sounds like Leetcode of the future, did I get that right? congrats on the launch!! 👏🏻"
-          },
-          {
-            "user": "[REDACTED]",
-            "text": "absolutely loved this I share this resource with almost every person that wants to get started with learning AI agents' inference. This is by far the most comprehensive AI resource that you can get."
           }
         ]
       },
@@ -1427,8 +1439,65 @@
       },
       {
         "id": "ph-week-8",
-        "date": "2026-12-27",
+        "date": "2026-12-29",
         "rank": 8,
+        "name": "Claude Saved Logins",
+        "slug": "claude-saved-logins-2",
+        "tagline": "Let Claude sign in to websites and keep working for you",
+        "description": "Claude can use saved website logins to sign in and continue browser tasks, including scheduled ones. Approve sign-ins with a passkey or allow automatic access for selected sites. Rolling out in beta for US Pro, Max and Ultra users on web, Mac and iOS.",
+        "category": "Artificial Intelligence",
+        "categoryFa": "هوش مصنوعی",
+        "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/70ce1061-5bee-456a-8e35-35f1bdd4aa14.png?auto=format",
+        "screenshots": [
+          "https://ph-files.imgix.net/648209eb-bc9c-4d2d-9d1b-eb5641bc4ae0.png?auto=format",
+          "https://ph-files.imgix.net/59b7e846-c103-4378-a5a7-69e2889884fd.png?auto=format",
+          "https://ph-files.imgix.net/4d8b9840-0998-47d5-bf29-49d5d545b830.png?auto=format"
+        ],
+        "maker": "",
+        "makerTitle": "",
+        "featuredAt": "2026-12-29T08:01:00Z",
+        "votes": 242,
+        "websiteUrl": "https://www.producthunt.com/r/IEGVHC2KGFNX4R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "comments": [
+          {
+            "user": "[REDACTED]",
+            "text": "Hey Product Hunt! 👋A few more details on Claude Saved Logins, since passwords are a sensitive topic: You save a login during a browser task by ticking \"Save for next time\". There's no separate setup.The browser enters the password, and the password field is hidden from Claude.By default, saved passwords are locked with your passkey, and you approve each sign-in.\"Always allow\" is set per login. For those logins, Anthropic holds the encryption key, so choose the sites carefully. It works in Claude on the web, iOS and Mac (macOS 15 or later). No Windows, Android or Chrome extension support yet.So you could let Claude reorder your usual groceries on its own, and keep manual approval for anything more sensitive.Learn more https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "The design choice I keep coming back to is that the agent never sees the credential itself — it just gets to act on the signed-in session. That separation is what makes this usable for real work accounts rather than only throwaway ones. How does it handle a site that throws a step-up verification mid-task, like a one-time code prompt — does the whole run pause for the human, or can it hand that single step over and resume?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "if the password field is hidden, can it still read the account pages after it signs in, like billing or settings? that's where I'd want the line drawn."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "i still have trust issues, as they found tracking so much data!!!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Shame there’s no downvote button, with all the privacy and blocking issues going on with anthropic, I don’t know why anyone would use this service."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "I haven't tried Saved Logins yet since it's US-only beta for paid plans. Any timeline for other countries? I'm also curious how it handles sites that ask for an SMS or email code."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "That's a really needed feature. I was skeptical of saving logins in the default browser but now I might trust it a bit more."
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Keeping the password field hidden from Claude while the browser fills it in, with passkey approval by default and always allow set per site, is the right split for letting it run scheduled browser tasks. For the sites you set to always allow, does the page only save the login without the session, so a task on the web does not stay signed in after it finishes?"
+          }
+        ]
+      },
+      {
+        "id": "ph-week-9",
+        "date": "2026-12-27",
+        "rank": 9,
         "name": "T3 Code v0.1.18",
         "slug": "t3-code-v0-1-18",
         "tagline": "Run all your coding agents from one open source app",
@@ -1546,58 +1615,62 @@
       },
       {
         "id": "ph-week-10",
-        "date": "2026-12-29",
+        "date": "2026-12-28",
         "rank": 10,
-        "name": "Claude Saved Logins",
-        "slug": "claude-saved-logins-2",
-        "tagline": "Let Claude sign in to websites and keep working for you",
-        "description": "Claude can use saved website logins to sign in and continue browser tasks, including scheduled ones. Approve sign-ins with a passkey or allow automatic access for selected sites. Rolling out in beta for US Pro, Max and Ultra users on web, Mac and iOS.",
-        "category": "Artificial Intelligence",
-        "categoryFa": "هوش مصنوعی",
-        "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
-        "thumbnail": "https://ph-files.imgix.net/70ce1061-5bee-456a-8e35-35f1bdd4aa14.png?auto=format",
+        "name": "Conjuro",
+        "slug": "conjuro-3",
+        "tagline": "Client calls to tasks to invoices, nothing goes unbilled",
+        "description": "Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change.",
+        "category": "Task Management • Freelance • Artificial Intelligence",
+        "categoryFa": "مدیریت وظایف • Freelance • هوش مصنوعی",
+        "url": "https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/09129325-f67c-4181-94f3-572128194463/65367c2458ebc48836da6edc7869ca4f76c01ada6822a04a823dbf079e0ea0a0.png?auto=format",
         "screenshots": [
-          "https://ph-files.imgix.net/648209eb-bc9c-4d2d-9d1b-eb5641bc4ae0.png?auto=format",
-          "https://ph-files.imgix.net/59b7e846-c103-4378-a5a7-69e2889884fd.png?auto=format",
-          "https://ph-files.imgix.net/4d8b9840-0998-47d5-bf29-49d5d545b830.png?auto=format"
+          "https://ph-files.imgix.net/mcp-draft-media/41a94b0b-36b2-4109-ba5a-b58873f4184d.jpeg?auto=format",
+          "https://ph-files.imgix.net/699210ff-431c-43c9-b2e2-28d5d44e2194.png?auto=format",
+          "https://ph-files.imgix.net/34fd1b4f-505a-4ef7-9bf7-1b7b905c5619.png?auto=format",
+          "https://ph-files.imgix.net/0093e083-9d77-4234-b47d-1acffee5a916.png?auto=format",
+          "https://ph-files.imgix.net/b914fbda-ddbc-4f99-af17-fd5675eccc9a.png?auto=format",
+          "https://ph-files.imgix.net/3484b431-5039-4e63-b093-6014aee1a1d1.png?auto=format",
+          "https://ph-files.imgix.net/5aec5ed0-1465-4d53-9f46-70708e986636.png?auto=format"
         ],
-        "maker": "",
+        "maker": "[REDACTED]",
         "makerTitle": "",
-        "featuredAt": "2026-12-29T08:01:00Z",
-        "votes": 236,
-        "websiteUrl": "https://www.producthunt.com/r/IEGVHC2KGFNX4R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
+        "featuredAt": "2026-12-28T08:01:00Z",
+        "votes": 237,
+        "websiteUrl": "https://www.producthunt.com/r/YGVPGCM4JXWMCF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
-            "text": "Hey Product Hunt! 👋A few more details on Claude Saved Logins, since passwords are a sensitive topic: You save a login during a browser task by ticking \"Save for next time\". There's no separate setup.The browser enters the password, and the password field is hidden from Claude.By default, saved passwords are locked with your passkey, and you approve each sign-in.\"Always allow\" is set per login. For those logins, Anthropic holds the encryption key, so choose the sites carefully. It works in Claude on the web, iOS and Mac (macOS 15 or later). No Windows, Android or Chrome extension support yet.So you could let Claude reorder your usual groceries on its own, and keep manual approval for anything more sensitive.Learn more https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"
+            "text": "Hi Product Hunt, I'm Dennis, the makers of Conjuro, together with my son Tony.I have been building business software since 1993, and through our company Ratio.dev we build and maintain software for clients. We kept seeing the same gap in our own work: a promise made on a call, a task that quietly slips, and hours that never reach the invoice.So we built Conjuro to close that gap for ourselves first, and we now run Ratio on it every day.Conjuro records client calls, turns each promise into a task with an owner, tracks the time, and adds approved hours to the invoice. Unlike AI notetakers that stop at a summary, it carries the work through to billing.• Project Wizard reviews every project and flags slipping work and unbilled items• Claude, Codex and other MCP tools can work inside Conjuro, and they ask for your approval before every change• Pricing is per active project, not per seat, so your whole team and your clients can join at no extra costWe would love your feedback. What is the most common thing that goes unbilled in your business?"
           },
           {
             "user": "[REDACTED]",
-            "text": "The design choice I keep coming back to is that the agent never sees the credential itself — it just gets to act on the signed-in session. That separation is what makes this usable for real work accounts rather than only throwaway ones. How does it handle a site that throws a step-up verification mid-task, like a one-time code prompt — does the whole run pause for the human, or can it hand that single step over and resume?"
+            "text": "Congrats on the launch! I run a design studio and we usually offer our clients a limited number of feedback rounds. Does this tool spot when a client goes past the number of rounds that was agreed upon?"
           },
           {
             "user": "[REDACTED]",
-            "text": "if the password field is hidden, can it still read the account pages after it signs in, like billing or settings? that's where I'd want the line drawn."
+            "text": "The idea of \"Client calls to tasks to invoices, nothing goes unbilled\" is easy to follow. How does it work when several people on a team use it at the same time?"
           },
           {
             "user": "[REDACTED]",
-            "text": "i still have trust issues, as they found tracking so much data!!!"
+            "text": "Congrats on the launch. I wonder how does the invoicing get automated here? Is it part of the setup of each project? You also mentioned time tracking, does that cover developer's time or AI tokens?"
           },
           {
             "user": "[REDACTED]",
-            "text": "Shame there’s no downvote button, with all the privacy and blocking issues going on with anthropic, I don’t know why anyone would use this service."
+            "text": "How do you square away people paying a little less attention in meetings because they know that everything is recorded? I've seen it happen with employees across seniority!"
           },
           {
             "user": "[REDACTED]",
-            "text": "I haven't tried Saved Logins yet since it's US-only beta for paid plans. Any timeline for other countries? I'm also curious how it handles sites that ask for an SMS or email code."
+            "text": "The approval gate is the detail that makes this work for me. Plenty of tools will transcribe a call and invent tasks; having call-derived tasks land as suggestions, and Claude/Codex changes via MCP wait for a human approve before they touch the invoice, keeps the automation honest. Pricing per project instead of per seat also fits how agency work actually scales. Congrats on the launch!"
           },
           {
             "user": "[REDACTED]",
-            "text": "That's a really needed feature. I was skeptical of saving logins in the default browser but now I might trust it a bit more."
+            "text": "Do the tasks from calls get added automatically or do you review them first? I forget half the things I promise on calls so this is super relatable."
           },
           {
             "user": "[REDACTED]",
-            "text": "Keeping the password field hidden from Claude while the browser fills it in, with passkey approval by default and always allow set per site, is the right split for letting it run scheduled browser tasks. For the sites you set to always allow, does the page only save the login without the session, so a task on the web does not stay signed in after it finishes?"
+            "text": "One thing I'm curious about how does Conjuro handle a client their mind about something that was already turned into a task?"
           }
         ]
       }
