@@ -1,25 +1,16 @@
 {
-  "checkedAt": "2027-01-01T03:08:00.149Z",
-  "latestDataset": "2026-12-31.json",
+  "checkedAt": "2027-01-02T02:57:59.207Z",
+  "latestDataset": "2027-01-02.json",
   "batchLimit": 10,
   "attempted": 10,
-  "succeeded": 8,
-  "failed": 2,
-  "backlogBefore": 218,
-  "backlogAfter": 211,
-  "completedProducts": 1181,
-  "missingFaDescription": 103,
-  "missingFaComments": 141,
-  "missingAiReview": 175,
-  "missingIranEquivalent": 110,
-  "failures": [
-    {
-      "slug": "upwind",
-      "reason": "AI failed: gemini: The operation was aborted. | groq: Groq exhausted failover pool: qwen/qwen3.8-27b: unavailable | openai/gpt-oss-20b: Groq openai/gpt-oss-20b: HTTP 400 | {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your pro"
-    },
-    {
-      "slug": "helmo",
-      "reason": "AI failed: gemini: Gemini gemini-3.6-flash: HTTP 503 | {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAI"
-    }
-  ]
+  "succeeded": 10,
+  "failed": 0,
+  "backlogBefore": 229,
+  "backlogAfter": 219,
+  "completedProducts": 1191,
+  "missingFaDescription": 111,
+  "missingFaComments": 149,
+  "missingAiReview": 183,
+  "missingIranEquivalent": 118,
+  "failures": []
 }

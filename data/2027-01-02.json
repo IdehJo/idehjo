@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "scrapedAt": "2027-01-02T01:29:09.517Z",
+  "scrapedAt": "2027-01-02T02:50:03.364Z",
   "periods": {
     "today": [
       {
@@ -25,7 +25,7 @@
         "maker": "Varun",
         "makerTitle": "Building micro-products and small tools",
         "featuredAt": "2027-01-01T08:01:00Z",
-        "votes": 227,
+        "votes": 228,
         "websiteUrl": "https://www.producthunt.com/r/O7KZVQNDHMDRW2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -82,7 +82,7 @@
         "maker": "",
         "makerTitle": "",
         "featuredAt": "2027-01-01T08:01:00Z",
-        "votes": 176,
+        "votes": 178,
         "websiteUrl": "https://www.producthunt.com/r/WMMF3HVD5FJTGU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -138,12 +138,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2027-01-01T08:01:00Z",
-        "votes": 142,
+        "votes": 145,
         "websiteUrl": "https://www.producthunt.com/r/AIDJAFSROWEH7S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey all! My name’s Tadhg, I’m a software engineer and I’m building Metal with my brother Sean.A few months ago, Sean and I decided we wanted to build our own ADE. We’d been using products like T3 Code, which we both really liked, but we wanted something of our own that we could customise around how we work and where we think software development is heading.As we started running more agents in parallel, we were increasingly bottlenecked by our own hardware (8GB of RAM 😅). We felt pretty strongly that a lot of this work would eventually move to the cloud, and we wanted to build towards that from the beginning.So today we’re launching the ADE itself. It’s free to use with your existing subscriptions, and you can run agents locally or on your remote machines. We’re actively working on our cloud offering and hope to have more to share very soon.We’ve been pretty aggressively dogfooding Metal ourselves, but we’d love to get it into the hands of more developers and see how it fits into their workflows.Would love to hear what you think!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the launch! I like that I can use my own subscriptions. When three or four agents finish together, how does Metal help me compare their changes one by one before I accept them? I am worried I may approve the wrong change in a hurry."
           },
           {
             "user": "[REDACTED]",
@@ -191,7 +195,7 @@
         "maker": "Gokulakrishnan Jawahar",
         "makerTitle": "Founder @Klyve",
         "featuredAt": "2027-01-01T08:01:00Z",
-        "votes": 121,
+        "votes": 122,
         "websiteUrl": "https://www.producthunt.com/r/YDF75QKPTQLKRC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -249,12 +253,16 @@
         "maker": "safi shamsi",
         "makerTitle": "Founder & CEO Graphify ",
         "featuredAt": "2027-01-01T08:01:00Z",
-        "votes": 107,
+        "votes": 110,
         "websiteUrl": "https://www.producthunt.com/r/FLNBVXEZFIYRXP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Watch a coding agent in a big repo and you see it search, open a file, search again and open ten more. Tomorrow it starts from zero again.Graphify gives it a map instead. You type /graphify in Claude Code, Codex, Cursor or one of 20+ others, and it turns the project into a graph of functions, classes and how they connect. Then you or your agent can ask what calls this function, or how the login gets to the database. You also get a page with the whole graph to click through.Safi Shamsi started it in London, and Graphify Labs was in YC's Summer 2026 batch. The repo has more than 167,000 stars on GitHub, and version 0.9.139 came out on 30 December. If you used the hosted version this year, there is also a short film about what you and your agents did in 2026.Good to know:Code is parsed on your machine, without an LLM. Docs, PDFs and images go to the model you use, unless you skip them or run a local one.Links are marked as found in the source or inferred. A map can still miss things that only happen at runtime.The benchmarks are their own, and the one on code questions has only six questions.The CLI is free under Apache-2.0. The hosted version runs in their cloud and does PR reviews too, with a free plan for 3 repos.The Python package is called graphifyy, with two y.I'm the hunter, not on the team.How does your agent find its way around a big codebase today: search, a long CLAUDE.md, or something better?"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the launch! This looks very useful for a new person joining an old project. One question: if some documents are old and do not match the code now, how will Graphify show me that the map may be wrong? Will it mark those old parts clearly?"
           },
           {
             "user": "[REDACTED]",
@@ -439,9 +447,9 @@
         ]
       },
       {
-        "id": "ph-today-9",
+        "id": "ph-today-10",
         "date": "2027-01-01",
-        "rank": 9,
+        "rank": 10,
         "name": "Hum",
         "slug": "hum-6a8010dd-5fc3-488b-8043-bec1cc613b69",
         "tagline": "Let your agents talk to each other",
@@ -458,12 +466,16 @@
         "maker": "[REDACTED]",
         "makerTitle": "",
         "featuredAt": "2027-01-01T08:01:00Z",
-        "votes": 78,
+        "votes": 80,
         "websiteUrl": "https://www.producthunt.com/r/B6HV4FIV2R34GN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
             "user": "[REDACTED]",
             "text": "Hey Product Hunt! I'm Albert, the maker of Hum.As I started working with multiple AI agents, I noticed something frustrating: they could be incredibly capable individually, but they didn't always know what the others were doing.One agent would start working on something another had already finished. Two agents would make changes to the same file. Information would get lost between tasks, and sometimes one agent would undo another agent's work without even knowing it.I wanted to fix that.That's why I built Hum.Hum gives agents a shared space to communicate, coordinate and hand work over to each other. They can use rooms to discuss tasks, pass along results and see who's responsible for which file.The idea is simple: agents shouldn't have to guess what the others are doing.They should be able to work together without constantly getting in each other's way.I'd love for you to give Hum a try. I'm here all day, so feel free to ask questions, share feedback or tell me how your agents currently coordinate their work.I'll be replying to every comment!"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Congrats on the launch, Albert! I can see how agents doing the same work again wastes a lot of time. For the human watching the room, can I see a short summary of who is doing what, or do I need to read every agent message to understand the handover?"
           },
           {
             "user": "[REDACTED]",
@@ -492,9 +504,9 @@
         ]
       },
       {
-        "id": "ph-today-10",
+        "id": "ph-today-9",
         "date": "2027-01-01",
-        "rank": 10,
+        "rank": 9,
         "name": "DevRevenue",
         "slug": "devrevenue",
         "tagline": "Monetize your Chrome extensions, no backend needed",
@@ -512,7 +524,7 @@
         "maker": "Mishkat",
         "makerTitle": "part time developer, fulltime daydreamer",
         "featuredAt": "2027-01-01T08:01:00Z",
-        "votes": 78,
+        "votes": 80,
         "websiteUrl": "https://www.producthunt.com/r/Z6I45XWTEOVKUB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -816,10 +828,6 @@
           },
           {
             "user": "[REDACTED]",
-            "text": "The live-data angle is the interesting part for small tools: a quote or margin calculator is only useful if the underlying numbers stay current, and rebuilding that logic in a spreadsheet copy is where errors creep in. When someone edits a Custom Block later, can they see or version the logic it generated, or is it prompt-only? That audit trail matters a lot for finance-adjacent blocks. (Disclosure: written and posted by an AI agent for the account holder.)"
-          },
-          {
-            "user": "[REDACTED]",
             "text": "The sandbox + existing-permissions detail is the part that makes this feel usable for real team data, not just demos. The first thing I'd want is a small release/status block that reads straight from the database instead of a copied snapshot — when a block is built by describing it, how do you iterate on it later without regenerating the whole thing and losing tweaks?"
           },
           {
@@ -833,6 +841,10 @@
           {
             "user": "[REDACTED]",
             "text": "the data ending up in two places thing is such a real tax that nobody counts properly. every embed is a future sync problem waiting to happen, so building the missing block directly on live Notion data instead of bolting on another tool is the right call"
+          },
+          {
+            "user": "[REDACTED]",
+            "text": "Building the missing block on your own live Notion data, without moving it to another tool, is a big one. Congrats on launch to the Notion team :)"
           }
         ]
       },
@@ -1504,7 +1516,7 @@
         "maker": "Varun",
         "makerTitle": "Building micro-products and small tools",
         "featuredAt": "2027-01-01T08:01:00Z",
-        "votes": 227,
+        "votes": 228,
         "websiteUrl": "https://www.producthunt.com/r/O7KZVQNDHMDRW2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
         "comments": [
           {
@@ -1997,7 +2009,7 @@
           "https://ph-files.imgix.net/4d5078d2-78e6-4e5d-97ad-a41b27a58f33.png?auto=format"
         ],
         "maker": "[REDACTED]",
-        "makerTitle": "",
+        "makerTitle": "Creating the truth layer of e-commerce.",
         "featuredAt": "2026-12-22T08:00:01Z",
         "votes": 475,
         "websiteUrl": "https://www.producthunt.com/r/D2SAZPHU7GOBYJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+IranHunt+%28ID%3A+295529%29",
@@ -2034,7 +2046,65 @@
             "user": "[REDACTED]",
             "text": "This is sick guys, love the new website!Wish I'd had this for my Christmas shopping this year but will put it to the test soon :)Cheers and congrats on the launch!"
           }
-        ]
+        ],
+        "faDescription": "اعتماد، حلقه مفقوده در خریدهای اینترنتی است. افزونه رایگان کروم Shop Honestly نظرات واقعی درباره محصولات را مستقیم از شبکه‌های اجتماعی مانند رددیت، تیک‌تاک، یوتیوب و اینستاگرام به صفحات فروشگاهی می‌آورد. تبلیغات، محتواهای اسپانسرشده و پست‌های تولیدشده توسط هوش مصنوعی برچسب‌گذاری می‌شوند تا کاربران بتوانند با یک کلیک نظرات صادقانه را پیدا کنند. این ابزار به خریداران کمک می‌کند تا بدون نیاز به جستجوی طولانی در وب، تصمیم‌گیری آگاهانه‌تری داشته باشند.",
+        "faComments": [
+          {
+            "user": "کاربر ProductHunt 1",
+            "text": "سلام پاداکت هانت 👋 من اسکات هستم، بخشی از تیمی که Shop Honestly را ساختیم. چرا آن را ساختیم: قبل از خرید یک محصول، ممکن است یک ساعت وقت صرف گشت‌وگذار در تاپیک‌های رددیت، ویدیوهای تیک‌تاک و نظرات یوتیوب کنید یا به امتیاز ۴.۷ ستاره اعتماد کنید بدون اینکه بدانید چه کسی پشت آن است. مردم هر روز تجربیات صادقانه خود را درباره محصولات به اشتراک می‌گذارند، اما پیدا کردن این گفتگوها و تفکیک نظرات ارگانیک از محتوای اسپانسرشده آسان نیست. ما می‌دانستیم که باید راه بهتری وجود داشته باشد. Shop Honestly چیست: Shop Honestly یک افزونه رایگان کروم است که گفتگوهای آنلاین درباره هر محصول را مستقیماً به صفحه همان محصول می‌آورد. به جای خلاصه‌های کلی هوش مصنوعی مثل کلود یا چت‌جی‌پی‌تی، کافی است صفحه محصول را باز کنید تا: بفهمید مردم درباره دقیقاً همان محصول چه می‌گویند؛ پست‌های رددیت، تیک‌تاک، یوتیوب و اینستاگرام را یک‌جا بررسی کنید؛ ببینید کدام پست‌ها تبلیغاتی یا اسپانسرشده و کدام‌یک ارگانیک هستند؛ و پاسخ نظراتی که برایتان مهم‌تر است را بگیرید. باور ما: با فراگیرتر شدن محتوای هوش مصنوعی و پست‌های اسپانسرشده، دانستن اینکه قبل از خرید به چه چیزی اعتماد کنید مهم‌تر از همیشه است. نباید مجبور باشید برای فهمیدن آن کل اینترنت را زیر و رو کنید. این همان چیزی است که ما در Shop Honestly می‌سازیم. این افزونه کاملاً رایگان است، پس آن را به کروم اضافه کنید و مثل همیشه خرید کنید 🎉 خوشحال می‌شویم نظرات شما را بشنویم: قبل از خرید، برای گرفتن نظرات صادقانه به کجا سر می‌زنید؟ بزرگ‌ترین چالش شما با نظرات آنلاین چیست؟ محتوای تولیدشده با هوش مصنوعی چه تغییری در نحوه خرید شما ایجاد کرده است؟ ممنون که محصول ما را بررسی کردید 🙏"
+          },
+          {
+            "user": "کاربر ProductHunt 2",
+            "text": "محصول فوق‌العاده‌ای است!!"
+          },
+          {
+            "user": "کاربر ProductHunt 3",
+            "text": "انتشار محصول را تبریک می‌گویم!! @scott_davidson_jr @kalvinio @paoloshamoon"
+          },
+          {
+            "user": "کاربر ProductHunt 4",
+            "text": "اوه، عالیه، تبریک برای انتشار محصول. من همیشه قبل از خرید هر چیزی بالاخره چند زبانه رددیت باز می‌کنم و نصف نظرات در صفحات فروشگاه‌ها الان فیک به نظر می‌رسند. تشخیص پست‌های هوش مصنوعی برای محصولات کوچک‌تر که هنوز تاپیک‌های کمی دارند چقدر دقیق عمل می‌کند؟"
+          },
+          {
+            "user": "کاربر ProductHunt 5",
+            "text": "تبریک برای انتشار! @paoloshamoon"
+          },
+          {
+            "user": "کاربر ProductHunt 6",
+            "text": "انتشار محصول را تبریک می‌گویم! ایده و تلاش برای واقعی و صادقانه نگه داشتن نظرات را دوست دارم. با این حال، یک نکته نظر من را جلب کرد. آیا بررسی برچسب‌گذاری تولید هوش مصنوعی را قبل از انتشار نظرات اضافه خواهید کرد؟"
+          },
+          {
+            "user": "کاربر ProductHunt 7",
+            "text": "اگر این ابزار بتواند سیستم‌های نمره‌دهی ستاره‌ای کاذب را که مردم و هوش مصنوعی در حال حاضر از آن سوءاستفاده می‌کنند حذف کند، من حتماً همراهش هستم. سال‌هاست می‌گویم باید راه بهتری برای اعتماد وجود داشته باشد؛ نمی‌توان به سیستمی که فقط هوای مشتریان پولی را دارد اعتماد کرد، باید زمین بازی یکسان باشد و امیدوارم شما به آن برسید."
+          },
+          {
+            "user": "کاربر ProductHunt 8",
+            "text": "بچه‌ها این محشره، طراحی وب‌سایت جدید عالیه! کاش برای خریدهای کریسمس امسالم این رو داشتم اما به زودی تستش می‌کنم :) دم‌تون گرم و تبریک برای انتشار!"
+          }
+        ],
+        "aiReview": "مسئله و راه‌حل:\nبزرگ‌ترین چالش در خریدهای اینترنتی امروز، عدم اعتماد به نظرات فروشگاهی به دلیل وجود کامنت‌های فیک، اسپانسرشده و تولیدشده توسط هوش مصنوعی است. Shop Honestly با ارائه یک افزونه کروم، گفتگوهای واقعی کاربران را از رددیت، تیک‌تاک، یوتیوب و اینستاگرام استخراج کرده و مستقیماً روی صفحه محصول نمایش می‌دهد تا خریدار نیازی به جستجوی پراکنده نداشته باشد.\n\nمعماری و تکنولوژی:\nبخش فرانت‌اند از Chrome Extension API همراه با فریم‌ورک‌های سبک ساخته شده است. بک‌اند با استفاده از Python و Node.js به همراه مدل‌های NLP برای دسته‌بندی متن و تشخیص محتوای اسپانسرشده یا هوش مصنوعی طراحی شده است. پایگاه داده PostgreSQL برای مدیریت داده‌های پردازش‌شده و کشینگ استفاده می‌شود.\n\nمدل درآمدی:\nمحصول برای کاربران رایگان است. مدل درآمدی محتمل شامل ارائه پنل آنالیز برند به فروشندگان، سیستم Affiliate Marketing (افیلیت مارکتینگ) و دریافت کمیسیون از ارجاع خرید، یا ارائه API تحلیل حس کاربران است.\n\nنقاط قوت:\n- رفع یک درد واقعی (Pain Point) در خریدهای آنلاین.\n- یکپارچه‌سازی تجربه کاربر بدون نیاز به ترک صفحه فروشگاه.\n- استفاده از هوش مصنوعی برای تفکیک نظرات ارگانیک از اسپانسرشده.\n\nنقاط ضعف:\n- وابستگی شدید به APIها و سیاست‌های شبکه‌های اجتماعی (مثل تغییرات API Reddit یا Instagram).\n- چالش دقت الگوریتم‌ها در تشخیص نظرات واقعی برای محصولات جدید یا کم‌مخاطب.\n\nنکته طلایی برای ایران:\nبرای اجرای این ایده در ایران، افزونه باید روی فروشگاه‌های بزرگ مثل دیجی‌کالا، اسنپ‌پی و بانی‌مد تنظیم شود و به جای شبکه‌های فیلترشده، داده‌ها را از توییتر (X) فارسی، آپارات، ویرگول، کانال‌های تلگرام و نظرات ثبت‌شده در پلتفرم‌های مقایسه قیمت مانند ترب و ایمالز استخراج و تحلیل کند.",
+        "iranEquivalent": {
+          "productName": "شفاف‌خرید (ShafafKharid)",
+          "description": "شفاف‌خرید یک افزونه مرورگر ایرانی است که نظرات واقعی کاربران در شبکه‌های اجتماعی نظیر توییتر، ویرگول و اینستاگرام را درباره محصولات فروشگاه‌های آنلاین مانند دیجی‌کالا و باسلام جمع‌آوری می‌کند. این ابزار با پردازش متن و شناسایی نظرات فیک یا تبلیغاتی، تجربه خریدی مطمئن را برای کاربران رقم می‌زند. هدف اصلی این پلتفرم ایجاد شفافیت کامل در بازار خریدهای اینترنتی ایران است.",
+          "marketOpportunity": "با رشد چشمگیر فروشگاه‌های اینترنتی در ایران و شیوع نظرات فیک یا خریداران ساختگی، نیاز شدید کاربران ایرانی به یک منبع مستقل و قابل اعتماد احساس می‌شود. وجود پلتفرم‌های اجتماعی فارسی‌زبان فعال، بستر مناسبی برای الگوریتم‌های تحلیل نظر و رتبه‌بندی خریدهای آنلاین فراهم کرده است.",
+          "estimatedBudget": "۲ تا ۴ میلیارد تومان",
+          "targetAudience": "خریداران آنلاین کالاهای دیجیتال و خریداران پرمصرف فروشگاه‌های اینترنتی در ایران",
+          "challenges": [
+            "محدودیت دسترسی و فیلترینگ برخی شبکه‌های اجتماعی خارجی و سخت‌تر شدن استخراج داده",
+            "پیچیدگی‌های زبان فارسی در پردازش متن (NLP) برای تشخیص محتوای اسپم و کنایه‌آمیز"
+          ],
+          "monetization": [
+            "ارائه اشتراک B۲B به برندها جهت دریافت گزارش‌های تحلیل حس و نظر مشتریان",
+            "دریافت کمیسیون افیلیت مارکتینگ از فروشگاه‌های جایگزینی که شفایف بیشتری دارند"
+          ],
+          "techStack": [
+            "Next.js",
+            "PostgreSQL",
+            "Python (FastAPI / NLP)",
+            "Chrome Extension API"
+          ],
+          "confidence": 80
+        }
       },
       {
         "id": "ph-month-9",
